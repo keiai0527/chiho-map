@@ -31,8 +31,10 @@ export default async function Home() {
           地方議員マップ
         </h1>
         <p className="mt-3 max-w-2xl text-base text-slate-600 sm:text-lg">
-          あなたの街の市議会議員を、会派・選挙区・政党横断で一覧。
-          まずは政令指定都市5市から。
+          あなたの街の市議会議員を、公式情報をもとに見える化するサイトです。
+          「名前は見たことがあるけど、何をしている人か分からない」
+          「自分の区の議員を知りたい」「選挙前に活動を確認したい」——
+          そんなとき、<strong>まず最初に見るための入口</strong>を目指しています。
         </p>
         <p className="mt-2 text-sm text-slate-500">
           国会議員マップ（
@@ -47,6 +49,46 @@ export default async function Home() {
           ）の地方議員バージョンです。
         </p>
       </header>
+
+      {/* ── 地方議員は生活に近いことを決めている（初心者向け説明） ── */}
+      <section className="mb-8 rounded-2xl border border-sky-200 bg-gradient-to-br from-sky-50 to-white p-5 sm:p-6">
+        <h2 className="text-lg font-bold text-sky-900 sm:text-xl">
+          🗳️ 地方議員は、あなたの生活に近いことを決めています
+        </h2>
+        <p className="mt-2 text-sm leading-relaxed text-slate-700">
+          国会が「国全体のこと」を決めるのに対して、市議会議員は
+          <strong>保育・学校・給食・ゴミ・道路・公園・介護・防災・市営住宅・
+          上下水道・地域の交通</strong>など、
+          <strong>あなたの暮らしに近いテーマ</strong>を話し合って決めています。
+        </p>
+        <ul className="mt-3 grid grid-cols-3 gap-1.5 text-xs text-sky-900 sm:grid-cols-6">
+          {[
+            "🧸 保育", "🏫 学校・給食", "🌳 ゴミ・公園",
+            "🚌 道路・交通", "🧓 介護・福祉", "🌊 防災",
+          ].map((x) => (
+            <li
+              key={x}
+              className="rounded-lg bg-white/80 px-2 py-1.5 text-center"
+            >
+              {x}
+            </li>
+          ))}
+        </ul>
+        <div className="mt-4 flex flex-wrap gap-2">
+          <Link
+            href="/themes"
+            className="inline-flex items-center gap-1 rounded-full bg-sky-600 px-4 py-2 text-sm font-bold text-white hover:bg-sky-700"
+          >
+            🏷 生活テーマから探す
+          </Link>
+          <Link
+            href="/hajimete"
+            className="inline-flex items-center gap-1 rounded-full border border-sky-300 bg-white px-4 py-2 text-sm font-bold text-sky-700 hover:border-sky-400"
+          >
+            📖 はじめての地方議会
+          </Link>
+        </div>
+      </section>
 
       <details
         className="mb-4 rounded-xl border border-emerald-200 bg-emerald-50 detail-toggle"
@@ -152,6 +194,10 @@ export default async function Home() {
 
       <PostalCodeSearch />
 
+      <p className="mb-4 rounded-lg border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm leading-relaxed text-emerald-900">
+        一部議員から、<strong>本人発言・議会質問の出典付き掲載</strong>を開始しています。今後、対象議員や対応自治体を順次拡大予定です。
+      </p>
+
       <section
         aria-label="掲載項目"
         className="mb-10 grid gap-4 sm:mb-12 sm:grid-cols-2"
@@ -170,6 +216,7 @@ export default async function Home() {
             <li>・本人公式サイト / 事務所サイト</li>
             <li>・市議会公式 議員プロフィールリンク</li>
             <li>・会議録検索リンク（議員名で本人発言を全件検索）</li>
+            <li>・<strong>本人発言・議会質問の出典付き掲載（一部議員から開始済み）</strong></li>
             <li>・<strong>一次情報の出典リンク集（議会公式 / 政党公式 / 本人公式）約148名分・269件</strong></li>
             <li>・データ信頼度・最終確認日</li>
           </ul>
@@ -179,7 +226,7 @@ export default async function Home() {
             ◯ 今後追加予定の情報
           </h2>
           <ul className="space-y-1 text-sm text-slate-600">
-            <li>・本人の議会質問・本会議発言・本人公式SNS投稿・本人ブログの<strong>直接引用</strong>（引用部分は引用として明示。現在の掲載要約とは別形式）</li>
+            <li>・本人発言・議会質問の出典付き掲載の<strong>対象議員を順次拡大</strong>（本会議発言・本人公式SNS投稿・本人ブログ等の直接引用を含む。引用部分は引用として明示）</li>
             <li>・議案への賛否記録（市議会公式の採決結果）</li>
             <li>・政策タグ（本人公式発信に基づく分類）</li>
             <li>・経歴・役職カバー率の拡大（残り 約 173名分）</li>
@@ -229,6 +276,31 @@ export default async function Home() {
           );
         })}
       </ul>
+
+      {/* 継続応援（サポーター）バナー — 国会議員マップと共通の応援。
+          両マップ共通の画像バナーを設置し、登録は国会議員マップのページで行う（1登録で両マップを応援）。 */}
+      <section className="mt-10 sm:mt-14">
+        <a
+          href="https://kokkaimap.jp/support/membership"
+          className="block rounded-2xl overflow-hidden transition hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-accent"
+          aria-label="国会議員マップ・地方議員マップ サポーター募集 — 月額500円から両マップを応援できます。登録ページ（国会議員マップ）へ"
+        >
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/supporter-banner-both.jpg"
+            alt="国会議員マップ・地方議員マップ サポーター募集 — 月額500円から両マップを応援できます。見返りはなく、中立性を守るための応援です。サポーターになる"
+            width={1536}
+            height={1024}
+            className="w-full h-auto"
+            loading="lazy"
+          />
+        </a>
+        <p className="mt-2 text-xs leading-relaxed text-slate-600">
+          ※「サポーター（継続応援）」は<strong>国会議員マップ・地方議員マップ共通</strong>の応援です。
+          同じ運営者が両方を運営しているため、ご登録は国会議員マップのページ（kokkaimap.jp）で行います。
+          1回のご登録で<strong>両マップを応援</strong>できます。下記は地方議員マップへの「1回だけの応援」です。
+        </p>
+      </section>
 
       {/* 応援バナー（国会議員マップと同形式・HTML/CSS で再現）
           画像バナー (kokkaigiinmap_support_banner_clean_layout.png) は国会議員マップ用のテキストが
