@@ -1,26 +1,44 @@
 // ── 運営状況：数字の一元管理（地方議員マップ）──────────────────────────────
 //
-// 地方議員マップは独自の集金窓口を持たず、国会議員マップ（kokkaimap.jp）と
-// 同じ運営チーム・同じ支援窓口で運営している。よってここに持つ「今月の数字」は
-// 運営全体（国会＋地方）の実数字であり、**diet-map の lib/support-status.ts と同じ値**にする。
-// ⚠️ 金額・人数を更新するときは diet-map 側と必ず同じ値に揃えること（自動同期はない）。
+import { JULY_2026_NATIONAL_ACHIEVEMENT, SUPPORT_POLICY } from "@/lib/support-policy";
+
+// 地方議員マップは国会議員マップと同じ支援窓口を使っている。
+// 2026年8月から、地方議員マップにも独自の月間目標40万円を設定
+// （SUPPORT_POLICY.localMonthlyGoal・effectiveMonth 2026年8月）。
 //
-// 実データ（2026-06-28 Stripe API直接集計・運営全体）：
-//   集まった ¥250,301（単発¥191,301・129件 ＋ サブスク¥59,000・52件）／目標 ¥400,000。
-//   ※diet-map の lib/support-status.ts と同じ値（2026-06-28更新）
+// 2026-08-01：8月分へ切り替え（社長指示）。raised / oneTimeDonors を 0 にリセット。
+//   7月実績（diet-map の 2026-07-28 Stripe実測 ¥443,589・目標達成）→ prevMonth に格納。
+//   ※7月の月末確定値は未確認。Stripe確認後に prevMonth を確定値へ更新すること。
+//   subscribers / monthlySubscriptionTotal は diet-map の 2026-07-28 実測値
+//   （114名・¥99,000）に同期。8月1日時点のアクティブ実数は未確認。
 export const SUPPORT_STATUS = {
-  month: "2026年6月",
-  asOf: "2026年6月28日",
-  goal: 400000,
-  raised: 250301,
-  subscribers: 52,
-  oneTimeDonors: 129,
+  month: "2026年8月",
+  monthShort: "8月",      // 見出し「8月の運営状況」用
+  asOf: "2026年8月1日時点（8月分の集計はこれから）",
+  goal: SUPPORT_POLICY.localMonthlyGoal, // 2026年8月からの地方議員マップ月間目標（40万円）
+  raised: 0,             // 8/1リセット。以後、Stripe集計で随時更新
+  refunds: 0,
+  subscribers: 114,      // 継続サポーター（diet-map 2026-07-28 実測に同期。8/1実数は未確認）
+  oneTimeDonors: 0,      // 8/1以降の単発応援 件数（リセット）
+  monthlySubscriptionTotal: 99000, // 継続サポーター全員の月額合計（diet-map 2026-07-28 実測に同期）
   perPerson: 300, // 「あと何人」を計算する1人あたり月額の目安
-  serverCostLabel: "月18〜20万円",
+  note: "概算",
+  // 前月の確定実績（メインカード下に小さく表示。今月の数字とは混ぜない）
+  prevMonth: {
+    label: "7月の実績",
+    raised: 443589,      // 7/1〜7/28 実測（Stripe・返金0）。月末確定値は未確認
+    goal: 400000,
+    pct: 111,            // 443,589 ÷ 400,000（目標達成）
+    shortfall: 0,        // 目標達成のため不足なし
+  },
+  // 4月以降の累積不足額（7月は達成のため加算なし）
+  cumulativeShortfall: 530000,
 } as const;
 
 export const shortfall = Math.max(0, SUPPORT_STATUS.goal - SUPPORT_STATUS.raised);
-export const pct = Math.round((SUPPORT_STATUS.raised / SUPPORT_STATUS.goal) * 100);
-export const remainPct = 100 - pct;
+export const goalReached = SUPPORT_STATUS.raised >= SUPPORT_STATUS.goal;
+export const pct = Math.min(100, Math.round((SUPPORT_STATUS.raised / SUPPORT_STATUS.goal) * 100));
+export const remainPct = Math.max(0, 100 - pct);
 export const needPeople = Math.round(shortfall / SUPPORT_STATUS.perPerson);
+export const achievedMessage = JULY_2026_NATIONAL_ACHIEVEMENT;
 export const yen = (n: number) => "¥" + n.toLocaleString("ja-JP");
