@@ -19,27 +19,26 @@ import { SUPPORT_POLICY } from "@/lib/support-policy";
 //   40万円＋40万円は「費用目標の内訳」としてのみ表示する（SUPPORT_POLICY 参照）。
 //   数値は diet-map の lib/support-status.ts と必ず同値に保つ（更新時は両方同時に）。
 //
-// 2026-08-01：8月分へ切り替え（社長指示）。全区分 0 円スタート。
-//   7月実績（diet-map の 2026-07-28 Stripe実測 ¥443,589・当時の目標40万円を達成）
-//   → prevMonth に格納。7月は kind 別集計をしていないため両マップ共通の一括値であり、
-//   地方版単独実績ではない（prevMonth.label にもその旨を明記）。
-//   ※7月の月末確定値は未確認。Stripe確認後に更新すること。
-//   subscribers / monthlySubscriptionTotal は diet-map の 2026-07-28 実測値
-//   （114名・¥99,000）に同期。8月1日時点のアクティブ実数は未確認。
+// 2026-08-03：社長提供の Stripe CSV で実測更新（diet-map と同値に同期）。
+//   継続サポーター：アクティブ116件・月額合計¥105,000（全件 kind=membership）
+//   8月入金（8/2 UTCまで）：¥5,500・4件すべてサブスク請求 → commonRaised に計上。
+//   単発（donation / donation_chiho）は8月まだ0件。
+//   7月実績は両マップ共通の一括値であり、地方版単独実績ではない
+//   （prevMonth.label にもその旨を明記）。7月の月末確定値は引き続き未確認。
 export const SUPPORT_STATUS = {
   month: "2026年8月",
   monthShort: "8月",      // 見出し「8月の運営状況」用
-  asOf: "2026年8月1日時点（8月分の集計はこれから）",
+  asOf: "2026年8月3日集計（8月1日以降の実データ）",
   // 合計目標（達成率・不足額の分母は必ずこれ。単一マップの40万円は使わない）
   combinedGoal: SUPPORT_POLICY.combinedMonthlyGoal, // 80万円
   // ── 3区分集計（Stripe metadata.kind 別実測・diet-map と同値に保つ）──
-  nationalOneTime: 0,    // 国会向け単発（kind=donation）8/1リセット
-  localOneTime: 0,       // 地方向け単発（kind=donation_chiho）8/1リセット
-  commonRaised: 0,       // 両マップ共通（継続サポーター kind=membership＋銀行振込等）8/1リセット
+  nationalOneTime: 0,    // 国会向け単発（kind=donation）8月まだ0件（2026-08-03 CSV実測）
+  localOneTime: 0,       // 地方向け単発（kind=donation_chiho）8月まだ0件（2026-08-03 CSV実測）
+  commonRaised: 5500,    // 両マップ共通（サブスク請求4件・8/2まで・返金0・2026-08-03 CSV実測）
   refunds: 0,
-  subscribers: 114,      // 継続サポーター（diet-map 2026-07-28 実測に同期。8/1実数は未確認）
-  oneTimeDonors: 0,      // 8/1以降の単発応援 件数（国会・地方合計。リセット）
-  monthlySubscriptionTotal: 99000, // 継続サポーター全員の月額合計（diet-map 2026-07-28 実測に同期）
+  subscribers: 116,      // 継続サポーター（アクティブ実数・2026-08-03 CSV実測）
+  oneTimeDonors: 0,      // 8/1以降の単発応援 件数（国会・地方合計・2026-08-03 CSV実測）
+  monthlySubscriptionTotal: 105000, // 継続サポーター全員の月額合計（＝MRR実額・2026-08-03 CSV実測）
   perPerson: 300, // 「あと何人」を計算する1人あたり月額の目安
   note: "概算",
   // 前月の確定実績（今月の数字とは混ぜない）
