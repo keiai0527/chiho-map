@@ -4,6 +4,13 @@ import { useState, useTransition, Suspense } from "react";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { submitTakedownRequest } from "@/app/actions/takedown";
+import { CrayonPage } from "../preview/machi-home/crayon";
+import { COLORS } from "../preview/machi-home/machi-data";
+
+const fieldLabel: React.CSSProperties = { display: "block", margin: "0 0 6px", fontSize: 14, fontWeight: 900, color: "#3A342B" };
+const req: React.CSSProperties = { color: "#c0392b" };
+const hint: React.CSSProperties = { fontSize: 12, fontWeight: 500, color: "#8A7E68", marginLeft: 6 };
+const radioRow: React.CSSProperties = { display: "flex", alignItems: "flex-start", gap: 8, fontSize: 14, fontWeight: 500, color: "#4a4437", cursor: "pointer" };
 
 type RequesterType = "self" | "lawyer" | "secretary" | "other";
 
@@ -59,6 +66,7 @@ function TakedownForm() {
           name,
           email,
           requesterType,
+          violationType,
           reviewUrl,
           presetMemberId,
           presetReviewId,
@@ -76,38 +84,35 @@ function TakedownForm() {
   };
 
   return (
-    <form
-      onSubmit={submit}
-      className="space-y-5 bg-surface border border-border rounded p-5"
-    >
+    <form onSubmit={submit} className="sp-card" style={{ display: "flex", flexDirection: "column", gap: 20 }}>
       <div>
-        <label className="block text-sm font-medium text-primary mb-1">
-          氏名 <span className="text-rose-700">*</span>
-          <span className="text-xs font-normal text-muted-foreground ml-2">
-            本人確認のため
-          </span>
+        <label style={fieldLabel}>
+          氏名 <span style={req}>*</span>
+          <span style={hint}>本人確認のため</span>
         </label>
         <input
           type="text"
           value={name}
           onChange={(e) => setName(e.target.value)}
-          className="w-full border border-border rounded px-3 py-2 text-sm bg-white"
+          className="sp-input"
+          style={{ width: "100%" }}
         />
       </div>
 
       <div>
-        <label className="block text-sm font-medium text-primary mb-1">
-          本人または代理人の別 <span className="text-rose-700">*</span>
+        <label style={fieldLabel}>
+          本人または代理人の別 <span style={req}>*</span>
         </label>
-        <div className="flex flex-wrap gap-3 text-sm">
+        <div style={{ display: "flex", flexWrap: "wrap", gap: "8px 16px" }}>
           {REQUESTER_TYPES.map((t) => (
-            <label key={t.value} className="flex items-center gap-1.5">
+            <label key={t.value} style={{ ...radioRow, alignItems: "center" }}>
               <input
                 type="radio"
                 name="requesterType"
                 value={t.value}
                 checked={requesterType === t.value}
                 onChange={() => setRequesterType(t.value)}
+                style={{ accentColor: "#3E8E5C" }}
               />
               <span>{t.label}</span>
             </label>
@@ -116,132 +121,142 @@ function TakedownForm() {
       </div>
 
       <div>
-        <label className="block text-sm font-medium text-primary mb-1">
-          権利侵害の類型 <span className="text-rose-700">*</span>
+        <label style={fieldLabel}>
+          権利侵害の類型 <span style={req}>*</span>
         </label>
-        <div className="space-y-1.5 text-sm">
+        <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
           {VIOLATION_TYPES.map((t) => (
-            <label key={t.value} className="flex items-start gap-2">
+            <label key={t.value} style={radioRow}>
               <input
                 type="radio"
                 name="violationType"
                 value={t.value}
                 checked={violationType === t.value}
                 onChange={() => setViolationType(t.value)}
-                className="mt-0.5"
+                style={{ marginTop: 3, accentColor: "#3E8E5C" }}
               />
               <span>{t.label}</span>
             </label>
           ))}
         </div>
-        <p className="text-xs text-muted-foreground mt-1.5">
+        <p style={{ ...hint, display: "block", margin: "6px 0 0", marginLeft: 0, lineHeight: 1.7 }}>
           類型により、確認に必要な追加資料（委任状、著作権の証明など）をお願いする場合があります。
         </p>
       </div>
 
       <div>
-        <label className="block text-sm font-medium text-primary mb-1">
-          連絡先メールアドレス <span className="text-rose-700">*</span>
+        <label style={fieldLabel}>
+          連絡先メールアドレス <span style={req}>*</span>
         </label>
         <input
           type="email"
           value={email}
           onChange={(e) => setEmail(e.target.value)}
-          className="w-full border border-border rounded px-3 py-2 text-sm bg-white"
+          className="sp-input"
+          style={{ width: "100%" }}
         />
       </div>
 
       <div>
-        <label className="block text-sm font-medium text-primary mb-1">
-          削除を求める投稿のURL <span className="text-rose-700">*</span>
+        <label style={fieldLabel}>
+          削除を求める投稿のURL <span style={req}>*</span>
         </label>
         <input
           type="text"
           value={reviewUrl}
           onChange={(e) => setReviewUrl(e.target.value)}
-          className="w-full border border-border rounded px-3 py-2 text-sm bg-white font-mono"
+          className="sp-input"
+          style={{ width: "100%", fontFamily: "ui-monospace, monospace" }}
           placeholder="https://chihogiin.jp/giin/.../#review-..."
         />
       </div>
 
       <div>
-        <label className="block text-sm font-medium text-primary mb-2">
-          ガイドライン違反の項目 <span className="text-rose-700">*</span>
+        <label style={{ ...fieldLabel, marginBottom: 8 }}>
+          ガイドライン違反の項目 <span style={req}>*</span>
         </label>
-        <div className="flex flex-wrap gap-3 text-sm">
-          {VIOLATION_OPTIONS.map((v) => (
-            <label
-              key={v}
-              className={`flex items-center gap-1.5 px-3 py-1.5 rounded border cursor-pointer ${
-                violations.includes(v)
-                  ? "border-accent bg-accent/10"
-                  : "border-border bg-white"
-              }`}
-            >
-              <input
-                type="checkbox"
-                checked={violations.includes(v)}
-                onChange={() => toggleViolation(v)}
-              />
-              <span>{v}</span>
-            </label>
-          ))}
+        <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
+          {VIOLATION_OPTIONS.map((v) => {
+            const on = violations.includes(v);
+            return (
+              <label
+                key={v}
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  gap: 6,
+                  padding: "8px 14px",
+                  borderRadius: 999,
+                  border: `2px solid ${on ? "#3E8E5C" : "#EFE3CB"}`,
+                  background: on ? "#E9F3EC" : "#FFFDF7",
+                  fontSize: 14,
+                  fontWeight: 700,
+                  color: "#3A342B",
+                  cursor: "pointer",
+                }}
+              >
+                <input
+                  type="checkbox"
+                  checked={on}
+                  onChange={() => toggleViolation(v)}
+                  style={{ accentColor: "#3E8E5C" }}
+                />
+                <span>{v}</span>
+              </label>
+            );
+          })}
         </div>
       </div>
 
       <div>
-        <label className="block text-sm font-medium text-primary mb-1">
-          削除を求める具体的理由 <span className="text-rose-700">*</span>
-          <span className="text-xs font-normal text-muted-foreground ml-2">
-            200文字以上
-          </span>
+        <label style={fieldLabel}>
+          削除を求める具体的理由 <span style={req}>*</span>
+          <span style={hint}>200文字以上</span>
         </label>
         <textarea
           rows={6}
           value={reason}
           onChange={(e) => setReason(e.target.value)}
-          className="w-full border border-border rounded px-3 py-2 text-sm bg-white resize-y"
+          className="sp-input"
+          style={{ width: "100%", minHeight: 140, resize: "vertical", lineHeight: 1.7 }}
           placeholder="どの部分が、なぜガイドライン違反に該当するかを具体的にご記入ください。"
         />
-        <p className="text-xs text-muted-foreground mt-1">
+        <p style={{ ...hint, display: "block", margin: "4px 0 0", marginLeft: 0 }}>
           {reason.length} / 200文字
         </p>
       </div>
 
       <div>
-        <label className="block text-sm font-medium text-primary mb-1">
+        <label style={fieldLabel}>
           真実でない場合、根拠資料の有無
-          <span className="text-xs font-normal text-muted-foreground ml-2">
-            任意
-          </span>
+          <span style={hint}>任意</span>
         </label>
         <textarea
           rows={3}
           value={evidence}
           onChange={(e) => setEvidence(e.target.value)}
-          className="w-full border border-border rounded px-3 py-2 text-sm bg-white resize-y"
+          className="sp-input"
+          style={{ width: "100%", minHeight: 80, resize: "vertical", lineHeight: 1.7 }}
           placeholder="例：当該日時の活動記録、市議会会議録のURL、新聞記事の見出しなど"
         />
       </div>
 
       {error && (
-        <div className="bg-rose-50 border border-rose-200 rounded p-3 text-sm text-rose-900">
+        <div style={{ borderRadius: 14, padding: "12px 16px", background: "#FBEDE9", border: "2px solid #E7C4BC", fontSize: 13.5, fontWeight: 700, color: "#9a4436" }}>
           {error}
         </div>
       )}
 
-      <div className="flex gap-3">
+      <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
         <button
           type="submit"
           disabled={isPending}
-          className="bg-accent text-white px-5 py-2.5 rounded hover:bg-accent/90 text-sm disabled:opacity-60"
+          className="sp-form-btn"
+          style={{ opacity: isPending ? 0.6 : 1 }}
         >
           {isPending ? "送信中…" : "削除依頼を送信"}
         </button>
-        <Link
-          href="/"
-          className="self-center text-sm text-muted-foreground hover:text-primary"
-        >
+        <Link href="/" style={{ fontSize: 14, fontWeight: 700, color: "#8A7E68" }}>
           キャンセル
         </Link>
       </div>
@@ -251,49 +266,44 @@ function TakedownForm() {
 
 export default function TakedownPage() {
   return (
-    <div className="max-w-3xl mx-auto px-4 py-10">
-      <h1 className="text-xl font-bold text-primary mb-2">削除依頼</h1>
-      <p className="text-xs text-muted-foreground mb-6">
-        本サイト上の投稿が
-        <Link href="/guidelines" className="underline">
-          投稿ガイドライン
-        </Link>
-        に違反していると考える場合の受付窓口です。
-      </p>
+    <CrayonPage color={COLORS.green}>
+      <section className="sp-hero">
+        <span className="sp-hero-glyph" aria-hidden="true">削</span>
+        <h1 className="sp-h1">削除依頼</h1>
+        <p className="sp-lead">
+          本サイト上の投稿が
+          <Link href="/guidelines" style={{ color: "#2B5EA7", fontWeight: 700, textDecoration: "underline", margin: "0 3px" }}>投稿ガイドライン</Link>
+          に違反していると考える場合の受付窓口です。
+        </p>
+      </section>
 
-      <div className="bg-amber-50 border border-amber-200 rounded p-4 text-xs space-y-2 mb-6">
-        <p className="font-bold text-amber-900">削除依頼にあたって</p>
-        <ul className="list-disc pl-5 space-y-1 text-amber-900 leading-relaxed">
-          <li>ガイドラインに合致した正当な批判は、原則として削除しません。</li>
-          <li>
-            本サイトは個人で1人で運営しております。原則として5営業日以内に判断結果をお知らせしますが、業務状況により<strong>1〜2週間お時間をいただく場合があります</strong>。
-          </li>
-          <li>
-            判断が困難な場合、投稿者に意見照会を行うことがあります（情報流通プラットフォーム対処法（旧プロバイダ責任制限法）の趣旨に基づく手続き）。
-          </li>
-          <li>
-            削除依頼は<strong>原則として本フォームから受け付けます</strong>。ただし、フォームが表示されない・送信できない場合に限り、
-            <strong>info@kokkaimap.jp</strong>
-            へのメールでも受け付けます。電話、SNS、第三者経由での削除依頼には対応しません。
-          </li>
-        </ul>
-      </div>
-
-      <Suspense
-        fallback={
-          <div className="text-sm text-muted-foreground">読み込み中…</div>
-        }
-      >
-        <TakedownForm />
-      </Suspense>
-
-      <noscript>
-        <div className="mt-6 bg-amber-50 border border-amber-200 rounded p-4 text-sm leading-relaxed text-amber-900">
-          フォームの利用には JavaScript が必要です。フォームが表示されない場合は{" "}
-          <strong>info@kokkaimap.jp</strong>{" "}
-          まで、対象URL・理由・お名前・連絡先を記載してご連絡ください。
+      <main className="sp-main">
+        <div style={{ borderRadius: 16, padding: "16px 18px", background: "#FDF5E1", border: "2px solid #E9D8AE" }}>
+          <p style={{ margin: "0 0 8px", fontWeight: 900, color: "#8a6d2f" }}>削除依頼にあたって</p>
+          <ul style={{ margin: 0, paddingLeft: 20, listStyle: "disc", display: "flex", flexDirection: "column", gap: 5, fontSize: 12.5, fontWeight: 500, color: "#6b5a33", lineHeight: 1.85 }}>
+            <li>ガイドラインに合致した正当な批判は、原則として削除しません。</li>
+            <li>本サイトは個人で1人で運営しております。原則として5営業日以内に判断結果をお知らせしますが、業務状況により<strong>1〜2週間お時間をいただく場合があります</strong>。</li>
+            <li>判断が困難な場合、投稿者に意見照会を行うことがあります（情報流通プラットフォーム対処法（旧プロバイダ責任制限法）の趣旨に基づく手続き）。</li>
+            <li>削除依頼は<strong>原則として本フォームから受け付けます</strong>。ただし、フォームが表示されない・送信できない場合に限り、<strong>info@kokkaimap.jp</strong>へのメールでも受け付けます。電話、SNS、第三者経由での削除依頼には対応しません。</li>
+          </ul>
         </div>
-      </noscript>
-    </div>
+
+        <Suspense
+          fallback={
+            <div style={{ fontSize: 14, fontWeight: 700, color: "#8A7E68" }}>読み込み中…</div>
+          }
+        >
+          <TakedownForm />
+        </Suspense>
+
+        <noscript>
+          <div style={{ borderRadius: 16, padding: "16px 18px", background: "#FDF5E1", border: "2px solid #E9D8AE", fontSize: 14, fontWeight: 500, color: "#6b5a33", lineHeight: 1.85 }}>
+            フォームの利用には JavaScript が必要です。フォームが表示されない場合は{" "}
+            <strong>info@kokkaimap.jp</strong>{" "}
+            まで、対象URL・理由・お名前・連絡先を記載してご連絡ください。
+          </div>
+        </noscript>
+      </main>
+    </CrayonPage>
   );
 }

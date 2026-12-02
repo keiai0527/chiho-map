@@ -1,3 +1,6 @@
+import { CrayonPage } from "../preview/machi-home/crayon";
+import { COLORS } from "../preview/machi-home/machi-data";
+
 export const metadata = {
   title: "利用規約 | 地方議員マップ",
 };
@@ -85,21 +88,26 @@ export default function TermsPage() {
   ];
 
   return (
-    <div className="max-w-3xl mx-auto px-4 py-10">
-      <h1 className="text-2xl font-bold text-primary mb-8">
-        地方議員マップ 利用規約
-      </h1>
-      <div className="space-y-5 text-sm leading-relaxed">
-        {articles.map((a) => (
-          <section key={a.title}>
-            <h2 className="font-bold text-primary mb-1">{a.title}</h2>
-            <p>{a.body}</p>
-          </section>
-        ))}
-        <p className="text-xs text-muted-foreground border-t border-border pt-4">
-          施行日：{new Date().toISOString().slice(0, 10)}
-        </p>
-      </div>
-    </div>
+    <CrayonPage color={COLORS.green}>
+      <section className="sp-hero">
+        <span className="sp-hero-glyph" aria-hidden="true">規</span>
+        <h1 className="sp-h1">利用規約</h1>
+        <p className="sp-lead">地方議員マップ 利用規約</p>
+      </section>
+
+      <main className="sp-main">
+        <section className="sp-card" style={{ display: "flex", flexDirection: "column", gap: 18 }}>
+          {articles.map((a) => (
+            <section key={a.title}>
+              <h2 style={{ margin: "0 0 4px", fontSize: 15, fontWeight: 900, color: "#3A342B" }}>{a.title}</h2>
+              <p style={{ margin: 0, fontSize: 14, fontWeight: 500, color: "#4a4437", lineHeight: 1.95 }}>{a.body}</p>
+            </section>
+          ))}
+          <p style={{ margin: 0, paddingTop: 16, borderTop: "1px solid #EFE3CB", fontSize: 12.5, fontWeight: 500, color: "#8A7E68" }}>
+            施行日：2026-05-29
+          </p>
+        </section>
+      </main>
+    </CrayonPage>
   );
 }

@@ -8,6 +8,15 @@ const nextConfig: NextConfig = {
   // ISRを使わない: データ更新は再デプロイで反映する運用
   experimental: {},
 
+  // 本番トップ「/」をまち型クレヨン版（/preview/machi-home）で配信。URLは chihogiin.jp のまま。
+  // 旧くわしい版トップは /detail で、旧やさしい版（preview/new）は /preview/new で引き続き見られる。
+  // 戻すときは destination を /preview/new に戻すだけ。
+  async rewrites() {
+    return {
+      beforeFiles: [{ source: "/", destination: "/preview/machi-home" }],
+    };
+  },
+
   // セキュリティヘッダ（公開前監査で追加）
   // - X-Frame-Options: クリックジャッキング対策
   // - X-Content-Type-Options: MIME sniffing 攻撃対策

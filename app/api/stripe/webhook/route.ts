@@ -11,7 +11,11 @@ import {
   findQueueByReviewId,
   recordStripeEvent,
   addLog,
+  recordReviewPaymentProcessed,
+  claimInitialReviewNotification,
+  releaseInitialReviewNotification,
 } from "@/lib/server-store";
+import { sendReviewMail } from "@/lib/review-notify";
 
 /**
  * Stripe webhook（地方議員マップ用）
@@ -97,60 +101,67 @@ async function handleCheckoutCompleted(session: Stripe.Checkout.Session) {
       console.warn("[stripe-webhook] review not found for session", session.id);
       return;
     }
-    if (review.status !== "pending_payment") return;
 
-    // β版の方針: 機微キーワードの有無にかかわらず全件を運営者事前審査キューへ。
-    // 自動公開は危険（政治家への口コミは法的・中立性リスクが高い）。
-    const hasFlags = review.flags.length > 0;
-    await promoteReviewAfterPayment(review.id, "under_review");
-    const existing = await findQueueByReviewId(review.id);
-    if (!existing) {
-      await addToQueue({
-        id: `q-${crypto.randomUUID()}`,
-        reviewId: review.id,
-        memberId: review.memberId,
-        content: review.content,
-        rating: review.rating,
-        caseType: review.caseType,
-        autoFlags: review.flags,
+    // 監査用タイムスタンプを常に記録（冪等）。
+    await recordReviewPaymentProcessed(review.id);
+
+    // pending_payment のときだけ昇格・キュー追加・ログ。
+    // β版方針: 全件を運営者事前審査キューへ（自動公開しない）。
+    if (review.status === "pending_payment") {
+      await promoteReviewAfterPayment(review.id, "under_review");
+      const existing = await findQueueByReviewId(review.id);
+      if (!existing) {
+        await addToQueue({
+          id: `q-${crypto.randomUUID()}`,
+          reviewId: review.id,
+          memberId: review.memberId,
+          content: review.content,
+          rating: review.rating,
+          caseType: review.caseType,
+          autoFlags: review.flags,
+        });
+      }
+      await addLog({
+        id: `log-${crypto.randomUUID()}`,
+        actionType: "review-paid",
+        decisionReason: `Stripe payment confirmed (${mode})`,
+        operator: "system:stripe-webhook",
+        relatedReviewId: review.id,
+        snapshot: {
+          sessionId: session.id,
+          amount: session.amount_total,
+          currency: session.currency,
+          livemode: session.livemode,
+        },
       });
     }
-    await addLog({
-      id: `log-${crypto.randomUUID()}`,
-      actionType: "review-paid",
-      decisionReason: `Stripe payment confirmed (${mode})`,
-      operator: "system:stripe-webhook",
-      relatedReviewId: review.id,
-      snapshot: {
-        sessionId: session.id,
-        amount: session.amount_total,
-        currency: session.currency,
-        livemode: session.livemode,
-      },
-    });
-    // 運営者通知メール: 72時間以内の事前審査責務を忘れないため、
-    // donation_chiho と同様に通知を出す（クラウド監査官指摘 2026-05-31）。
-    const flagsText = hasFlags
-      ? `\n自動検出フラグ: ${review.flags.join(", ")}`
-      : "";
-    await sendOperatorMail({
-      subject: `【地方議員マップ】口コミ審査キューに追加されました（${review.memberId}${session.livemode ? "" : " / テスト"}）`,
-      text: [
-        `口コミの決済が完了し、事前審査キューに追加されました。72時間以内に判定をお願いします。`,
-        ``,
-        `議員ID: ${review.memberId}`,
-        `レビューID: ${review.id}`,
-        `評価: ${review.rating ?? "(なし)"}`,
-        `分類: ${review.caseType ?? "(なし)"}${flagsText}`,
-        `本文（先頭120文字）: ${review.content.slice(0, 120)}${review.content.length > 120 ? "…" : ""}`,
-        ``,
-        `Stripe session: ${session.id}`,
-        `モード: ${session.livemode ? "本番 (livemode)" : "テスト (test mode)"}`,
-        ``,
-        `管理画面（審査キュー）:`,
-        `https://chihogiin.jp/op-console-demo`,
-      ].join("\n"),
-    });
+
+    // ===== 運営者への初回通知（確実に1回だけ）=====
+    // claim を取れた側だけが送る（Webhook と /sent が競合しても二重送信しない）。
+    const finalStatus =
+      review.status === "pending_payment" ? "under_review" : review.status;
+    if (finalStatus === "under_review" || finalStatus === "published") {
+      const claimed = await claimInitialReviewNotification(review.id);
+      if (claimed) {
+        try {
+          await sendReviewMail(
+            { ...review, status: finalStatus },
+            { livemode: session.livemode, variant: "new" },
+          );
+          await addLog({
+            id: `log-${crypto.randomUUID()}`,
+            actionType: "review-notified",
+            decisionReason: `initial operator notification (${mode})`,
+            operator: "system:stripe-webhook",
+            relatedReviewId: review.id,
+            snapshot: { sessionId: session.id, finalStatus },
+          });
+        } catch (e) {
+          console.error("[stripe-webhook] review operator mail failed:", e);
+          await releaseInitialReviewNotification(review.id).catch(() => {});
+        }
+      }
+    }
   } else if (kind === "donation_chiho") {
     const amount = session.amount_total ?? 0;
     const currency = (session.currency ?? "jpy").toUpperCase();

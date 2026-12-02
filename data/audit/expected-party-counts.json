@@ -1,7 +1,7 @@
 {
   "$schema": "市×政党 別の期待議員数。データ更新時の乖離検出に使う。±3名以上ずれたら warning。",
-  "$updatedAt": "2026-05-29",
-  "$note": "初版データ抽出直後の実数で校正。今後データ更新時にこの値と比較して急変を検出する。混合会派の partyId 暫定処理（合計約60名）も含む現状値。",
+  "$updatedAt": "2026-07-10",
+  "$note": "市×政党 別の期待議員数。データ更新時の乖離検出に使う。±3名以上ずれたら warning。2026-07-10: 全10市で合同会派(複数政党会派)を partyId=coalition に統一。",
   "expectations": [
     {
       "cityId": "osaka",
@@ -9,7 +9,7 @@
       "byParty": {
         "ishin": 42,
         "komei": 17,
-        "ldp": 15,
+        "coalition": 15,
         "jcp": 2,
         "independent": 1,
         "regional": 4
@@ -19,27 +19,27 @@
       "cityId": "nagoya",
       "totalApprox": 68,
       "byParty": {
+        "coalition": 17,
         "ldp": 23,
-        "cdp": 17,
-        "komei": 12,
+        "ishin": 1,
         "genzei": 8,
-        "regional": 4,
+        "komei": 12,
         "jcp": 3,
-        "ishin": 1
+        "regional": 4
       }
     },
     {
       "cityId": "yokohama",
       "totalApprox": 86,
       "byParty": {
-        "ldp": 32,
-        "komei": 15,
-        "cdp": 10,
-        "ishin": 8,
-        "dpp": 6,
         "independent": 6,
+        "komei": 15,
+        "ldp": 32,
         "jcp": 5,
-        "regional": 4
+        "coalition": 7,
+        "cdp": 11,
+        "regional": 4,
+        "dpp": 6
       }
     },
     {
@@ -47,25 +47,97 @@
       "totalApprox": 60,
       "byParty": {
         "ldp": 21,
-        "komei": 12,
-        "cdp": 11,
+        "ishin": 3,
         "independent": 5,
+        "coalition": 11,
+        "komei": 12,
         "jcp": 4,
-        "regional": 4,
-        "ishin": 3
+        "regional": 4
       }
     },
     {
       "cityId": "sapporo",
       "totalApprox": 67,
       "byParty": {
-        "ldp": 25,
-        "cdp": 17,
-        "komei": 10,
-        "jcp": 7,
-        "regional": 4,
+        "coalition": 17,
         "independent": 3,
+        "ldp": 25,
+        "jcp": 7,
+        "komei": 10,
+        "regional": 4,
         "ishin": 1
+      }
+    },
+    {
+      "cityId": "kobe",
+      "totalApprox": 64,
+      "byParty": {
+        "komei": 12,
+        "ldp": 16,
+        "ishin": 12,
+        "jcp": 9,
+        "regional": 13,
+        "independent": 2
+      }
+    },
+    {
+      "cityId": "kawasaki",
+      "totalApprox": 59,
+      "byParty": {
+        "ldp": 16,
+        "coalition": 19,
+        "independent": 5,
+        "jcp": 8,
+        "komei": 11
+      }
+    },
+    {
+      "cityId": "saitama",
+      "totalApprox": 59,
+      "byParty": {
+        "coalition": 12,
+        "ldp": 18,
+        "komei": 11,
+        "ishin": 4,
+        "independent": 8,
+        "jcp": 6
+      }
+    },
+    {
+      "cityId": "hiroshima",
+      "totalApprox": 51,
+      "byParty": {
+        "regional": 12,
+        "coalition": 21,
+        "komei": 8,
+        "jcp": 5,
+        "independent": 2,
+        "ishin": 3
+      }
+    },
+    {
+      "cityId": "sendai",
+      "totalApprox": 55,
+      "byParty": {
+        "coalition": 15,
+        "independent": 1,
+        "regional": 2,
+        "ldp": 14,
+        "komei": 9,
+        "jcp": 5,
+        "ishin": 5,
+        "cdp": 4
+      }
+    },
+    {
+      "cityId": "kyoto",
+      "totalApprox": 67,
+      "byParty": {
+        "ldp": 19,
+        "jcp": 14,
+        "komei": 11,
+        "independent": 7,
+        "unknown": 16
       }
     }
   ]

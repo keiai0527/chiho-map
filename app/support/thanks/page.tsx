@@ -1,5 +1,6 @@
-import Link from "next/link";
 import { stripe } from "@/lib/stripe";
+import { CrayonPage } from "../../preview/machi-home/crayon";
+import { COLORS } from "../../preview/machi-home/machi-data";
 
 export const dynamic = "force-dynamic";
 
@@ -35,50 +36,44 @@ export default async function ThanksPage({
   }
 
   return (
-    <div className="max-w-xl mx-auto px-4 py-16 text-center">
-      <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-rose-500 flex items-center justify-center text-3xl text-white">
-        ♥
-      </div>
-      <h1 className="text-2xl font-bold text-primary mb-3">
-        応援ありがとうございました
-      </h1>
-      {amount && isPaid && (
-        <p className="text-base text-muted-foreground mb-2">
-          <strong className="text-accent text-xl">
-            ¥{amount.toLocaleString()}
-          </strong>{" "}
-          をご応援いただきました。
+    <CrayonPage color={COLORS.green} backHref="/" backLabel="← トップにもどる">
+      <section className="sp-hero">
+        <span className="sp-hero-glyph" aria-hidden="true">♥</span>
+        <h1 className="sp-h1">応援ありがとうございました</h1>
+        <p className="sp-lead">
+          {amount && isPaid && (
+            <>
+              <strong style={{ color: "#3E8E5C", fontSize: 22 }}>¥{amount.toLocaleString()}</strong> をご応援いただきました。
+              <br />
+            </>
+          )}
+          {donorName && (
+            <>
+              {donorName} さん、ありがとうございます。
+              <br />
+            </>
+          )}
+          いただいた応援金は、地方議員マップの運営費（サーバー・データ整備・法務確認等）に大切に使わせていただきます。
         </p>
-      )}
-      {donorName && (
-        <p className="text-sm text-muted-foreground mb-4">
-          {donorName} さん、ありがとうございます。
-        </p>
-      )}
-      <p className="text-sm text-muted-foreground leading-relaxed mb-6">
-        いただいた応援金は、地方議員マップの運営費（サーバー・データ整備・法務確認等）に大切に使わせていただきます。
-      </p>
-      {isTestMode && (
-        <p className="text-xs text-amber-700 bg-amber-50 border border-amber-200 rounded p-2 max-w-sm mx-auto mb-6">
-          ⚠️ テストモードでの決済です。実際のカードへの請求は発生していません。
-        </p>
-      )}
-      <div className="flex justify-center gap-3">
-        <Link
-          href="/"
-          className="bg-accent text-white px-5 py-2.5 rounded hover:bg-accent/90 text-sm"
-        >
-          トップに戻る
-        </Link>
-        <a
-          href="https://kokkaimap.jp"
-          target="_blank"
-          rel="noopener"
-          className="text-sm text-muted-foreground self-center hover:text-primary"
-        >
-          国会議員マップ →
-        </a>
-      </div>
-    </div>
+      </section>
+
+      <main className="sp-main">
+        {isTestMode && (
+          <section className="sp-card" style={{ background: "#FDF5E1", borderColor: "#E9D8AE", textAlign: "center" }}>
+            <p style={{ margin: 0, fontSize: 13, fontWeight: 700, color: "#8a6d2f", lineHeight: 1.8 }}>
+              テストモードでの決済です。実際のカードへの請求は発生していません。
+            </p>
+          </section>
+        )}
+
+        <section className="sp-cta-band">
+          <p className="sp-cta-lead">これからも地方議員マップをよろしくお願いします。</p>
+          <div className="sp-cta-row">
+            <a className="sp-cta sp-cta-primary" href="/">トップに戻る</a>
+            <a className="sp-cta sp-cta-secondary" href="https://kokkaimap.jp" target="_blank" rel="noopener">国会議員マップ →</a>
+          </div>
+        </section>
+      </main>
+    </CrayonPage>
   );
 }

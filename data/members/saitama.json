@@ -1,0 +1,797 @@
+[
+  {
+    "id": "saitama-izumo-keiko",
+    "cityId": "saitama",
+    "name": "出雲 圭子",
+    "nameKana": "いずも けいこ",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "saitama-rikken-kokumin",
+    "electoralDistrict": "西区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-inagawa-satomi",
+    "cityId": "saitama",
+    "name": "稲川 智美",
+    "nameKana": "いながわ さとみ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "saitama-ldp",
+    "electoralDistrict": "西区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-uesannobu-akira",
+    "cityId": "saitama",
+    "name": "上三信 彰",
+    "nameKana": "うえさんのぶ あきら",
+    "partyId": "komei",
+    "parliamentaryGroupId": "saitama-komei",
+    "electoralDistrict": "西区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-kanai-yasuhiro",
+    "cityId": "saitama",
+    "name": "金井 康博",
+    "nameKana": "かない やすひろ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "saitama-ldp",
+    "electoralDistrict": "西区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-aikawa-ayaka",
+    "cityId": "saitama",
+    "name": "相川 綾香",
+    "nameKana": "あいかわ あやか",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "saitama-rikken-kokumin",
+    "electoralDistrict": "北区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-itou-manabu",
+    "cityId": "saitama",
+    "name": "伊藤 仕",
+    "nameKana": "いとう まなぶ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "saitama-ldp",
+    "electoralDistrict": "北区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-kawasaki-terumasa",
+    "cityId": "saitama",
+    "name": "川崎 照正",
+    "nameKana": "かわさき てるまさ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "saitama-ldp",
+    "electoralDistrict": "北区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-seki-hiromi",
+    "cityId": "saitama",
+    "name": "関 ひろみ",
+    "nameKana": "せき ひろみ",
+    "partyId": "komei",
+    "parliamentaryGroupId": "saitama-komei",
+    "electoralDistrict": "北区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-horikawa-tomoyoshi",
+    "cityId": "saitama",
+    "name": "堀川 友良",
+    "nameKana": "ほりかわ ともよし",
+    "partyId": "ishin",
+    "parliamentaryGroupId": "saitama-ishin",
+    "electoralDistrict": "北区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-yoshida-ichirou",
+    "cityId": "saitama",
+    "name": "吉田 一郎",
+    "nameKana": "よしだ いちろう",
+    "partyId": "independent",
+    "parliamentaryGroupId": "saitama-independent",
+    "electoralDistrict": "北区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-saeki-kazumi",
+    "cityId": "saitama",
+    "name": "佐伯 加寿美",
+    "nameKana": "さえき かずみ",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "saitama-rikken-kokumin",
+    "electoralDistrict": "大宮区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-shibuya-yoshitaka",
+    "cityId": "saitama",
+    "name": "渋谷 佳孝",
+    "nameKana": "しぶや よしたか",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "saitama-ldp",
+    "electoralDistrict": "大宮区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-shindou-nobuo",
+    "cityId": "saitama",
+    "name": "新藤 信夫",
+    "nameKana": "しんどう のぶお",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "saitama-ldp",
+    "electoralDistrict": "大宮区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-nishiyama-sachiyo",
+    "cityId": "saitama",
+    "name": "西山 幸代",
+    "nameKana": "にしやま さちよ",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "saitama-rikken-kokumin",
+    "electoralDistrict": "大宮区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-hattori-tsuyoshi",
+    "cityId": "saitama",
+    "name": "服部 剛",
+    "nameKana": "はっとり つよし",
+    "partyId": "komei",
+    "parliamentaryGroupId": "saitama-komei",
+    "electoralDistrict": "大宮区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-komoriya-masaru",
+    "cityId": "saitama",
+    "name": "小森谷 優",
+    "nameKana": "こもりや まさる",
+    "partyId": "komei",
+    "parliamentaryGroupId": "saitama-komei",
+    "electoralDistrict": "見沼区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-saitou-kenichi",
+    "cityId": "saitama",
+    "name": "斉藤 健一",
+    "nameKana": "さいとう けんいち",
+    "partyId": "komei",
+    "parliamentaryGroupId": "saitama-komei",
+    "electoralDistrict": "見沼区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-sasaki-satomi",
+    "cityId": "saitama",
+    "name": "佐々木 郷美",
+    "nameKana": "ささき さとみ",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "saitama-rikken-kokumin",
+    "electoralDistrict": "見沼区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-takako-kei",
+    "cityId": "saitama",
+    "name": "高子 景",
+    "nameKana": "たかこ けい",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "saitama-ldp",
+    "electoralDistrict": "見沼区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-tsurusaki-toshiyasu",
+    "cityId": "saitama",
+    "name": "鶴崎 敏康",
+    "nameKana": "つるさき としやす",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "saitama-ldp",
+    "electoralDistrict": "見沼区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-toba-megumi",
+    "cityId": "saitama",
+    "name": "鳥羽 恵",
+    "nameKana": "とば めぐみ",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "saitama-jcp",
+    "electoralDistrict": "見沼区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-nakayama-kinya",
+    "cityId": "saitama",
+    "name": "中山 欽哉",
+    "nameKana": "なかやま きんや",
+    "partyId": "independent",
+    "parliamentaryGroupId": "saitama-mushozoku-mirai",
+    "electoralDistrict": "見沼区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-mikami-takashi",
+    "cityId": "saitama",
+    "name": "三神 尊志",
+    "nameKana": "みかみ たかし",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "saitama-rikken-kokumin",
+    "electoralDistrict": "見沼区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-satou-jun",
+    "cityId": "saitama",
+    "name": "佐藤 潤",
+    "nameKana": "さとう じゅん",
+    "partyId": "independent",
+    "parliamentaryGroupId": "saitama-independent",
+    "electoralDistrict": "中央区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-takayanagi-toshiya",
+    "cityId": "saitama",
+    "name": "高柳 俊哉",
+    "nameKana": "たかやなぎ としや",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "saitama-rikken-kokumin",
+    "electoralDistrict": "中央区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-takekoshi-ren",
+    "cityId": "saitama",
+    "name": "竹腰 連",
+    "nameKana": "たけこし れん",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "saitama-jcp",
+    "electoralDistrict": "中央区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-terukina-hiroshi",
+    "cityId": "saitama",
+    "name": "照喜納 弘志",
+    "nameKana": "てるきな ひろし",
+    "partyId": "komei",
+    "parliamentaryGroupId": "saitama-komei",
+    "electoralDistrict": "中央区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-nakayama-junichi",
+    "cityId": "saitama",
+    "name": "中山 淳一",
+    "nameKana": "なかやま じゅんいち",
+    "partyId": "independent",
+    "parliamentaryGroupId": "saitama-independent",
+    "electoralDistrict": "中央区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-oonuki-tazuko",
+    "cityId": "saitama",
+    "name": "大貫 田鶴子",
+    "nameKana": "おおぬき たづこ",
+    "partyId": "komei",
+    "parliamentaryGroupId": "saitama-komei",
+    "electoralDistrict": "桜区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-kubo-miki",
+    "cityId": "saitama",
+    "name": "久保 美樹",
+    "nameKana": "くぼ みき",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "saitama-jcp",
+    "electoralDistrict": "桜区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-sakamoto-katsumi",
+    "cityId": "saitama",
+    "name": "阪本 克己",
+    "nameKana": "さかもと かつみ",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "saitama-rikken-kokumin",
+    "electoralDistrict": "桜区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-dobashi-yuuji",
+    "cityId": "saitama",
+    "name": "土橋 勇司",
+    "nameKana": "どばし ゆうじ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "saitama-ldp",
+    "electoralDistrict": "桜区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-aoba-kenji",
+    "cityId": "saitama",
+    "name": "青羽 健仁",
+    "nameKana": "あおば けんじ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "saitama-ldp",
+    "electoralDistrict": "浦和区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-ikeda-megumi",
+    "cityId": "saitama",
+    "name": "池田 めぐみ",
+    "nameKana": "いけだ めぐみ",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "saitama-jcp",
+    "electoralDistrict": "浦和区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-kitaoka-kujuu",
+    "cityId": "saitama",
+    "name": "北岡 久住",
+    "nameKana": "きたおか くじゅう",
+    "partyId": "ishin",
+    "parliamentaryGroupId": "saitama-ishin",
+    "electoralDistrict": "浦和区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-koyanagi-yoshifumi",
+    "cityId": "saitama",
+    "name": "小柳 嘉文",
+    "nameKana": "こやなぎ よしふみ",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "saitama-rikken-kokumin",
+    "electoralDistrict": "浦和区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-soeno-fumiko",
+    "cityId": "saitama",
+    "name": "添野 ふみ子",
+    "nameKana": "そえの ふみこ",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "saitama-rikken-kokumin",
+    "electoralDistrict": "浦和区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-hoashi-kazuyuki",
+    "cityId": "saitama",
+    "name": "帆足 和之",
+    "nameKana": "ほあし かずゆき",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "saitama-ldp",
+    "electoralDistrict": "浦和区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-yanaka-nobuto",
+    "cityId": "saitama",
+    "name": "谷中 信人",
+    "nameKana": "やなか のぶと",
+    "partyId": "komei",
+    "parliamentaryGroupId": "saitama-komei",
+    "electoralDistrict": "浦和区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-okemoto-daisuke",
+    "cityId": "saitama",
+    "name": "桶本 大輔",
+    "nameKana": "おけもと だいすけ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "saitama-ldp",
+    "electoralDistrict": "南区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-onoue-takaaki",
+    "cityId": "saitama",
+    "name": "尾上 貴明",
+    "nameKana": "おのうえ たかあき",
+    "partyId": "komei",
+    "parliamentaryGroupId": "saitama-komei",
+    "electoralDistrict": "南区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-kaneko-akiyo",
+    "cityId": "saitama",
+    "name": "金子 昭代",
+    "nameKana": "かねこ あきよ",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "saitama-jcp",
+    "electoralDistrict": "南区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-kawamura-jun",
+    "cityId": "saitama",
+    "name": "川村 準",
+    "nameKana": "かわむら じゅん",
+    "partyId": "independent",
+    "parliamentaryGroupId": "saitama-independent",
+    "electoralDistrict": "南区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-satou-manami",
+    "cityId": "saitama",
+    "name": "佐藤 真実",
+    "nameKana": "さとう まなみ",
+    "partyId": "independent",
+    "parliamentaryGroupId": "saitama-mushozoku-mirai",
+    "electoralDistrict": "南区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-tsuwano-masako",
+    "cityId": "saitama",
+    "name": "津和野 眞佐子",
+    "nameKana": "つわの まさこ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "saitama-ldp",
+    "electoralDistrict": "南区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-hagiwara-akihiro",
+    "cityId": "saitama",
+    "name": "萩原 章弘",
+    "nameKana": "はぎわら あきひろ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "saitama-ldp",
+    "electoralDistrict": "南区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-hamaguchi-kenji",
+    "cityId": "saitama",
+    "name": "浜口 健司",
+    "nameKana": "はまぐち けんじ",
+    "partyId": "independent",
+    "parliamentaryGroupId": "saitama-independent",
+    "electoralDistrict": "南区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-yoshimura-gousuke",
+    "cityId": "saitama",
+    "name": "吉村 豪介",
+    "nameKana": "よしむら ごうすけ",
+    "partyId": "ishin",
+    "parliamentaryGroupId": "saitama-ishin",
+    "electoralDistrict": "南区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-akiyama-tomohiko",
+    "cityId": "saitama",
+    "name": "秋山 朋彦",
+    "nameKana": "あきやま ともひこ",
+    "partyId": "ishin",
+    "parliamentaryGroupId": "saitama-ishin",
+    "electoralDistrict": "緑区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-ishizeki-hiroomi",
+    "cityId": "saitama",
+    "name": "石関 洋臣",
+    "nameKana": "いしぜき ひろおみ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "saitama-ldp",
+    "electoralDistrict": "緑区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-kamisaka-tatsuaki",
+    "cityId": "saitama",
+    "name": "神坂 達成",
+    "nameKana": "かみさか たつあき",
+    "partyId": "komei",
+    "parliamentaryGroupId": "saitama-komei",
+    "electoralDistrict": "緑区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-tsuzuki-ryouta",
+    "cityId": "saitama",
+    "name": "都築 龍太",
+    "nameKana": "つづき りょうた",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "saitama-ldp",
+    "electoralDistrict": "緑区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-tsutsumi-hideki",
+    "cityId": "saitama",
+    "name": "堤 日出喜",
+    "nameKana": "つつみ ひでき",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "saitama-rikken-kokumin",
+    "electoralDistrict": "緑区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-matsumura-toshio",
+    "cityId": "saitama",
+    "name": "松村 敏夫",
+    "nameKana": "まつむら としお",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "saitama-jcp",
+    "electoralDistrict": "緑区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-arai-morio",
+    "cityId": "saitama",
+    "name": "新井 森夫",
+    "nameKana": "あらい もりお",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "saitama-ldp",
+    "electoralDistrict": "岩槻区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-ehara-daisuke",
+    "cityId": "saitama",
+    "name": "江原 大輔",
+    "nameKana": "えはら だいすけ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "saitama-ldp",
+    "electoralDistrict": "岩槻区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-satou-seijirou",
+    "cityId": "saitama",
+    "name": "佐藤 征治郎",
+    "nameKana": "さとう せいじろう",
+    "partyId": "independent",
+    "parliamentaryGroupId": "saitama-independent",
+    "electoralDistrict": "岩槻区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-matsumoto-shou",
+    "cityId": "saitama",
+    "name": "松本 翔",
+    "nameKana": "まつもと しょう",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "saitama-rikken-kokumin",
+    "electoralDistrict": "岩槻区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "saitama-yoshida-hitoshi",
+    "cityId": "saitama",
+    "name": "吉田 一志",
+    "nameKana": "よしだ ひとし",
+    "partyId": "komei",
+    "parliamentaryGroupId": "saitama-komei",
+    "electoralDistrict": "岩槻区",
+    "source": {
+      "url": "https://www.city.saitama.lg.jp/gikai/001/002/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  }
+]

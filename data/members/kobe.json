@@ -1,0 +1,924 @@
+[
+  {
+    "id": "kobe-iwasa-kenya",
+    "cityId": "kobe",
+    "name": "岩佐 けんや",
+    "nameKana": "いわさ けんや",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kobe-komei",
+    "electoralDistrict": "東灘区",
+    "termsServed": 1,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-uehata-norihiro",
+    "cityId": "kobe",
+    "name": "上畠 寛弘",
+    "nameKana": "うえはた のりひろ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kobe-ldp",
+    "electoralDistrict": "東灘区",
+    "termsServed": 3,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-oono-youhei",
+    "cityId": "kobe",
+    "name": "大野 陽平",
+    "nameKana": "おおの ようへい",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kobe-ldp",
+    "electoralDistrict": "東灘区",
+    "termsServed": 2,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-sotomi-kaizou",
+    "cityId": "kobe",
+    "name": "外海 開三",
+    "nameKana": "そとみ かいぞう",
+    "partyId": "ishin",
+    "parliamentaryGroupId": "kobe-ishin",
+    "electoralDistrict": "東灘区",
+    "termsServed": 3,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-nanno-yuuko",
+    "cityId": "kobe",
+    "name": "なんの ゆうこ",
+    "nameKana": "なんの ゆうこ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kobe-ldp",
+    "electoralDistrict": "東灘区",
+    "termsServed": 1,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-nishi-tadasu",
+    "cityId": "kobe",
+    "name": "西 ただす",
+    "nameKana": "にし ただす",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kobe-jcp",
+    "electoralDistrict": "東灘区",
+    "termsServed": 5,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-hirata-tadashi",
+    "cityId": "kobe",
+    "name": "平田 正",
+    "nameKana": "ひらた ただし",
+    "partyId": "ishin",
+    "parliamentaryGroupId": "kobe-ishin",
+    "electoralDistrict": "東灘区",
+    "termsServed": 1,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-matsumoto-noriko",
+    "cityId": "kobe",
+    "name": "松本 のり子",
+    "nameKana": "まつもと のりこ",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kobe-jcp",
+    "electoralDistrict": "東灘区",
+    "termsServed": 7,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-yano-kouji",
+    "cityId": "kobe",
+    "name": "やの こうじ",
+    "nameKana": "やの こうじ",
+    "partyId": "regional",
+    "parliamentaryGroupId": "kobe-kobe-mirai",
+    "electoralDistrict": "東灘区",
+    "termsServed": 2,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-asai-mika",
+    "cityId": "kobe",
+    "name": "浅井 美佳",
+    "nameKana": "あさい みか",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kobe-ldp",
+    "electoralDistrict": "灘区",
+    "termsServed": 1,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-ajiguchi-toshiyuki",
+    "cityId": "kobe",
+    "name": "味口 としゆき",
+    "nameKana": "あじぐち としゆき",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kobe-jcp",
+    "electoralDistrict": "灘区",
+    "termsServed": 4,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-isayama-daisuke",
+    "cityId": "kobe",
+    "name": "諫山 大介",
+    "nameKana": "いさやま だいすけ",
+    "partyId": "regional",
+    "parliamentaryGroupId": "kobe-kobe-mirai",
+    "electoralDistrict": "灘区",
+    "termsServed": 3,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-kawaguchi-masaru",
+    "cityId": "kobe",
+    "name": "川口 まさる",
+    "nameKana": "かわぐち まさる",
+    "partyId": "regional",
+    "parliamentaryGroupId": "kobe-yakudo",
+    "electoralDistrict": "灘区",
+    "termsServed": 2,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-takase-katsuya",
+    "cityId": "kobe",
+    "name": "髙瀬 勝也",
+    "nameKana": "たかせ かつや",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kobe-komei",
+    "electoralDistrict": "灘区",
+    "termsServed": 4,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-yoshida-kengo",
+    "cityId": "kobe",
+    "name": "吉田 健吾",
+    "nameKana": "よしだ けんご",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kobe-ldp",
+    "electoralDistrict": "灘区",
+    "termsServed": 3,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-awahara-tomio",
+    "cityId": "kobe",
+    "name": "あわはら 富夫",
+    "nameKana": "あわはら とみお",
+    "partyId": "regional",
+    "parliamentaryGroupId": "kobe-tsunagu",
+    "electoralDistrict": "中央区",
+    "termsServed": 10,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-kawanami-tadakazu",
+    "cityId": "kobe",
+    "name": "河南 忠和",
+    "nameKana": "かわなみ ただかず",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kobe-ldp",
+    "electoralDistrict": "中央区",
+    "termsServed": 4,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-nomachi-keiichi",
+    "cityId": "kobe",
+    "name": "のまち 圭一",
+    "nameKana": "のまち けいいち",
+    "partyId": "ishin",
+    "parliamentaryGroupId": "kobe-ishin",
+    "electoralDistrict": "中央区",
+    "termsServed": 1,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-hagiwara-taizou",
+    "cityId": "kobe",
+    "name": "萩原 泰三",
+    "nameKana": "はぎわら たいぞう",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kobe-komei",
+    "electoralDistrict": "中央区",
+    "termsServed": 1,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-miki-shinjirou",
+    "cityId": "kobe",
+    "name": "三木 しんじろう",
+    "nameKana": "みき しんじろう",
+    "partyId": "ishin",
+    "parliamentaryGroupId": "kobe-ishin",
+    "electoralDistrict": "中央区",
+    "termsServed": 3,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-yokohata-kazuyuki",
+    "cityId": "kobe",
+    "name": "よこはた 和幸",
+    "nameKana": "よこはた かずゆき",
+    "partyId": "regional",
+    "parliamentaryGroupId": "kobe-kobe-mirai",
+    "electoralDistrict": "中央区",
+    "termsServed": 5,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-iwatani-shigenari",
+    "cityId": "kobe",
+    "name": "岩谷 しげなり",
+    "nameKana": "いわたに しげなり",
+    "partyId": "ishin",
+    "parliamentaryGroupId": "kobe-ishin",
+    "electoralDistrict": "兵庫区",
+    "termsServed": 1,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-ookawara-suzuko",
+    "cityId": "kobe",
+    "name": "大かわら 鈴子",
+    "nameKana": "おおかわら すずこ",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kobe-jcp",
+    "electoralDistrict": "兵庫区",
+    "termsServed": 6,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-sugano-yoshinori",
+    "cityId": "kobe",
+    "name": "菅野 吉記",
+    "nameKana": "すがの よしのり",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kobe-komei",
+    "electoralDistrict": "兵庫区",
+    "termsServed": 5,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-hirano-tatsuji",
+    "cityId": "kobe",
+    "name": "平野 達司",
+    "nameKana": "ひらの たつじ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kobe-ldp",
+    "electoralDistrict": "兵庫区",
+    "termsServed": 2,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-murakami-tatsuma",
+    "cityId": "kobe",
+    "name": "村上 立真",
+    "nameKana": "むらかみ たつま",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kobe-ldp",
+    "electoralDistrict": "兵庫区",
+    "termsServed": 2,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-asakura-etsuko",
+    "cityId": "kobe",
+    "name": "朝倉 えつ子",
+    "nameKana": "あさくら えつこ",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kobe-jcp",
+    "electoralDistrict": "北区",
+    "termsServed": 3,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-itou-megumi",
+    "cityId": "kobe",
+    "name": "伊藤 めぐみ",
+    "nameKana": "いとう めぐみ",
+    "partyId": "regional",
+    "parliamentaryGroupId": "kobe-kobe-mirai",
+    "electoralDistrict": "北区",
+    "termsServed": 3,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-uenaka-masako",
+    "cityId": "kobe",
+    "name": "植中 雅子",
+    "nameKana": "うえなか まさこ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kobe-ldp",
+    "electoralDistrict": "北区",
+    "termsServed": 3,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-uenaka-mikiko",
+    "cityId": "kobe",
+    "name": "うえなか 美貴子",
+    "nameKana": "うえなか みきこ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kobe-ldp",
+    "electoralDistrict": "北区",
+    "termsServed": 1,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-uehara-minami",
+    "cityId": "kobe",
+    "name": "上原 みなみ",
+    "nameKana": "うえはら みなみ",
+    "partyId": "independent",
+    "parliamentaryGroupId": "kobe-independent",
+    "electoralDistrict": "北区",
+    "termsServed": 3,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-doushita-toyoji",
+    "cityId": "kobe",
+    "name": "堂下 豊史",
+    "nameKana": "どうした とよじ",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kobe-komei",
+    "electoralDistrict": "北区",
+    "termsServed": 4,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-tokuyama-toshiko",
+    "cityId": "kobe",
+    "name": "徳山 敏子",
+    "nameKana": "とくやま としこ",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kobe-komei",
+    "electoralDistrict": "北区",
+    "termsServed": 3,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-yamamoto-norikazu",
+    "cityId": "kobe",
+    "name": "山本 のりかず",
+    "nameKana": "やまもと のりかず",
+    "partyId": "ishin",
+    "parliamentaryGroupId": "kobe-ishin",
+    "electoralDistrict": "北区",
+    "termsServed": 3,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-sakaguchi-akiko",
+    "cityId": "kobe",
+    "name": "坂口 有希子",
+    "nameKana": "さかぐち あきこ",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kobe-komei",
+    "electoralDistrict": "長田区",
+    "termsServed": 1,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-nagasawa-junichi",
+    "cityId": "kobe",
+    "name": "ながさわ 淳一",
+    "nameKana": "ながさわ じゅんいち",
+    "partyId": "ishin",
+    "parliamentaryGroupId": "kobe-ishin",
+    "electoralDistrict": "長田区",
+    "termsServed": 2,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-hirai-machiko",
+    "cityId": "kobe",
+    "name": "平井 真千子",
+    "nameKana": "ひらい まちこ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kobe-ldp",
+    "electoralDistrict": "長田区",
+    "termsServed": 5,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-morimoto-shin",
+    "cityId": "kobe",
+    "name": "森本 真",
+    "nameKana": "もりもと しん",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kobe-jcp",
+    "electoralDistrict": "長田区",
+    "termsServed": 6,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-ooi-toshihiro",
+    "cityId": "kobe",
+    "name": "大井 としひろ",
+    "nameKana": "おおい としひろ",
+    "partyId": "regional",
+    "parliamentaryGroupId": "kobe-yakudo",
+    "electoralDistrict": "須磨区",
+    "termsServed": 6,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-kadota-mayumi",
+    "cityId": "kobe",
+    "name": "門田 まゆみ",
+    "nameKana": "かどた まゆみ",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kobe-komei",
+    "electoralDistrict": "須磨区",
+    "termsServed": 2,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-kido-sadakazu",
+    "cityId": "kobe",
+    "name": "木戸 さだかず",
+    "nameKana": "きど さだかず",
+    "partyId": "regional",
+    "parliamentaryGroupId": "kobe-kobe-mirai",
+    "electoralDistrict": "須磨区",
+    "termsServed": 1,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-sumimoto-kazunori",
+    "cityId": "kobe",
+    "name": "住本 かずのり",
+    "nameKana": "すみもと かずのり",
+    "partyId": "ishin",
+    "parliamentaryGroupId": "kobe-ishin",
+    "electoralDistrict": "須磨区",
+    "termsServed": 3,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-maeda-akira",
+    "cityId": "kobe",
+    "name": "前田 あきら",
+    "nameKana": "まえだ あきら",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kobe-jcp",
+    "electoralDistrict": "須磨区",
+    "termsServed": 1,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-matsumoto-shuuji",
+    "cityId": "kobe",
+    "name": "松本 しゅうじ",
+    "nameKana": "まつもと しゅうじ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kobe-ldp",
+    "electoralDistrict": "須磨区",
+    "termsServed": 8,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-murano-seiichi",
+    "cityId": "kobe",
+    "name": "村野 誠一",
+    "nameKana": "むらの せいいち",
+    "partyId": "regional",
+    "parliamentaryGroupId": "kobe-atarashii-jimin",
+    "electoralDistrict": "須磨区",
+    "termsServed": 6,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-akada-katsunori",
+    "cityId": "kobe",
+    "name": "赤田 かつのり",
+    "nameKana": "あかだ かつのり",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kobe-jcp",
+    "electoralDistrict": "垂水区",
+    "termsServed": 4,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-okada-yuuji",
+    "cityId": "kobe",
+    "name": "岡田 ゆうじ",
+    "nameKana": "おかだ ゆうじ",
+    "partyId": "regional",
+    "parliamentaryGroupId": "kobe-atarashii-jimin",
+    "electoralDistrict": "垂水区",
+    "termsServed": 3,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-kawauchi-kiyonao",
+    "cityId": "kobe",
+    "name": "川内 清尚",
+    "nameKana": "かわうち きよなお",
+    "partyId": "regional",
+    "parliamentaryGroupId": "kobe-kobe-mirai",
+    "electoralDistrict": "垂水区",
+    "termsServed": 6,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-satou-machiko",
+    "cityId": "kobe",
+    "name": "さとう まちこ",
+    "nameKana": "さとう まちこ",
+    "partyId": "ishin",
+    "parliamentaryGroupId": "kobe-ishin",
+    "electoralDistrict": "垂水区",
+    "termsServed": 2,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-shirakuni-koutarou",
+    "cityId": "kobe",
+    "name": "しらくに 高太郎",
+    "nameKana": "しらくに こうたろう",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kobe-ldp",
+    "electoralDistrict": "垂水区",
+    "termsServed": 4,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-hara-naoki",
+    "cityId": "kobe",
+    "name": "原 直樹",
+    "nameKana": "はら なおき",
+    "partyId": "ishin",
+    "parliamentaryGroupId": "kobe-ishin",
+    "electoralDistrict": "垂水区",
+    "termsServed": 1,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-hirano-shouzan",
+    "cityId": "kobe",
+    "name": "平野 章三",
+    "nameKana": "ひらの しょうざん",
+    "partyId": "independent",
+    "parliamentaryGroupId": "kobe-independent",
+    "electoralDistrict": "垂水区",
+    "termsServed": 10,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-hosoya-noriyoshi",
+    "cityId": "kobe",
+    "name": "細谷 典功",
+    "nameKana": "ほそや のりよし",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kobe-komei",
+    "electoralDistrict": "垂水区",
+    "termsServed": 1,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-mibu-jun",
+    "cityId": "kobe",
+    "name": "壬生 潤",
+    "nameKana": "みぶ じゅん",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kobe-komei",
+    "electoralDistrict": "垂水区",
+    "termsServed": 6,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-kagawa-shinji",
+    "cityId": "kobe",
+    "name": "香川 真二",
+    "nameKana": "かがわ しんじ",
+    "partyId": "regional",
+    "parliamentaryGroupId": "kobe-tsunagu",
+    "electoralDistrict": "西区",
+    "termsServed": 2,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-kaji-yukio",
+    "cityId": "kobe",
+    "name": "かじ 幸夫",
+    "nameKana": "かじ ゆきお",
+    "partyId": "regional",
+    "parliamentaryGroupId": "kobe-kobe-mirai",
+    "electoralDistrict": "西区",
+    "termsServed": 2,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-kuroda-takeshi",
+    "cityId": "kobe",
+    "name": "黒田 武志",
+    "nameKana": "くろだ たけし",
+    "partyId": "ishin",
+    "parliamentaryGroupId": "kobe-ishin",
+    "electoralDistrict": "西区",
+    "termsServed": 3,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-takahashi-toshie",
+    "cityId": "kobe",
+    "name": "高橋 としえ",
+    "nameKana": "たかはし としえ",
+    "partyId": "ishin",
+    "parliamentaryGroupId": "kobe-ishin",
+    "electoralDistrict": "西区",
+    "termsServed": 3,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-bouike-tadashi",
+    "cityId": "kobe",
+    "name": "坊池 正",
+    "nameKana": "ぼういけ ただし",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kobe-ldp",
+    "electoralDistrict": "西区",
+    "termsServed": 5,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-miyata-kimiko",
+    "cityId": "kobe",
+    "name": "宮田 公子",
+    "nameKana": "みやた きみこ",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kobe-komei",
+    "electoralDistrict": "西区",
+    "termsServed": 1,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-morita-takiko",
+    "cityId": "kobe",
+    "name": "森田 たき子",
+    "nameKana": "もりた たきこ",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kobe-jcp",
+    "electoralDistrict": "西区",
+    "termsServed": 1,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-yamaguchi-yumi",
+    "cityId": "kobe",
+    "name": "山口 由美",
+    "nameKana": "やまぐち ゆみ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kobe-ldp",
+    "electoralDistrict": "西区",
+    "termsServed": 5,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-yamashita-tensei",
+    "cityId": "kobe",
+    "name": "山下 てんせい",
+    "nameKana": "やました てんせい",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kobe-ldp",
+    "electoralDistrict": "西区",
+    "termsServed": 4,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kobe-yoshida-kenji",
+    "cityId": "kobe",
+    "name": "吉田 謙治",
+    "nameKana": "よしだ けんじ",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kobe-komei",
+    "electoralDistrict": "西区",
+    "termsServed": 9,
+    "source": {
+      "url": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  }
+]

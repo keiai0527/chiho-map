@@ -29,3 +29,7 @@ tsconfig.tsbuildinfo
 data/audit/snapshots/*.json
 !data/audit/snapshots/.gitkeep
 .vercel
+
+# Claude Code のローカル状態・メモスナップショット（コミット・デプロイしない）
+.claude/
+.claude-memory-snapshot/

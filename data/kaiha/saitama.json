@@ -1,0 +1,69 @@
+{
+  "groups": [
+    {
+      "id": "saitama-ldp",
+      "cityId": "saitama",
+      "name": "自由民主党さいたま市議会議員団",
+      "shortName": "自民",
+      "partyIds": [
+        "ldp"
+      ]
+    },
+    {
+      "id": "saitama-rikken-kokumin",
+      "cityId": "saitama",
+      "name": "立憲・国民・無所属の会さいたま市議団",
+      "shortName": "立憲国民",
+      "partyIds": [
+        "cdp",
+        "dpp",
+        "independent"
+      ]
+    },
+    {
+      "id": "saitama-komei",
+      "cityId": "saitama",
+      "name": "公明党さいたま市議会議員団",
+      "shortName": "公明",
+      "partyIds": [
+        "komei"
+      ]
+    },
+    {
+      "id": "saitama-jcp",
+      "cityId": "saitama",
+      "name": "日本共産党さいたま市議会議員団",
+      "shortName": "共産",
+      "partyIds": [
+        "jcp"
+      ]
+    },
+    {
+      "id": "saitama-ishin",
+      "cityId": "saitama",
+      "name": "日本維新の会さいたま市議団",
+      "shortName": "維新",
+      "partyIds": [
+        "ishin"
+      ]
+    },
+    {
+      "id": "saitama-mushozoku-mirai",
+      "cityId": "saitama",
+      "name": "無所属みらい",
+      "shortName": "無所属みらい",
+      "partyIds": [
+        "independent"
+      ]
+    },
+    {
+      "id": "saitama-independent",
+      "cityId": "saitama",
+      "name": "無所属",
+      "shortName": "無所属",
+      "partyIds": [
+        "independent"
+      ]
+    }
+  ]
+}

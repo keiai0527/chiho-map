@@ -1,0 +1,47 @@
+{
+  "groups": [
+    {
+      "id": "kyoto-ldp",
+      "cityId": "kyoto",
+      "name": "自由民主党京都市会議員団",
+      "shortName": "自民",
+      "partyIds": [
+        "ldp"
+      ]
+    },
+    {
+      "id": "kyoto-ishin-kyoto-kokumin",
+      "cityId": "kyoto",
+      "name": "維新・京都・国民市会議員団",
+      "shortName": "維新京都国民",
+      "partyIds": []
+    },
+    {
+      "id": "kyoto-jcp",
+      "cityId": "kyoto",
+      "name": "日本共産党京都市会議員団",
+      "shortName": "共産",
+      "partyIds": [
+        "jcp"
+      ]
+    },
+    {
+      "id": "kyoto-komei",
+      "cityId": "kyoto",
+      "name": "公明党京都市会議員団",
+      "shortName": "公明",
+      "partyIds": [
+        "komei"
+      ]
+    },
+    {
+      "id": "kyoto-independent",
+      "cityId": "kyoto",
+      "name": "無所属",
+      "shortName": "無所属",
+      "partyIds": [
+        "independent"
+      ]
+    }
+  ]
+}

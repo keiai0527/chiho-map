@@ -1,0 +1,115 @@
+{
+  "groups": [
+    {
+      "id": "sendai-ldp",
+      "cityId": "sendai",
+      "name": "自由民主党",
+      "shortName": "自民",
+      "partyIds": [
+        "ldp"
+      ]
+    },
+    {
+      "id": "sendai-komei",
+      "cityId": "sendai",
+      "name": "公明党仙台市議団",
+      "shortName": "公明",
+      "partyIds": [
+        "komei"
+      ]
+    },
+    {
+      "id": "sendai-shimin-forum",
+      "cityId": "sendai",
+      "name": "市民フォーラム仙台",
+      "shortName": "市民フォーラム",
+      "partyIds": [
+        "cdp",
+        "dpp",
+        "independent"
+      ]
+    },
+    {
+      "id": "sendai-jimin-sansei",
+      "cityId": "sendai",
+      "name": "せんだい自民・参政の会",
+      "shortName": "自民参政",
+      "partyIds": [
+        "ldp",
+        "sansei"
+      ]
+    },
+    {
+      "id": "sendai-jcp",
+      "cityId": "sendai",
+      "name": "日本共産党仙台市議団",
+      "shortName": "共産",
+      "partyIds": [
+        "jcp"
+      ]
+    },
+    {
+      "id": "sendai-cdp",
+      "cityId": "sendai",
+      "name": "立憲民主党仙台",
+      "shortName": "立憲",
+      "partyIds": [
+        "cdp"
+      ]
+    },
+    {
+      "id": "sendai-ishin",
+      "cityId": "sendai",
+      "name": "仙台維新",
+      "shortName": "維新",
+      "partyIds": [
+        "ishin"
+      ]
+    },
+    {
+      "id": "sendai-ishin2",
+      "cityId": "sendai",
+      "name": "維新の会仙台市議団",
+      "shortName": "維新(市議団)",
+      "partyIds": [
+        "ishin"
+      ]
+    },
+    {
+      "id": "sendai-shimin-kai",
+      "cityId": "sendai",
+      "name": "市民の会",
+      "shortName": "市民の会",
+      "partyIds": [
+        "independent"
+      ]
+    },
+    {
+      "id": "sendai-ldp-forum",
+      "cityId": "sendai",
+      "name": "自由民主党フォーラム",
+      "shortName": "自民F",
+      "partyIds": [
+        "ldp"
+      ]
+    },
+    {
+      "id": "sendai-kokoro",
+      "cityId": "sendai",
+      "name": "心豊かな社会をつくる会",
+      "shortName": "心豊か",
+      "partyIds": [
+        "regional"
+      ]
+    },
+    {
+      "id": "sendai-jizoku",
+      "cityId": "sendai",
+      "name": "持続可能な地域をつくる会",
+      "shortName": "持続可能",
+      "partyIds": [
+        "regional"
+      ]
+    }
+  ]
+}

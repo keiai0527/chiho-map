@@ -27,6 +27,43 @@ export type StoredReview = {
   publishedAt?: string;
   flags: ModerationFlag[];
   stripeSessionId?: string;
+  // 監査ログ＆通知追跡（2026-06-26 追加。国会版と同一インフラ）。
+  paymentCompletedAt?: string;
+  webhookProcessedAt?: string;
+  lastNotifiedAt?: string;
+  notificationCount: number;
+  removedAt?: string;
+};
+
+// 管理画面の分類（地方版は修正依頼機能が無いため4分類＋決済未昇格）。
+//   review_pending : 審査待ち（under_review）
+//   published      : 公開中
+//   unpublished    : 非公開（過去に公開→取り下げ）
+//   deleted        : 削除済み（審査で却下。未公開のまま removed）
+//   pending_payment: 決済未昇格（Webhook不発の疑い）
+export type ReviewCategory =
+  | "review_pending"
+  | "published"
+  | "unpublished"
+  | "deleted"
+  | "pending_payment";
+
+export function reviewCategory(r: StoredReview): ReviewCategory {
+  if (r.status === "published") return "published";
+  if (r.status === "pending_payment") return "pending_payment";
+  if (r.status === "under_review") return "review_pending";
+  return r.publishedAt ? "unpublished" : "deleted";
+}
+
+export const REVIEW_CATEGORY_META: Record<
+  ReviewCategory,
+  { label: string; tone: "rose" | "emerald" | "slate" | "black" }
+> = {
+  review_pending: { label: "審査待ち", tone: "rose" },
+  published: { label: "公開中", tone: "emerald" },
+  unpublished: { label: "非公開", tone: "slate" },
+  deleted: { label: "削除済み", tone: "black" },
+  pending_payment: { label: "決済未昇格", tone: "rose" },
 };
 
 export type ModerationQueueItem = {
@@ -112,6 +149,11 @@ type ReviewRow = {
   stripe_session_id: string | null;
   created_at: string;
   published_at: string | null;
+  payment_completed_at: string | null;
+  webhook_processed_at: string | null;
+  last_notified_at: string | null;
+  notification_count: number | null;
+  removed_at: string | null;
 };
 
 function mapReview(r: ReviewRow): StoredReview {
@@ -127,6 +169,11 @@ function mapReview(r: ReviewRow): StoredReview {
     stripeSessionId: r.stripe_session_id ?? undefined,
     createdAt: r.created_at,
     publishedAt: r.published_at ?? undefined,
+    paymentCompletedAt: r.payment_completed_at ?? undefined,
+    webhookProcessedAt: r.webhook_processed_at ?? undefined,
+    lastNotifiedAt: r.last_notified_at ?? undefined,
+    notificationCount: r.notification_count ?? 0,
+    removedAt: r.removed_at ?? undefined,
   };
 }
 
@@ -312,13 +359,157 @@ export async function setReviewStatus(
       WHERE id = ${reviewId}
     `;
   } else {
-    await sql`UPDATE reviews_chiho SET status = 'removed' WHERE id = ${reviewId}`;
+    await sql`
+      UPDATE reviews_chiho
+      SET status = 'removed', removed_at = COALESCE(removed_at, NOW())
+      WHERE id = ${reviewId}
+    `;
   }
+}
+
+// ===== 口コミ通知の追跡（国会版と同一インフラ。通知漏れ・放置を防ぐ） =====
+
+export async function recordReviewPaymentProcessed(reviewId: string): Promise<void> {
+  await sql`
+    UPDATE reviews_chiho
+    SET payment_completed_at = COALESCE(payment_completed_at, NOW()),
+        webhook_processed_at = NOW()
+    WHERE id = ${reviewId}
+  `;
+}
+
+// 初回通知を原子的に1回だけ確保（Webhook/sent/cron が競合しても二重送信しない）。
+export async function claimInitialReviewNotification(reviewId: string): Promise<boolean> {
+  const rows = (await sql`
+    UPDATE reviews_chiho
+    SET notification_count = 1, last_notified_at = NOW()
+    WHERE id = ${reviewId} AND notification_count = 0
+    RETURNING id
+  `) as { id: string }[];
+  return rows.length > 0;
+}
+
+// 送信失敗時に初回 claim を取り消し、再通知可能に戻す。
+export async function releaseInitialReviewNotification(reviewId: string): Promise<void> {
+  await sql`
+    UPDATE reviews_chiho
+    SET notification_count = 0, last_notified_at = NULL
+    WHERE id = ${reviewId} AND notification_count = 1
+  `;
+}
+
+// 再通知を記録（cron用）。回数+1し last_notified_at を更新。
+export async function markReviewRenotified(reviewId: string): Promise<number> {
+  const rows = (await sql`
+    UPDATE reviews_chiho
+    SET notification_count = notification_count + 1, last_notified_at = NOW()
+    WHERE id = ${reviewId}
+    RETURNING notification_count
+  `) as { notification_count: number }[];
+  return rows[0]?.notification_count ?? 0;
+}
+
+// 審査待ち（under_review）の口コミを取得（cronの再通知判定用）。
+export async function getReviewsUnderReview(): Promise<StoredReview[]> {
+  const rows = (await sql`
+    SELECT * FROM reviews_chiho
+    WHERE status = 'under_review'
+    ORDER BY created_at ASC
+  `) as ReviewRow[];
+  return rows.map(mapReview);
 }
 
 export async function getAllReviews(): Promise<StoredReview[]> {
   const rows = (await sql`SELECT * FROM reviews_chiho ORDER BY created_at DESC`) as ReviewRow[];
   return rows.map(mapReview);
+}
+
+export async function getReviewById(reviewId: string): Promise<StoredReview | null> {
+  const rows = (await sql`SELECT * FROM reviews_chiho WHERE id = ${reviewId} LIMIT 1`) as ReviewRow[];
+  return rows[0] ? mapReview(rows[0]) : null;
+}
+
+// 分類ごとの件数（管理画面ダッシュボード用）。
+export async function getReviewCategoryCounts(): Promise<
+  Record<ReviewCategory, number> & { total: number }
+> {
+  const all = await getAllReviews();
+  const counts = {
+    review_pending: 0,
+    published: 0,
+    unpublished: 0,
+    deleted: 0,
+    pending_payment: 0,
+  } as Record<ReviewCategory, number>;
+  for (const r of all) counts[reviewCategory(r)]++;
+  return { ...counts, total: all.length };
+}
+
+// 1つの口コミに紐づく監査ログ（時系列）。
+export async function getReviewAuditLogs(reviewId: string): Promise<ModerationLog[]> {
+  type LogRow = {
+    id: string;
+    related_review_id: string | null;
+    related_takedown_id: string | null;
+    related_correction_id: string | null;
+    action_type: string;
+    decision_reason: string;
+    operator: string;
+    snapshot: unknown;
+    created_at: string;
+  };
+  const rows = (await sql`
+    SELECT * FROM moderation_logs_chiho
+    WHERE related_review_id = ${reviewId}
+    ORDER BY created_at ASC
+  `) as LogRow[];
+  return rows.map((r) => ({
+    id: r.id,
+    relatedReviewId: r.related_review_id ?? undefined,
+    relatedTakedownId: r.related_takedown_id ?? undefined,
+    relatedCorrectionId: r.related_correction_id ?? undefined,
+    actionType: r.action_type,
+    decisionReason: r.decision_reason,
+    operator: r.operator,
+    snapshot:
+      typeof r.snapshot === "object" && r.snapshot !== null
+        ? (r.snapshot as Record<string, unknown>)
+        : {},
+    createdAt: r.created_at,
+  }));
+}
+
+// 口コミシステムのセルフ診断メトリクス（管理画面の「システム診断」画面）。
+export async function getReviewSystemHealth() {
+  const now = Date.now();
+  const day = 24 * 60 * 60 * 1000;
+  const [agg, lastCronRows, lastNotifyRows, lastWebhookRows] = await Promise.all([
+    sql`
+      SELECT
+        COUNT(*) FILTER (WHERE status='under_review')::int AS under_review,
+        COUNT(*) FILTER (WHERE status='under_review' AND notification_count=0)::int AS never_notified,
+        COUNT(*) FILTER (WHERE status='under_review' AND created_at < ${new Date(now - day).toISOString()})::int AS stale_24h,
+        COUNT(*) FILTER (WHERE status='under_review' AND created_at < ${new Date(now - 3 * day).toISOString()})::int AS stale_72h,
+        COUNT(*) FILTER (WHERE status='pending_payment')::int AS pending_payment
+      FROM reviews_chiho
+    `,
+    sql`SELECT MAX(created_at) AS t FROM moderation_logs_chiho WHERE action_type IN ('review-reminder','review-notified')`,
+    sql`SELECT MAX(last_notified_at) AS t FROM reviews_chiho`,
+    sql`SELECT MAX(webhook_processed_at) AS t FROM reviews_chiho`,
+  ]);
+  const a = (agg as Record<string, number>[])[0];
+  const pick = (rs: unknown): string | null =>
+    (rs as { t: string | null }[])[0]?.t ?? null;
+  return {
+    underReview: a.under_review,
+    neverNotified: a.never_notified,
+    stale24h: a.stale_24h,
+    stale72h: a.stale_72h,
+    pendingPayment: a.pending_payment,
+    lastCronOrNotifyAt: pick(lastCronRows),
+    lastNotifiedAt: pick(lastNotifyRows),
+    lastWebhookAt: pick(lastWebhookRows),
+  };
 }
 
 // 公開中の口コミの総件数を返す。トップページの「口コミ N件」表示用。

@@ -1,0 +1,956 @@
+[
+  {
+    "id": "kyoto-aono",
+    "cityId": "kyoto",
+    "name": "青野　仁志",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kyoto-komei",
+    "electoralDistrict": "中京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/nakagyoku.html#aono",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-akasaka",
+    "cityId": "kyoto",
+    "name": "赤阪　仁",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kyoto-jcp",
+    "electoralDistrict": "伏見区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/fushimiku.html#akasaka",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-amakata",
+    "cityId": "kyoto",
+    "name": "天方　ひろゆき",
+    "partyId": "independent",
+    "parliamentaryGroupId": "kyoto-independent",
+    "electoralDistrict": "西京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/nishikyoku.html#amakata",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-izaki",
+    "cityId": "kyoto",
+    "name": "井﨑　敦子",
+    "partyId": "independent",
+    "parliamentaryGroupId": "kyoto-independent",
+    "electoralDistrict": "左京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/sakyoku.html#izaki",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-y-inoue",
+    "cityId": "kyoto",
+    "name": "井上　よしひろ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kyoto-ldp",
+    "electoralDistrict": "右京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/ukyoku.html#y-inoue",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-usami",
+    "cityId": "kyoto",
+    "name": "宇佐美　賢一",
+    "partyId": "unknown",
+    "parliamentaryGroupId": "kyoto-ishin-kyoto-kokumin",
+    "electoralDistrict": "左京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/sakyoku.html#usami",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-emura",
+    "cityId": "kyoto",
+    "name": "江村　理紗",
+    "partyId": "unknown",
+    "parliamentaryGroupId": "kyoto-ishin-kyoto-kokumin",
+    "electoralDistrict": "右京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/ukyoku.html#emura",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-emoto",
+    "cityId": "kyoto",
+    "name": "えもと　かよこ",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kyoto-jcp",
+    "electoralDistrict": "右京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/ukyoku.html#emoto",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-ootsu",
+    "cityId": "kyoto",
+    "name": "大津　裕太",
+    "partyId": "unknown",
+    "parliamentaryGroupId": "kyoto-ishin-kyoto-kokumin",
+    "electoralDistrict": "中京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/nakagyoku.html#ootsu",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-onduka",
+    "cityId": "kyoto",
+    "name": "おんづか　功",
+    "partyId": "unknown",
+    "parliamentaryGroupId": "kyoto-ishin-kyoto-kokumin",
+    "electoralDistrict": "左京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/sakyoku.html#onduka",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-katagiri",
+    "cityId": "kyoto",
+    "name": "片桐　直哉",
+    "partyId": "unknown",
+    "parliamentaryGroupId": "kyoto-ishin-kyoto-kokumin",
+    "electoralDistrict": "北区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/kitaku.html#katagiri",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-a-kato",
+    "cityId": "kyoto",
+    "name": "加藤　あい",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kyoto-jcp",
+    "electoralDistrict": "左京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/sakyoku.html#a-kato",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-m-katou",
+    "cityId": "kyoto",
+    "name": "加藤　昌洋",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kyoto-ldp",
+    "electoralDistrict": "中京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/nakagyoku.html#m-katou",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-kamitani",
+    "cityId": "kyoto",
+    "name": "神谷　修平",
+    "partyId": "unknown",
+    "parliamentaryGroupId": "kyoto-ishin-kyoto-kokumin",
+    "electoralDistrict": "下京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/shimogyoku.html#kamitani",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-kawai",
+    "cityId": "kyoto",
+    "name": "河合　ようこ",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kyoto-jcp",
+    "electoralDistrict": "西京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/nishikyoku.html#kawai",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-kawashima",
+    "cityId": "kyoto",
+    "name": "かわしま　優子",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kyoto-komei",
+    "electoralDistrict": "伏見区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/fushimiku.html#kawashima",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-kawamura",
+    "cityId": "kyoto",
+    "name": "河村　諒",
+    "partyId": "unknown",
+    "parliamentaryGroupId": "kyoto-ishin-kyoto-kokumin",
+    "electoralDistrict": "左京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/sakyoku.html#kawamura",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-kikuchi",
+    "cityId": "kyoto",
+    "name": "きくち　一秀",
+    "partyId": "independent",
+    "parliamentaryGroupId": "kyoto-independent",
+    "electoralDistrict": "右京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/ukyoku.html#kikuchi",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-kitao",
+    "cityId": "kyoto",
+    "name": "北尾　ゆか",
+    "partyId": "unknown",
+    "parliamentaryGroupId": "kyoto-ishin-kyoto-kokumin",
+    "electoralDistrict": "下京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/shimogyoku.html#kitao",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-kitagawa",
+    "cityId": "kyoto",
+    "name": "北川　みき",
+    "partyId": "unknown",
+    "parliamentaryGroupId": "kyoto-ishin-kyoto-kokumin",
+    "electoralDistrict": "西京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/nishikyoku.html#kitagawa",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-kitayama",
+    "cityId": "kyoto",
+    "name": "北山　ただお",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kyoto-jcp",
+    "electoralDistrict": "山科区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/yamashinaku.html#kitayama",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-kubota",
+    "cityId": "kyoto",
+    "name": "久保田　正紀",
+    "partyId": "unknown",
+    "parliamentaryGroupId": "kyoto-ishin-kyoto-kokumin",
+    "electoralDistrict": "伏見区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/fushimiku.html#kubota",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-kumazawa",
+    "cityId": "kyoto",
+    "name": "くまざわ　真昭",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kyoto-komei",
+    "electoralDistrict": "左京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/sakyoku.html#kumazawa",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-kurata",
+    "cityId": "kyoto",
+    "name": "くらた　共子",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kyoto-jcp",
+    "electoralDistrict": "上京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/kamigyoku.html#kurata",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-kouchi",
+    "cityId": "kyoto",
+    "name": "こうち　大輔",
+    "partyId": "unknown",
+    "parliamentaryGroupId": "kyoto-ishin-kyoto-kokumin",
+    "electoralDistrict": "右京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/ukyoku.html#kouchi",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-kojima",
+    "cityId": "kyoto",
+    "name": "小島　信太郎",
+    "partyId": "independent",
+    "parliamentaryGroupId": "kyoto-independent",
+    "electoralDistrict": "山科区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/yamashinaku.html#kojima",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-sakurai",
+    "cityId": "kyoto",
+    "name": "さくらい　泰広",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kyoto-ldp",
+    "electoralDistrict": "左京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/sakyoku.html#sakurai",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-shige",
+    "cityId": "kyoto",
+    "name": "繁　隆夫",
+    "partyId": "independent",
+    "parliamentaryGroupId": "kyoto-independent",
+    "electoralDistrict": "伏見区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/fushimiku.html#shige",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-shimamoto",
+    "cityId": "kyoto",
+    "name": "しまもと　京司",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kyoto-ldp",
+    "electoralDistrict": "南区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/minamiku.html#shimamoto",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-shimomura",
+    "cityId": "kyoto",
+    "name": "下村　あきら",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kyoto-ldp",
+    "electoralDistrict": "下京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/shimogyoku.html#shimomura",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-sugaya",
+    "cityId": "kyoto",
+    "name": "菅谷　浩平",
+    "partyId": "independent",
+    "parliamentaryGroupId": "kyoto-independent",
+    "electoralDistrict": "北区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/kitaku.html#sugaya",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-a-tanaka",
+    "cityId": "kyoto",
+    "name": "田中　明秀",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kyoto-ldp",
+    "electoralDistrict": "西京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/nishikyoku.html#a-tanaka",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-tanaka",
+    "cityId": "kyoto",
+    "name": "田中　たかのり",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kyoto-ldp",
+    "electoralDistrict": "右京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/ukyoku.html#tanaka",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-taniguchi",
+    "cityId": "kyoto",
+    "name": "谷口　みゆき",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kyoto-ldp",
+    "electoralDistrict": "北区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/kitaku.html#taniguchi",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-tamamoto",
+    "cityId": "kyoto",
+    "name": "玉本　なるみ",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kyoto-jcp",
+    "electoralDistrict": "北区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/kitaku.html#tamamoto",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-tsuda",
+    "cityId": "kyoto",
+    "name": "津田　大三",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kyoto-ldp",
+    "electoralDistrict": "中京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/nakagyoku.html#tsuda",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-terada",
+    "cityId": "kyoto",
+    "name": "寺田　一博",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kyoto-ldp",
+    "electoralDistrict": "上京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/kamigyoku.html#terada",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-togashi",
+    "cityId": "kyoto",
+    "name": "とがし　豊",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kyoto-jcp",
+    "electoralDistrict": "左京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/sakyoku.html#togashi",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-tomi",
+    "cityId": "kyoto",
+    "name": "富　きくお",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kyoto-ldp",
+    "electoralDistrict": "山科区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/yamashinaku.html#tomi",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-nakadaka",
+    "cityId": "kyoto",
+    "name": "中高　しゅうじ",
+    "partyId": "unknown",
+    "parliamentaryGroupId": "kyoto-ishin-kyoto-kokumin",
+    "electoralDistrict": "上京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/kamigyoku.html#nakadaka",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-nakano",
+    "cityId": "kyoto",
+    "name": "中野　洋一",
+    "partyId": "unknown",
+    "parliamentaryGroupId": "kyoto-ishin-kyoto-kokumin",
+    "electoralDistrict": "東山区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/higashiyamaku.html#nakano",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-nakamura",
+    "cityId": "kyoto",
+    "name": "中村　まり",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kyoto-komei",
+    "electoralDistrict": "南区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/minamiku.html#nakamura",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-nishino",
+    "cityId": "kyoto",
+    "name": "西野　さち子",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kyoto-jcp",
+    "electoralDistrict": "伏見区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/fushimiku.html#nishino",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-yoshinao-nishimura",
+    "cityId": "kyoto",
+    "name": "西村　義直",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kyoto-ldp",
+    "electoralDistrict": "西京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/nishikyoku.html#yoshinao-nishimura",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-nishiyama",
+    "cityId": "kyoto",
+    "name": "西山　信昌",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kyoto-komei",
+    "electoralDistrict": "下京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/shimogyoku.html#nishiyama",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-hashimura",
+    "cityId": "kyoto",
+    "name": "橋村　芳和",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kyoto-ldp",
+    "electoralDistrict": "伏見区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/fushimiku.html#hashimura",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-hizikata",
+    "cityId": "kyoto",
+    "name": "土方　莉紗",
+    "partyId": "unknown",
+    "parliamentaryGroupId": "kyoto-ishin-kyoto-kokumin",
+    "electoralDistrict": "南区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/minamiku.html#hizikata",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-hyoudou",
+    "cityId": "kyoto",
+    "name": "兵藤　しんいち",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kyoto-komei",
+    "electoralDistrict": "北区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/kitaku.html#hyoudou",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-hirai",
+    "cityId": "kyoto",
+    "name": "平井　良人",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kyoto-jcp",
+    "electoralDistrict": "中京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/nakagyoku.html#hirai",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-hirata",
+    "cityId": "kyoto",
+    "name": "平田　圭",
+    "partyId": "independent",
+    "parliamentaryGroupId": "kyoto-independent",
+    "electoralDistrict": "伏見区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/fushimiku.html#hirata",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-hirayama-higashiyamaku",
+    "cityId": "kyoto",
+    "name": "平山　たかお",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kyoto-ldp",
+    "electoralDistrict": "東山区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/higashiyamaku.html#hirayama",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-hirayama-nishikyoku",
+    "cityId": "kyoto",
+    "name": "平山　よしかず",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kyoto-komei",
+    "electoralDistrict": "西京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/nishikyoku.html#hirayama",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-masunari",
+    "cityId": "kyoto",
+    "name": "増成　竜治",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kyoto-komei",
+    "electoralDistrict": "伏見区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/fushimiku.html#masunari",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-matsuda",
+    "cityId": "kyoto",
+    "name": "松田　けい子",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kyoto-komei",
+    "electoralDistrict": "山科区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/yamashinaku.html#matsuda",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-michihata",
+    "cityId": "kyoto",
+    "name": "みちはた　弘之",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kyoto-ldp",
+    "electoralDistrict": "伏見区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/fushimiku.html#michihata",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-mukuda",
+    "cityId": "kyoto",
+    "name": "椋田　隆知",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kyoto-ldp",
+    "electoralDistrict": "南区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/minamiku.html#mukuda",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-mori",
+    "cityId": "kyoto",
+    "name": "森　かれん",
+    "partyId": "unknown",
+    "parliamentaryGroupId": "kyoto-ishin-kyoto-kokumin",
+    "electoralDistrict": "上京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/kamigyoku.html#mori",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-morita-ukyoku",
+    "cityId": "kyoto",
+    "name": "森田　守",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kyoto-ldp",
+    "electoralDistrict": "右京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/ukyoku.html#morita",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-morita-minamiku",
+    "cityId": "kyoto",
+    "name": "森田　ゆみ子",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kyoto-jcp",
+    "electoralDistrict": "南区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/minamiku.html#morita",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-morimoto",
+    "cityId": "kyoto",
+    "name": "もりもと　英靖",
+    "partyId": "unknown",
+    "parliamentaryGroupId": "kyoto-ishin-kyoto-kokumin",
+    "electoralDistrict": "伏見区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/fushimiku.html#morimoto",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-yamada",
+    "cityId": "kyoto",
+    "name": "山田　こうじ",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kyoto-jcp",
+    "electoralDistrict": "右京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/ukyoku.html#yamada",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-yamane",
+    "cityId": "kyoto",
+    "name": "やまね　智史",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kyoto-jcp",
+    "electoralDistrict": "伏見区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/fushimiku.html#yamane",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-k-yamamoto",
+    "cityId": "kyoto",
+    "name": "山本　恵一",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kyoto-ldp",
+    "electoralDistrict": "北区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/kitaku.html#k-yamamoto",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-s-yamamoto",
+    "cityId": "kyoto",
+    "name": "山本　しゅうじ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kyoto-ldp",
+    "electoralDistrict": "山科区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/yamashinaku.html#s-yamamoto",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-y-yamamoto",
+    "cityId": "kyoto",
+    "name": "山本　陽子",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kyoto-jcp",
+    "electoralDistrict": "山科区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/yamashinaku.html#y-yamamoto",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-yuasa",
+    "cityId": "kyoto",
+    "name": "湯浅　光彦",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kyoto-komei",
+    "electoralDistrict": "右京区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/ukyoku.html#yuasa",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  },
+  {
+    "id": "kyoto-yoshida",
+    "cityId": "kyoto",
+    "name": "吉田　孝雄",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kyoto-komei",
+    "electoralDistrict": "伏見区",
+    "officialProfileUrl": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/fushimiku.html#yoshida",
+    "dataConfidence": "partial",
+    "source": {
+      "url": "https://www2.city.kyoto.lg.jp/shikai/meibo/gojuon.html",
+      "fetchedAt": "2026-07-17"
+    }
+  }
+]

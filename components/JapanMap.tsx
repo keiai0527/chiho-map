@@ -1,7 +1,18 @@
 import Link from "next/link";
 
 interface CityInfo {
-  id: "sapporo" | "yokohama" | "nagoya" | "osaka" | "fukuoka";
+  id:
+    | "sapporo"
+    | "yokohama"
+    | "nagoya"
+    | "osaka"
+    | "kyoto"
+    | "fukuoka"
+    | "kobe"
+    | "kawasaki"
+    | "saitama"
+    | "hiroshima"
+    | "sendai";
   name: string;
   count: number;
   /** SVG 上の位置（%）。viewBox 0 0 1000 1000 の japan-map.svg に合わせる */
@@ -19,7 +30,7 @@ interface CityInfo {
 }
 
 /**
- * 5市の地図上の位置（%）。
+ * 11市の地図上の位置（%）。
  * geolonia/japanese-prefectures の SVG（viewBox 0 0 1000 1000）に合わせて補正。
  */
 // 位置はSVG（geolonia/japanese-prefectures）から、各県のpolygon bbox 中心を計算抽出。
@@ -65,6 +76,17 @@ const cities: CityInfo[] = [
     region: "近畿",
   },
   {
+    id: "kyoto",
+    name: "京都",
+    count: 67,
+    left: "37.7%",
+    top: "69.2%",
+    regionColor: "#ef4444",
+    region: "近畿",
+    // 大阪の真上に来るため、ラベルは左に展開して大阪と干渉しないようにする
+    labelPosition: "left" as const,
+  },
+  {
     id: "fukuoka",
     name: "福岡",
     count: 60,
@@ -73,10 +95,63 @@ const cities: CityInfo[] = [
     regionColor: "#f97316",
     region: "九州",
   },
+  {
+    id: "sendai",
+    name: "仙台",
+    count: 55,
+    left: "66%",
+    top: "48.8%",
+    regionColor: "#6366f1",
+    region: "東北",
+    labelPosition: "right" as const,
+  },
+  {
+    id: "saitama",
+    name: "さいたま",
+    count: 59,
+    left: "57.9%",
+    top: "63.2%",
+    regionColor: "#10b981",
+    region: "関東",
+    // 横浜・川崎と縦に並ぶため上ラベルで干渉回避
+    labelPosition: "top" as const,
+  },
+  {
+    id: "kawasaki",
+    name: "川崎",
+    count: 59,
+    left: "57.5%",
+    top: "67%",
+    regionColor: "#10b981",
+    region: "関東",
+    // 横浜（右）のすぐ隣。左ラベルで横浜と干渉回避
+    labelPosition: "left" as const,
+  },
+  {
+    id: "kobe",
+    name: "神戸",
+    count: 64,
+    left: "34.5%",
+    top: "71.1%",
+    regionColor: "#ef4444",
+    region: "近畿",
+    // 大阪（右）と広島（左）に挟まれるため上ラベルで左右の干渉を回避
+    labelPosition: "top" as const,
+  },
+  {
+    id: "hiroshima",
+    name: "広島",
+    count: 51,
+    left: "23.3%",
+    top: "72.9%",
+    regionColor: "#a855f7",
+    region: "中国",
+    labelPosition: "left" as const,
+  },
 ];
 
 /**
- * 5市を可視化する日本地図コンポーネント。
+ * 11市を可視化する日本地図コンポーネント。
  *
  * 地図 SVG: geolonia/japanese-prefectures (GFDL)
  *   https://github.com/geolonia/japanese-prefectures
@@ -94,7 +169,7 @@ export function JapanMap() {
       </h2>
       <p className="mb-4 text-xs text-slate-500">
         地図上のピンをクリックすると、その市の議員一覧を表示します。
-        対応は政令指定都市5市から。
+        対応は政令指定都市11市。
       </p>
 
       <div className="relative mx-auto w-full max-w-2xl overflow-hidden rounded-lg bg-slate-50">
@@ -106,7 +181,7 @@ export function JapanMap() {
           className="block h-auto w-full"
         />
 
-        {/* 5市のピン（absolute overlay）。dot を (left, top) % 位置の中心に置く */}
+        {/* 11市のピン（absolute overlay）。dot を (left, top) % 位置の中心に置く */}
         {cities.map((c) => (
           <Link
             key={c.id}
@@ -147,14 +222,16 @@ export function JapanMap() {
       {/* 凡例 */}
       <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-[10px] text-slate-500">
         <span>地方別カラー</span>
-        {cities.map((c) => (
-          <span key={c.id} className="inline-flex items-center gap-1">
+        {Array.from(
+          new Map(cities.map((c) => [c.region, c.regionColor])).entries(),
+        ).map(([region, color]) => (
+          <span key={region} className="inline-flex items-center gap-1">
             <span
               className="h-2 w-2 rounded-full"
-              style={{ backgroundColor: c.regionColor }}
+              style={{ backgroundColor: color }}
               aria-hidden
             />
-            {c.region}
+            {region}
           </span>
         ))}
       </div>

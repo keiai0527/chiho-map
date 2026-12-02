@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { CrayonPage } from "../preview/machi-home/crayon";
+import { COLORS } from "../preview/machi-home/machi-data";
 
 export const metadata = {
   title: "特定商取引法に基づく表記｜地方議員マップ",
@@ -13,48 +15,55 @@ const EMAIL = "info@kokkaimap.jp";
 // ページキャッシュ固定（次回デプロイまで）
 export const revalidate = false;
 
+const secH2: React.CSSProperties = { margin: "0 0 12px", paddingLeft: 12, borderLeft: "4px solid #3E8E5C", fontSize: 16, fontWeight: 900, color: "#3A342B" };
+const tkStyle = `
+.tk-body ul{margin:0; padding-left:20px; list-style:disc; display:flex; flex-direction:column; gap:4px;}
+.tk-body ul ul{margin-top:4px; font-size:12.5px;}
+.tk-body a{color:#2B5EA7; font-weight:700; text-decoration:underline;}
+`;
+
 export default function TokushohoPage() {
   return (
-    <div className="max-w-3xl mx-auto px-4 py-10 space-y-8">
-      <header className="space-y-2">
-        <h1 className="text-2xl md:text-3xl font-bold text-primary">
-          特定商取引法に基づく表記
-        </h1>
-        <p className="text-sm text-muted-foreground leading-relaxed">
+    <CrayonPage color={COLORS.green}>
+      <section className="sp-hero">
+        <span className="sp-hero-glyph" aria-hidden="true">特</span>
+        <h1 className="sp-h1">特定商取引法に基づく表記</h1>
+        <p className="sp-lead">
           特定商取引法第11条に基づき、当サイトの運営者情報・取引条件を以下のとおり表記いたします。
         </p>
-      </header>
+      </section>
 
-      <dl className="bg-surface border border-border rounded-md divide-y divide-border">
-        <Row label="販売事業者">
-          地方議員マップ運営事務局
-        </Row>
-        <Row label="運営責任者">
-          中島 真之助
-        </Row>
-        <Row label="所在地">
-          {ADDRESS}
-        </Row>
-        <Row label="電話番号">
-          {PHONE_PLACEHOLDER}
-          <p className="text-xs text-muted-foreground mt-1">
-            ※ 個人事業者は、消費者からの請求があった場合に遅滞なく電話番号を提供することを条件に、サイトでの即時表示を省略できます（特商法施行規則）。請求は下記メールよりお寄せください。
-          </p>
-        </Row>
-        <Row label="メールアドレス">
-          {EMAIL}
-        </Row>
-        <Row label="ホームページURL">
-          https://chihogiin.jp
-        </Row>
-      </dl>
+      <main className="sp-main tk-body">
+        <style dangerouslySetInnerHTML={{ __html: tkStyle }} />
 
-      <section className="space-y-3">
-        <h2 className="text-base font-bold text-primary border-l-4 border-accent pl-3">
-          有料機能・サイト応援金について
-        </h2>
-        <dl className="bg-surface border border-border rounded-md divide-y divide-border">
-          <Row label="サービス内容">
+        <dl className="sp-card" style={{ margin: 0, padding: "6px 24px" }}>
+          <Row label="販売事業者" first>
+            地方議員マップ運営事務局
+          </Row>
+          <Row label="運営責任者">
+            中島 真之助
+          </Row>
+          <Row label="所在地">
+            {ADDRESS}
+          </Row>
+          <Row label="電話番号">
+            {PHONE_PLACEHOLDER}
+            <p style={{ margin: "4px 0 0", fontSize: 12, color: "#8A7E68", lineHeight: 1.8 }}>
+              ※ 個人事業者は、消費者からの請求があった場合に遅滞なく電話番号を提供することを条件に、サイトでの即時表示を省略できます（特商法施行規則）。請求は下記メールよりお寄せください。
+            </p>
+          </Row>
+          <Row label="メールアドレス">
+            {EMAIL}
+          </Row>
+          <Row label="ホームページURL">
+            https://chihogiin.jp
+          </Row>
+        </dl>
+
+        <section style={{ display: "flex", flexDirection: "column", gap: 12 }}>
+          <h2 style={secH2}>有料機能・サイト応援金について</h2>
+          <dl className="sp-card" style={{ margin: 0, padding: "6px 24px" }}>
+          <Row label="サービス内容" first>
             <ul className="list-disc pl-5 space-y-1">
               <li>
                 <strong>口コミ投稿の審査・管理手数料</strong>：1投稿あたり ¥100（税込）。投稿内容の事前審査、誹謗中傷・荒らし投稿の抑止、運営管理を目的としています。
@@ -113,40 +122,48 @@ export default function TokushohoPage() {
         </dl>
       </section>
 
-      <section className="bg-rose-50 border border-rose-200 rounded p-5 space-y-2 text-sm leading-relaxed text-rose-900">
-        <p className="font-bold">お問い合わせ窓口</p>
-        <p>
-          サイトに関するお問い合わせは <strong>{EMAIL}</strong> までご連絡ください。
-          投稿の削除や訂正のご依頼は専用フォーム（
-          <Link href="/takedown" className="underline mx-0.5 font-medium">削除依頼フォーム</Link>
-          ／
-          <Link href="/correction" className="underline mx-0.5 font-medium">訂正依頼フォーム</Link>
-          ）からも受け付けています。
-        </p>
-        <p className="text-xs">
-          ※ 本サイトは個人で1人で運営しております。原則として5営業日以内にご返信しますが、業務状況により1〜2週間お時間をいただく場合があります。
-        </p>
-      </section>
+        <section className="sp-card" style={{ background: "#FBEDE9", borderColor: "#E7C4BC" }}>
+          <p style={{ margin: "0 0 8px", fontWeight: 900, color: "#9a4436" }}>お問い合わせ窓口</p>
+          <p style={{ margin: "0 0 8px", fontSize: 14, fontWeight: 500, color: "#7d4034", lineHeight: 1.9 }}>
+            サイトに関するお問い合わせは <strong>{EMAIL}</strong> までご連絡ください。
+            投稿の削除や訂正のご依頼は専用フォーム（
+            <Link href="/takedown" style={{ color: "#9a4436", fontWeight: 700, textDecoration: "underline" }}>削除依頼フォーム</Link>
+            ／
+            <Link href="/correction" style={{ color: "#9a4436", fontWeight: 700, textDecoration: "underline" }}>訂正依頼フォーム</Link>
+            ）からも受け付けています。
+          </p>
+          <p style={{ margin: 0, fontSize: 12, fontWeight: 500, color: "#7d4034", lineHeight: 1.8 }}>
+            ※ 本サイトは個人で1人で運営しております。原則として5営業日以内にご返信しますが、業務状況により1〜2週間お時間をいただく場合があります。
+          </p>
+        </section>
 
-      <section className="bg-amber-50 border border-amber-200 rounded p-5 space-y-2 text-sm leading-relaxed text-amber-900">
-        <p className="font-bold">運営者へのご連絡について</p>
-        <p>
-          本サイトに関するご意見・お問い合わせ・苦情は、上記の <strong>{EMAIL}</strong> または各種フォームよりお寄せください。個人運営のサイトのため、運営者個人や関係者への過度な抗議・嫌がらせ等はご遠慮くださいますようお願い申し上げます。
-        </p>
-      </section>
+        <section className="sp-card" style={{ background: "#FDF5E1", borderColor: "#E9D8AE" }}>
+          <p style={{ margin: "0 0 8px", fontWeight: 900, color: "#8a6d2f" }}>運営者へのご連絡について</p>
+          <p style={{ margin: 0, fontSize: 14, fontWeight: 500, color: "#6b5a33", lineHeight: 1.9 }}>
+            本サイトに関するご意見・お問い合わせ・苦情は、上記の <strong>{EMAIL}</strong> または各種フォームよりお寄せください。個人運営のサイトのため、運営者個人や関係者への過度な抗議・嫌がらせ等はご遠慮くださいますようお願い申し上げます。
+          </p>
+        </section>
 
-      <p className="text-xs text-muted-foreground border-t border-border pt-4">
-        最終更新：2026-05-30
-      </p>
-    </div>
+        <p className="sp-note">最終更新：2026-05-30</p>
+      </main>
+    </CrayonPage>
   );
 }
 
-function Row({ label, children }: { label: string; children: React.ReactNode }) {
+function Row({ label, children, first }: { label: string; children: React.ReactNode; first?: boolean }) {
   return (
-    <div className="grid grid-cols-1 sm:grid-cols-[160px_1fr] gap-2 sm:gap-4 p-4 text-sm">
-      <dt className="font-medium text-primary">{label}</dt>
-      <dd className="text-foreground leading-relaxed">{children}</dd>
+    <div
+      style={{
+        display: "grid",
+        gridTemplateColumns: "minmax(140px, 160px) 1fr",
+        gap: 16,
+        padding: "14px 0",
+        borderTop: first ? "none" : "1px solid #EFE3CB",
+        fontSize: 14,
+      }}
+    >
+      <dt style={{ fontWeight: 900, color: "#8A7E68" }}>{label}</dt>
+      <dd style={{ margin: 0, color: "#4a4437", fontWeight: 500, lineHeight: 1.9 }}>{children}</dd>
     </div>
   );
 }

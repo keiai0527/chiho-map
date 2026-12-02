@@ -1,0 +1,111 @@
+// 仙台市 くらしの相談ナビ 窓口データ
+// 出典：各窓口の url（仙台市 の公式ページ等）。全URLを curl で実測し HTTP 200 とタイトルを確認済み。
+// 電話番号・受付時間は各公式ページ記載の転記。変更される場合があるため、掲載ページで最新を確認のこと。
+import type { CitySoudanData } from "../types";
+
+export const sendai: CitySoudanData = {
+  cityId: "sendai",
+  cityName: "仙台市",
+  verifiedAt: "2026-08-08",
+  windows: {
+    cityTop: {
+      name: "仙台市総合コールセンター「杜の都おしえてコール」",
+      tel: "022-398-4894",
+      hours: "平日 8時～20時／土日祝・年末年始 8時～17時（年中無休）",
+      url: "https://www.city.sendai.jp/kochotoke-kocho/callcenter/morinomiyakooshiete.html",
+      urlLabel: "仙台市総合コールセンター「杜の都おしえてコール」",
+      note: "市役所・区役所の制度や手続きなど市政に関する問い合わせを受付。",
+    },
+    jiritsu: {
+      name: "仙台市生活自立・仕事相談センター「わんすてっぷ」",
+      tel: "022-395-8865",
+      hours: "平日 9時～18時",
+      url: "https://www.city.sendai.jp/hogoshien/kurashi/tetsuzuki/sekatsu/sekatsu/shien.html",
+      urlLabel: "仙台市生活自立・仕事相談センター「わんすてっぷ」",
+      note: "生活困窮の悩みにワンストップで対応。住居確保給付金（家賃補助）の相談窓口でもある。",
+    },
+    seikatsuhogo: {
+      name: "生活保護の相談・申請（各区役所・宮城総合支所の生活保護担当課）",
+      url: "https://www.city.sendai.jp/hogoshien/kurashi/tetsuzuki/sekatsu/sekatsu/sekatsuhogo.html",
+      urlLabel: "生活保護｜仙台市",
+      note: "相談・申請はお住まいの区の保健福祉センター（区役所）で受付。例：青葉区 022-225-7211。",
+    },
+    kokoro: {
+      name: "はあとぽーと仙台（仙台市精神保健福祉総合センター）こころの電話相談「はあとライン」",
+      tel: "022-265-2229",
+      hours: "平日 10時～12時、13時～16時",
+      url: "https://www.city.sendai.jp/seshin-kanri/kurashi/kenkotofukushi/kenkoiryo/sodan/seshinhoken/heartport/sodan/denwa.html",
+      urlLabel: "はあとぽーと仙台 こころの電話相談",
+      note: "夜間は「ナイトライン」022-217-2279（18時～22時・年中無休）。",
+    },
+    mentalMedical: {
+      name: "自立支援医療（精神通院医療）の申請（各区役所・総合支所の障害福祉担当）",
+      url: "https://www.city.sendai.jp/seshin-kanri/kurashi/kenkotofukushi/kenkoiryo/sodan/seshinhoken/heartport/jiritsushien/tetsuzuki/",
+      urlLabel: "自立支援医療（精神通院）手続き／仙台市",
+      note: "住所地を管轄する区役所・総合支所の担当窓口で受付。",
+    },
+    kodomo: {
+      name: "仙台市児童相談所",
+      tel: "022-718-2580",
+      telLabel: "相談専用 022-718-2580",
+      hours: "平日 8時30分～17時",
+      url: "https://www.city.sendai.jp/jido-hogoshien/kurashi/kenkotofukushi/kosodate/sodan/kyoiku/sodanjo.html",
+      urlLabel: "児童相談所｜仙台市",
+      note: "虐待の連絡は児童相談所虐待対応ダイヤル189（通話料無料）。",
+    },
+    dv: {
+      name: "仙台市「女性への暴力相談電話」（配偶者暴力相談支援センター事業）",
+      tel: "022-268-5145",
+      hours: "月・水～金 9時～17時、火 9時～19時（祝日・年末年始を除く）",
+      url: "https://www.city.sendai.jp/danjo-kikaku/kurashi/tetsuzuki/sodan/jose/boryoku.html",
+      urlLabel: "仙台市「女性への暴力相談電話」",
+    },
+    consumer: {
+      name: "仙台市消費生活センター",
+      tel: "022-268-7867",
+      telLabel: "消費生活相談専用電話 022-268-7867",
+      hours: "平日 9時～16時30分、土曜 9時～16時（祝日・年末年始を除く）",
+      url: "https://www.city.sendai.jp/kehatsu/soudan-annai.html",
+      urlLabel: "消費生活相談｜仙台市",
+      note: "商品・サービスの契約トラブルや多重債務の相談。",
+    },
+    kourei: {
+      name: "地域包括支援センター（高齢者の総合相談窓口）",
+      tel: "022-214-8317",
+      telLabel: "健康福祉局地域包括ケア推進課 022-214-8317",
+      url: "https://www.city.sendai.jp/hokatsushien/kurashi/kenkotofukushi/korenokata/hokatsushien/annai.html",
+      urlLabel: "地域包括支援センターのご案内｜仙台市",
+      note: "市内53か所。お住まいの地域の担当センターに相談。",
+    },
+    kokuho: {
+      name: "国民健康保険料の軽減・減免（各区役所保険年金課）",
+      tel: "022-214-8171",
+      telLabel: "健康福祉局保険年金課 022-214-8171",
+      url: "https://www.city.sendai.jp/kenko-hoken/kurashi/tetsuzuki/kokumin/kenkohoken/genmen.html",
+      urlLabel: "保険料の軽減、減免｜仙台市",
+      note: "非自発的失業者軽減・所得激減減免等あり。手続き・相談はお住まいの区役所保険年金課へ。",
+    },
+    shogai: {
+      name: "仙台市障害者基幹相談支援センター",
+      tel: "022-771-6511",
+      url: "https://www.city.sendai.jp/shogai-jigyo/kurashi/kenkotofukushi/shogai/shien/sodankenshu/kikansodanshien.html",
+      urlLabel: "障害者基幹相談支援センター｜仙台市",
+      note: "身近な相談は各区の保健福祉センターや地域の障害者相談支援事業所でも受付。",
+    },
+    nanbyo: {
+      name: "宮城県難病相談支援センター",
+      tel: "022-212-3351",
+      hours: "平日 10時～17時、第2日曜・第3土曜 11時～16時",
+      url: "https://www.pref.miyagi.jp/soshiki/situkan/sien-center.html",
+      urlLabel: "宮城県難病相談支援センター",
+      note: "県設置。難病患者・家族の悩み、福祉制度、就労支援などの相談。",
+    },
+    shurou: {
+      name: "キャリアコンサルティング（仙台市産業振興事業団）",
+      tel: "022-214-1007",
+      url: "https://www.city.sendai.jp/koyotaisaku/kurashi/machi/kezaikoyo/kyujin/jigyodan.html",
+      urlLabel: "キャリアコンサルティング（仙台市産業振興事業団）",
+      note: "無料個別相談。生活困窮に伴う就労相談は「わんすてっぷ」でも対応。",
+    },
+  },
+};

@@ -1,0 +1,113 @@
+// 横浜市 くらしの相談ナビ 窓口データ
+// 出典：各窓口の url（横浜市 の公式ページ等）。全URLを curl で実測し HTTP 200 とタイトルを確認済み。
+// 電話番号・受付時間は各公式ページ記載の転記。変更される場合があるため、掲載ページで最新を確認のこと。
+import type { CitySoudanData } from "../types";
+
+export const yokohama: CitySoudanData = {
+  cityId: "yokohama",
+  cityName: "横浜市",
+  verifiedAt: "2026-08-08",
+  windows: {
+    cityTop: {
+      name: "横浜市コールセンター",
+      tel: "045-664-2525",
+      hours: "8時～21時（土日祝日を含む毎日）",
+      url: "https://www.city.yokohama.lg.jp/callcenter/call.html",
+      urlLabel: "横浜市コールセンター",
+      note: "区役所・市役所の各種手続・窓口案内などの総合案内。",
+    },
+    jiritsu: {
+      name: "お住まいの区の福祉保健センター生活支援課（生活困窮者自立支援制度の相談窓口）",
+      hours: "平日 8時45分から17時まで",
+      url: "https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/seikatsu/jiritsu/konnan/seikatsukonkyu.html",
+      urlLabel: "生活困窮者自立支援制度（横浜市）",
+      note: "住居確保給付金の相談先も各区の生活支援課。制度の問合せは健康福祉局生活支援課 045-671-2403。",
+    },
+    seikatsuhogo: {
+      name: "生活保護の相談（お住まいの区の生活支援課）",
+      tel: "045-671-2403",
+      telLabel: "健康福祉局生活支援課（制度の問合せ先）045-671-2403",
+      url: "https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/seikatsu/seikatsuhogo/hogo.html",
+      urlLabel: "生活保護制度（横浜市）",
+      note: "相談・申請はお住まいの区の生活支援課で。まずは電話相談も可能。",
+    },
+    kokoro: {
+      name: "こころの電話相談（横浜市こころの健康相談センター）",
+      tel: "045-662-3522",
+      hours: "平日：17時から21時30分／土日祝日：8時45分から21時30分",
+      url: "https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/kenko-iryo/kokoro/sodancenter/kokorosoudan.html",
+      urlLabel: "こころの健康相談センター 相談（横浜市）",
+      note: "本人・家族向けの電話相談。",
+    },
+    mentalMedical: {
+      name: "自立支援医療（精神通院医療）の申請（各区役所 高齢・障害支援課）",
+      url: "https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fukushi/annai/seido/iryo-kyuhu-josei/jiritsushieniryou-kyuhu/jiritusieniryou4.html",
+      urlLabel: "自立支援医療（精神通院医療）の申請／横浜市",
+      note: "住所地の区役所で受付。郵送・一部オンライン手続きも案内されています。",
+    },
+    kodomo: {
+      name: "よこはま子ども虐待ホットライン",
+      tel: "0120-805-240",
+      telLabel: "0120-805-240（はまっこ24時間）",
+      hours: "24時間365日受付",
+      url: "https://www.city.yokohama.lg.jp/kosodate-kyoiku/oyakokenko/sodanjo/jisou-soudan.html",
+      urlLabel: "児童相談所での相談（横浜市）",
+      note: "児童相談所の相談受付は平日8時45分～17時。",
+    },
+    dv: {
+      name: "横浜市DV相談支援センター",
+      tel: "045-671-4275",
+      telLabel: "045-671-4275（平日昼間）／045-865-2040（夜間・土日祝も対応）",
+      hours: "平日 9時30分～16時30分（夜間・土日祝は045-865-2040）",
+      url: "https://www.city.yokohama.lg.jp/city-info/seisaku/torikumi/danjo/danjoshien/dvcenter.html",
+      urlLabel: "横浜市DV相談支援センター",
+      note: "相談無料・秘密厳守。",
+    },
+    consumer: {
+      name: "横浜市消費生活総合センター",
+      tel: "045-845-6666",
+      hours: "平日 9時～18時／土日 9時～16時45分（土日は電話相談のみ）",
+      url: "https://www.city.yokohama.lg.jp/kanagawa/kurashi/sumai_kurashi/shohiseikatsu/center-annai.html",
+      urlLabel: "横浜市消費生活総合センターのご案内",
+      note: "商品・サービスの契約トラブル等の相談。",
+    },
+    kourei: {
+      name: "地域包括支援センター（地域ケアプラザ等）",
+      tel: "045-671-2388",
+      telLabel: "問合せ：健康福祉局地域支援課 045-671-2388",
+      url: "https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/koreisha-kaigo/otoiawase/chiikihoukatsu.html",
+      urlLabel: "お住まいの地区を担当している地域包括支援センター（横浜市）",
+      note: "高齢者の福祉・介護の相談は、お住まいの地区を担当するセンターへ。",
+    },
+    kokuho: {
+      name: "国民健康保険料の減免・納付相談（お住まいの区の区役所保険年金課保険係）",
+      url: "https://www.city.yokohama.lg.jp/kurashi/koseki-zei-hoken/kokuho/hokenryo/04hokenryounituite.html",
+      urlLabel: "保険料について（横浜市国民健康保険）",
+      note: "支払いが困難な場合は区役所保険年金課保険係へ相談（減免を受けられる場合あり）。",
+    },
+    shogai: {
+      name: "各区の障害に関する相談窓口（区役所福祉保健センター 高齢・障害支援課など）",
+      hours: "平日 8時45分から17時まで",
+      url: "https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fukushi/annai/madoguchi/sogo/mado1.html",
+      urlLabel: "各区の障害に関する相談窓口（横浜市）",
+      note: "障害福祉サービス・障害者手帳などはお住まいの区役所の福祉保健センターへ。",
+    },
+    nanbyo: {
+      name: "かながわ難病相談・支援センター（神奈川県設置）",
+      tel: "045-321-2711",
+      telLabel: "相談専用直通 045-321-2711",
+      hours: "10時から17時まで（土・日・祝日・年末年始除く）",
+      url: "https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fukushi/annai/madoguchi/nanbyo/mado1.html",
+      urlLabel: "かながわ難病相談・支援センター（横浜市）",
+      note: "横浜駅西口徒歩5分。",
+    },
+    shurou: {
+      name: "就労相談窓口のご案内（市内就労支援施設ナビ）",
+      tel: "045-671-2341",
+      telLabel: "問合せ：経済局雇用労働課 045-671-2341",
+      url: "https://www.city.yokohama.lg.jp/business/koyo-syugyo/hataraku/shinaisisetsu/navi1.html",
+      urlLabel: "とにかく相談したい！（横浜市）",
+      note: "年齢・状況別の就労相談窓口一覧。各区役所内のジョブスポットとも連携。",
+    },
+  },
+};

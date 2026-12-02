@@ -1,0 +1,111 @@
+// 川崎市 くらしの相談ナビ 窓口データ
+// 出典：各窓口の url（川崎市 の公式ページ等）。全URLを curl で実測し HTTP 200 とタイトルを確認済み。
+// 電話番号・受付時間は各公式ページ記載の転記。変更される場合があるため、掲載ページで最新を確認のこと。
+import type { CitySoudanData } from "../types";
+
+export const kawasaki: CitySoudanData = {
+  cityId: "kawasaki",
+  cityName: "川崎市",
+  verifiedAt: "2026-08-08",
+  windows: {
+    cityTop: {
+      name: "川崎市コンタクトセンター「サンキューコールかわさき」",
+      tel: "044-200-3939",
+      hours: "8時から21時 年中無休",
+      url: "https://www.city.kawasaki.jp/kurashi/category/256-1-0-0-0-0-0-0-0-0.html",
+      urlLabel: "サンキューコールかわさき",
+      note: "市政に関する問い合わせ・意見・相談の総合窓口。",
+    },
+    jiritsu: {
+      name: "川崎市生活自立・仕事相談センター（だいJOBセンター）",
+      tel: "044-245-5120",
+      hours: "平日 10:00～18:00（祝日・年末年始を除く）",
+      url: "https://www.city.kawasaki.jp/350/page/0000055699.html",
+      urlLabel: "川崎市生活自立・仕事相談センター（だいJOBセンター）",
+      note: "生活困窮の総合相談窓口。住居確保給付金の相談・申請もここで受付（予約優先）。",
+    },
+    seikatsuhogo: {
+      name: "生活保護の相談・申請（各区の福祉事務所）",
+      url: "https://www.city.kawasaki.jp/350/page/0000031125.html",
+      urlLabel: "生活保護について",
+      note: "申請・相談は住所地を所管する各区役所の保護課（福祉事務所）へ。例：幸区 044-556-6723、中原区 044-744-3184。",
+    },
+    kokoro: {
+      name: "こころの電話相談（総合リハビリテーション推進センター こころの健康課）",
+      tel: "044-246-6742",
+      hours: "毎日 9時～21時（年末年始は9時～17時）",
+      url: "https://www.city.kawasaki.jp/350/page/0000056376.html",
+      urlLabel: "こころの電話相談",
+      note: "こころの健康に関する電話相談。",
+    },
+    mentalMedical: {
+      name: "自立支援医療（精神通院医療）の申請（各区役所 高齢・障害課 精神保健係）",
+      url: "https://www.city.kawasaki.jp/350/page/0000017029.html",
+      urlLabel: "自立支援医療（精神通院医療）／川崎市",
+      note: "住所地の区役所で受付。郵送申請も案内されています。",
+    },
+    kodomo: {
+      name: "川崎市児童相談所（南部・中部・北部）",
+      tel: "044-542-1234",
+      telLabel: "南部児童相談所 044-542-1234",
+      url: "https://www.city.kawasaki.jp/450/page/0000062370.html",
+      urlLabel: "児童相談",
+      note: "管轄は住所により南部・中部・北部に分かれる。育児相談は各区役所地域みまもり支援センターでも受付。",
+    },
+    dv: {
+      name: "川崎市DV相談支援センター",
+      tel: "044-200-0845",
+      hours: "平日 9:30～16:30（祝日、年末年始を除く）",
+      url: "https://www.city.kawasaki.jp/450/page/0000076722.html",
+      urlLabel: "川崎市DV相談支援センター",
+      note: "配偶者・パートナーからの暴力の電話相談。",
+    },
+    consumer: {
+      name: "川崎市消費者行政センター",
+      tel: "044-200-3030",
+      telLabel: "相談専用電話 044-200-3030",
+      hours: "平日 9時～16時（金曜は電話相談のみ19時まで）、土曜は電話相談のみ10時～16時",
+      url: "https://www.city.kawasaki.jp/280/page/0000031351.html",
+      urlLabel: "電話・来所による相談",
+      note: "契約トラブル・悪質商法など消費生活の相談。",
+    },
+    kourei: {
+      name: "地域包括支援センター",
+      tel: "044-200-2470",
+      url: "https://www.city.kawasaki.jp/350/page/0000133205.html",
+      urlLabel: "地域包括支援センター",
+      note: "高齢者の福祉・医療・介護全般の相談窓口。住所ごとに担当センターが異なる。",
+    },
+    kokuho: {
+      name: "国民健康保険料の納付相談・減免（各区役所保険年金課）",
+      url: "https://www.city.kawasaki.jp/350/page/0000016737.html",
+      urlLabel: "保険料の納付が困難な場合",
+      note: "災害・生活困窮・収入減少等による減免制度あり。相談は住所地の区役所保険年金課へ（川崎区 044-201-3151 ほか）。",
+    },
+    shogai: {
+      name: "川崎市基幹相談支援センター（障害者相談支援センター）",
+      tel: "044-222-8281",
+      telLabel: "南部基幹相談支援センター 044-222-8281",
+      url: "https://www.city.kawasaki.jp/350/page/0000021966.html",
+      urlLabel: "障害のある方とそのご家族の身近な相談窓口",
+      note: "担当は住所により3か所：南部 044-222-8281／中部 044-328-5466／北部 044-299-8895。",
+    },
+    nanbyo: {
+      name: "かながわ難病相談・支援センター（神奈川県設置）",
+      tel: "045-321-2711",
+      telLabel: "相談専用直通 045-321-2711",
+      hours: "10時から17時まで（土・日・祝日・年末年始除く）",
+      url: "https://www.pref.kanagawa.jp/docs/nf5/cnt/f531594/202004_kanagawa.html",
+      urlLabel: "かながわ難病相談・支援センター（神奈川県）",
+      note: "特定医療費（指定難病）助成の窓口は各区役所地域みまもり支援センター。",
+    },
+    shurou: {
+      name: "川崎市就業支援室「キャリアサポートかわさき」",
+      tel: "044-811-6088",
+      hours: "月～土曜 10時～17時（火曜は20時まで）",
+      url: "https://www.city.kawasaki.jp/280/page/0000075016.html",
+      urlLabel: "川崎市就業支援室「キャリアサポートかわさき」",
+      note: "就職相談・求人紹介・セミナー等。",
+    },
+  },
+};

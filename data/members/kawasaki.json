@@ -1,0 +1,866 @@
+[
+  {
+    "id": "kawasaki-aoki-norio",
+    "cityId": "kawasaki",
+    "name": "青木 功雄",
+    "nameKana": "あおき のりお",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kawasaki-ldp",
+    "electoralDistrict": "高津区",
+    "termsServed": 5,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-asano-fuminao",
+    "cityId": "kawasaki",
+    "name": "浅野 文直",
+    "nameKana": "あさの ふみなお",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kawasaki-ldp",
+    "electoralDistrict": "宮前区",
+    "termsServed": 7,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-amagasa-yuuji",
+    "cityId": "kawasaki",
+    "name": "雨笠 裕治",
+    "nameKana": "あまがさ ゆうじ",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "kawasaki-mirai",
+    "electoralDistrict": "麻生区",
+    "termsServed": 10,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-iida-mitsuru",
+    "cityId": "kawasaki",
+    "name": "飯田 満",
+    "nameKana": "いいだ みつる",
+    "partyId": "independent",
+    "parliamentaryGroupId": "kawasaki-independent",
+    "electoralDistrict": "宮前区",
+    "termsServed": 3,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-iguchi-mami",
+    "cityId": "kawasaki",
+    "name": "井口 真美",
+    "nameKana": "いぐち まみ",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kawasaki-jcp",
+    "electoralDistrict": "多摩区",
+    "termsServed": 6,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-ishikawa-kenji",
+    "cityId": "kawasaki",
+    "name": "石川 建二",
+    "nameKana": "いしかわ けんじ",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kawasaki-jcp",
+    "electoralDistrict": "宮前区",
+    "termsServed": 7,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-ishida-yasuhiro",
+    "cityId": "kawasaki",
+    "name": "石田 康博",
+    "nameKana": "いしだ やすひろ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kawasaki-ldp",
+    "electoralDistrict": "宮前区",
+    "termsServed": 7,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-ichiko-jirou",
+    "cityId": "kawasaki",
+    "name": "市古 次郎",
+    "nameKana": "いちこ じろう",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kawasaki-jcp",
+    "electoralDistrict": "中原区",
+    "termsServed": 2,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-ido-kiyotaka",
+    "cityId": "kawasaki",
+    "name": "井土 清貴",
+    "nameKana": "いど きよたか",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "kawasaki-mirai",
+    "electoralDistrict": "中原区",
+    "termsServed": 1,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-iwakuma-chihiro",
+    "cityId": "kawasaki",
+    "name": "岩隈 千尋",
+    "nameKana": "いわくま ちひろ",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "kawasaki-mirai",
+    "electoralDistrict": "高津区",
+    "termsServed": 5,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-iwata-hidetaka",
+    "cityId": "kawasaki",
+    "name": "岩田 英高",
+    "nameKana": "いわた ひでたか",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "kawasaki-ishin",
+    "electoralDistrict": "高津区",
+    "termsServed": 1,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-urata-daisuke",
+    "cityId": "kawasaki",
+    "name": "浦田 大輔",
+    "nameKana": "うらた だいすけ",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kawasaki-komei",
+    "electoralDistrict": "川崎区",
+    "termsServed": 2,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-edagawa-mai",
+    "cityId": "kawasaki",
+    "name": "枝川 舞",
+    "nameKana": "えだがわ まい",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kawasaki-komei",
+    "electoralDistrict": "幸区",
+    "termsServed": 1,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-ooshima-akira",
+    "cityId": "kawasaki",
+    "name": "大島 明",
+    "nameKana": "おおしま あきら",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kawasaki-ldp",
+    "electoralDistrict": "高津区",
+    "termsServed": 7,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-oshimoto-yoshiji",
+    "cityId": "kawasaki",
+    "name": "押本 吉司",
+    "nameKana": "おしもと よしじ",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "kawasaki-mirai",
+    "electoralDistrict": "中原区",
+    "termsServed": 4,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-oda-katsuhisa",
+    "cityId": "kawasaki",
+    "name": "織田 勝久",
+    "nameKana": "おだ かつひさ",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "kawasaki-mirai",
+    "electoralDistrict": "宮前区",
+    "termsServed": 6,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-kagami-masahiko",
+    "cityId": "kawasaki",
+    "name": "各務 雅彦",
+    "nameKana": "かがみ まさひこ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kawasaki-ldp",
+    "electoralDistrict": "多摩区",
+    "termsServed": 2,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-katou-takaaki",
+    "cityId": "kawasaki",
+    "name": "加藤 孝明",
+    "nameKana": "かとう たかあき",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kawasaki-ldp",
+    "electoralDistrict": "幸区",
+    "termsServed": 2,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-kawashima-masahiro",
+    "cityId": "kawasaki",
+    "name": "川島 雅裕",
+    "nameKana": "かわしま まさひろ",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kawasaki-komei",
+    "electoralDistrict": "中原区",
+    "termsServed": 4,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-kawano-tadamasa",
+    "cityId": "kawasaki",
+    "name": "かわの 忠正",
+    "nameKana": "かわの ただまさ",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kawasaki-komei",
+    "electoralDistrict": "幸区",
+    "termsServed": 6,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-kudou-reiko",
+    "cityId": "kawasaki",
+    "name": "工藤 礼子",
+    "nameKana": "くどう れいこ",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kawasaki-komei",
+    "electoralDistrict": "宮前区",
+    "termsServed": 1,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-kouno-yukari",
+    "cityId": "kawasaki",
+    "name": "河野 ゆかり",
+    "nameKana": "こうの ゆかり",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kawasaki-komei",
+    "electoralDistrict": "多摩区",
+    "termsServed": 4,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-gotou-masami",
+    "cityId": "kawasaki",
+    "name": "後藤 真左美",
+    "nameKana": "ごとう まさみ",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kawasaki-jcp",
+    "electoralDistrict": "川崎区",
+    "termsServed": 2,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-koba-rikako",
+    "cityId": "kawasaki",
+    "name": "木庭 理香子",
+    "nameKana": "こば りかこ",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "kawasaki-mirai",
+    "electoralDistrict": "麻生区",
+    "termsServed": 4,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-kobori-shouko",
+    "cityId": "kawasaki",
+    "name": "小堀 祥子",
+    "nameKana": "こぼり しょうこ",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kawasaki-jcp",
+    "electoralDistrict": "高津区",
+    "termsServed": 2,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-saitou-nodoka",
+    "cityId": "kawasaki",
+    "name": "齋藤 温",
+    "nameKana": "さいとう のどか",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kawasaki-jcp",
+    "electoralDistrict": "麻生区",
+    "termsServed": 1,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-shigetomi-tatsuya",
+    "cityId": "kawasaki",
+    "name": "重冨 達也",
+    "nameKana": "しげとみ たつや",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "kawasaki-ishin",
+    "electoralDistrict": "中原区",
+    "termsServed": 3,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-shima-ryouta",
+    "cityId": "kawasaki",
+    "name": "嶋 凌汰",
+    "nameKana": "しま りょうた",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "kawasaki-mirai",
+    "electoralDistrict": "幸区",
+    "termsServed": 1,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-shimazaki-yoshio",
+    "cityId": "kawasaki",
+    "name": "嶋崎 嘉夫",
+    "nameKana": "しまざき よしお",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kawasaki-ldp",
+    "electoralDistrict": "川崎区",
+    "termsServed": 8,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-shimada-kazuaki",
+    "cityId": "kawasaki",
+    "name": "嶋田 和明",
+    "nameKana": "しまだ かずあき",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "kawasaki-mirai",
+    "electoralDistrict": "多摩区",
+    "termsServed": 1,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-suenaga-nao",
+    "cityId": "kawasaki",
+    "name": "末永 直",
+    "nameKana": "すえなが なお",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kawasaki-ldp",
+    "electoralDistrict": "中原区",
+    "termsServed": 3,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-sugaya-hidehiko",
+    "cityId": "kawasaki",
+    "name": "菅谷 英彦",
+    "nameKana": "すがや ひでひこ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kawasaki-ldp",
+    "electoralDistrict": "川崎区",
+    "termsServed": 1,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-suzuki-tomoko",
+    "cityId": "kawasaki",
+    "name": "鈴木 朋子",
+    "nameKana": "すずき ともこ",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "kawasaki-mirai",
+    "electoralDistrict": "麻生区",
+    "termsServed": 2,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-takado-tomoko",
+    "cityId": "kawasaki",
+    "name": "高戸 友子",
+    "nameKana": "たかど ともこ",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "kawasaki-ishin",
+    "electoralDistrict": "宮前区",
+    "termsServed": 1,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-takahashi-misato",
+    "cityId": "kawasaki",
+    "name": "高橋 美里",
+    "nameKana": "たかはし みさと",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "kawasaki-mirai",
+    "electoralDistrict": "中原区",
+    "termsServed": 1,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-takura-shunsuke",
+    "cityId": "kawasaki",
+    "name": "田倉 俊輔",
+    "nameKana": "たくら しゅんすけ",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "kawasaki-mirai",
+    "electoralDistrict": "多摩区",
+    "termsServed": 1,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-tamura-shinichirou",
+    "cityId": "kawasaki",
+    "name": "田村 伸一郎",
+    "nameKana": "たむら しんいちろう",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kawasaki-komei",
+    "electoralDistrict": "宮前区",
+    "termsServed": 4,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-tsukimoto-takuya",
+    "cityId": "kawasaki",
+    "name": "月本 琢也",
+    "nameKana": "つきもと たくや",
+    "partyId": "independent",
+    "parliamentaryGroupId": "kawasaki-independent",
+    "electoralDistrict": "麻生区",
+    "termsServed": 4,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-nasuno-ayaka",
+    "cityId": "kawasaki",
+    "name": "那須野 純花",
+    "nameKana": "なすの あやか",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "kawasaki-ishin",
+    "electoralDistrict": "幸区",
+    "termsServed": 1,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-nihei-katsue",
+    "cityId": "kawasaki",
+    "name": "仁平 克枝",
+    "nameKana": "にへい かつえ",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "kawasaki-ishin",
+    "electoralDistrict": "川崎区",
+    "termsServed": 1,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-noda-masayuki",
+    "cityId": "kawasaki",
+    "name": "野田 雅之",
+    "nameKana": "のだ まさゆき",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kawasaki-ldp",
+    "electoralDistrict": "幸区",
+    "termsServed": 3,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-hashimoto-masaru",
+    "cityId": "kawasaki",
+    "name": "橋本 勝",
+    "nameKana": "はしもと まさる",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kawasaki-ldp",
+    "electoralDistrict": "多摩区",
+    "termsServed": 5,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-hasegawa-tomokazu",
+    "cityId": "kawasaki",
+    "name": "長谷川 智一",
+    "nameKana": "はせがわ ともかず",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "kawasaki-mirai",
+    "electoralDistrict": "川崎区",
+    "termsServed": 1,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-hamada-masatoshi",
+    "cityId": "kawasaki",
+    "name": "浜田 昌利",
+    "nameKana": "はまだ まさとし",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kawasaki-komei",
+    "electoralDistrict": "川崎区",
+    "termsServed": 6,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-hayashi-toshio",
+    "cityId": "kawasaki",
+    "name": "林 敏夫",
+    "nameKana": "はやし としお",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "kawasaki-mirai",
+    "electoralDistrict": "川崎区",
+    "termsServed": 3,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-hara-noriyuki",
+    "cityId": "kawasaki",
+    "name": "原 典之",
+    "nameKana": "はら のりゆき",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kawasaki-ldp",
+    "electoralDistrict": "中原区",
+    "termsServed": 4,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-haru-takaaki",
+    "cityId": "kawasaki",
+    "name": "春 孝明",
+    "nameKana": "はる たかあき",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kawasaki-komei",
+    "electoralDistrict": "高津区",
+    "termsServed": 3,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-hirayama-kouji",
+    "cityId": "kawasaki",
+    "name": "平山 浩二",
+    "nameKana": "ひらやま こうじ",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kawasaki-komei",
+    "electoralDistrict": "高津区",
+    "termsServed": 2,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-horizoe-ken",
+    "cityId": "kawasaki",
+    "name": "堀添 健",
+    "nameKana": "ほりぞえ けん",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "kawasaki-mirai",
+    "electoralDistrict": "高津区",
+    "termsServed": 5,
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-honma-kenjirou",
+    "cityId": "kawasaki",
+    "name": "本間 賢次郎",
+    "nameKana": "ほんま けんじろう",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kawasaki-ldp",
+    "electoralDistrict": "川崎区",
+    "termsServed": 3,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-matsubara-shigefumi",
+    "cityId": "kawasaki",
+    "name": "松原 成文",
+    "nameKana": "まつばら しげふみ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kawasaki-ldp",
+    "electoralDistrict": "中原区",
+    "termsServed": 6,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-miura-emi",
+    "cityId": "kawasaki",
+    "name": "三浦 恵美",
+    "nameKana": "みうら えみ",
+    "partyId": "independent",
+    "parliamentaryGroupId": "kawasaki-independent",
+    "electoralDistrict": "中原区",
+    "termsServed": 1,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-miyake-ryuusuke",
+    "cityId": "kawasaki",
+    "name": "三宅 隆介",
+    "nameKana": "みやけ りゅうすけ",
+    "partyId": "independent",
+    "parliamentaryGroupId": "kawasaki-independent",
+    "electoralDistrict": "多摩区",
+    "termsServed": 6,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-muneta-hiroyuki",
+    "cityId": "kawasaki",
+    "name": "宗田 裕之",
+    "nameKana": "むねた ひろゆき",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kawasaki-jcp",
+    "electoralDistrict": "高津区",
+    "termsServed": 3,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-yazawa-takao",
+    "cityId": "kawasaki",
+    "name": "矢沢 孝雄",
+    "nameKana": "やざわ たかお",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kawasaki-ldp",
+    "electoralDistrict": "宮前区",
+    "termsServed": 3,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-yanagisawa-yuu",
+    "cityId": "kawasaki",
+    "name": "柳沢 優",
+    "nameKana": "やなぎさわ ゆう",
+    "partyId": "komei",
+    "parliamentaryGroupId": "kawasaki-komei",
+    "electoralDistrict": "麻生区",
+    "termsServed": 1,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-yamazaki-naofumi",
+    "cityId": "kawasaki",
+    "name": "山崎 直史",
+    "nameKana": "やまざき なおふみ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "kawasaki-ldp",
+    "electoralDistrict": "麻生区",
+    "termsServed": 6,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-yoshizawa-akiko",
+    "cityId": "kawasaki",
+    "name": "吉沢 章子",
+    "nameKana": "よしざわ あきこ",
+    "partyId": "independent",
+    "parliamentaryGroupId": "kawasaki-independent",
+    "electoralDistrict": "多摩区",
+    "termsServed": 6,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "kawasaki-watanabe-manabu",
+    "cityId": "kawasaki",
+    "name": "渡辺 学",
+    "nameKana": "わたなべ まなぶ",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "kawasaki-jcp",
+    "electoralDistrict": "幸区",
+    "termsServed": 3,
+    "source": {
+      "url": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+      "fetchedAt": "2026-07-10"
+    }
+  }
+]

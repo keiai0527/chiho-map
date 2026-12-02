@@ -10,22 +10,39 @@ interface ZipResult {
 }
 
 interface CityMatch {
-  cityId: "osaka" | "nagoya" | "yokohama" | "fukuoka" | "sapporo";
+  cityId:
+    | "osaka"
+    | "kyoto"
+    | "nagoya"
+    | "yokohama"
+    | "fukuoka"
+    | "sapporo"
+    | "kobe"
+    | "kawasaki"
+    | "saitama"
+    | "hiroshima"
+    | "sendai";
   cityName: string;
   district: string;
 }
 
 /**
- * zipcloud API のレスポンス address2 から、本サイト対応5市の (cityId, district) を判定。
- * 5市外は null。
+ * zipcloud API のレスポンス address2 から、本サイト対応11市の (cityId, district) を判定。
+ * 11市外は null。
  */
 function parseAddress(address2: string): CityMatch | null {
   const cityMap: Record<string, CityMatch["cityId"]> = {
     "大阪市": "osaka",
+    "京都市": "kyoto",
     "名古屋市": "nagoya",
     "横浜市": "yokohama",
     "福岡市": "fukuoka",
     "札幌市": "sapporo",
+    "神戸市": "kobe",
+    "川崎市": "kawasaki",
+    "さいたま市": "saitama",
+    "広島市": "hiroshima",
+    "仙台市": "sendai",
   };
   for (const [prefix, cityId] of Object.entries(cityMap)) {
     if (address2.startsWith(prefix)) {
@@ -103,10 +120,10 @@ export function PostalCodeSearch() {
       </h2>
       <p className="mb-2 text-xs text-slate-500">
         7桁の郵便番号を入力すると、その住所の市区を推定して該当議員一覧へ案内します。
-        対応は5市（大阪・名古屋・横浜・福岡・札幌）のみ。
+        対応は政令指定都市11市（大阪・京都・名古屋・横浜・福岡・札幌・神戸・川崎・さいたま・広島・仙台）。
       </p>
       <p className="mb-4 rounded border border-amber-200 bg-amber-50 px-3 py-2 text-[11px] text-amber-900">
-        ⚠️ 本機能は<strong>郵便番号から「市区」を推定</strong>するもので、
+        本機能は<strong>郵便番号から「市区」を推定</strong>するもので、
         選挙区そのものを確定するものではありません。
         郵便番号と行政区の関係には境界・複数区にまたがる地域もあり得ます。
         <strong>選挙区の最終確認は、各市議会公式情報・選挙管理委員会公式情報をご確認ください</strong>。
@@ -160,8 +177,8 @@ export function PostalCodeSearch() {
             は本サイトの現在の対応範囲外です。
           </p>
           <p className="mt-1 text-xs">
-            本サイトは2026年5月時点で大阪市・名古屋市・横浜市・福岡市・札幌市の5市のみ対応しています。
-            他の政令指定都市は順次拡張予定です。
+            本サイトは政令指定都市11市（大阪市・京都市・名古屋市・横浜市・福岡市・札幌市・神戸市・川崎市・さいたま市・広島市・仙台市）に対応しています。
+            その他の政令指定都市は順次拡張予定です。
           </p>
         </div>
       )}

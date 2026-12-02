@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Noto_Sans_JP } from "next/font/google";
 import Link from "next/link";
 import { CORRECTION_EMAIL, SITE_URL, TWITTER_URL } from "@/lib/config";
+import { MobileNav } from "@/components/MobileNav";
 import "./globals.css";
 
 const notoSansJP = Noto_Sans_JP({
@@ -51,36 +52,46 @@ export default function RootLayout({
           <div className="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
             <Link href="/" className="flex items-center gap-2">
               <span className="inline-block w-2 h-7 bg-accent rounded-sm" aria-hidden />
-              <span className="text-lg" aria-hidden>🗾</span>
               <span className="text-lg font-bold text-primary tracking-tight">
                 地方議員マップ
               </span>
               <span className="ml-1 rounded bg-sky-600 px-1.5 py-0.5 text-[10px] font-semibold text-white">
-                β / 5市
+                β / 11市
               </span>
             </Link>
             <nav className="flex items-center gap-3 sm:gap-5 text-sm text-muted-foreground">
-              <Link href="/" className="hover:text-primary">
-                🔍 <span className="hidden sm:inline">議員を探す</span>
-              </Link>
-              <Link href="/about" className="hover:text-primary hidden md:inline">
-                このサイトについて
-              </Link>
-              <a
-                href="https://kokkaimap.jp"
-                target="_blank"
-                rel="noopener"
-                className="hover:text-primary hidden lg:inline"
-              >
-                🏛️ 国会議員マップ
-              </a>
-              <Link
-                href="/support"
-                className="inline-flex items-center gap-1 bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 hover:border-rose-300 rounded-full px-2.5 py-1 text-xs font-bold transition-colors"
-              >
-                <span aria-hidden>♥</span>
-                <span>応援</span>
-              </Link>
+              {/* デスクトップ用の横並びリンク（md以上で表示） */}
+              <div className="hidden md:flex items-center gap-3 sm:gap-5">
+                <Link href="/" className="hover:text-primary whitespace-nowrap">
+                  <span className="hidden sm:inline">議員を探す</span>
+                </Link>
+                <Link href="/themes" className="hover:text-primary whitespace-nowrap">
+                  テーマ
+                </Link>
+                <Link href="/hajimete" className="hover:text-primary whitespace-nowrap">
+                  はじめて
+                </Link>
+                <Link href="/about" className="hover:text-primary hidden md:inline">
+                  このサイトについて
+                </Link>
+                <a
+                  href="https://kokkaimap.jp"
+                  target="_blank"
+                  rel="noopener"
+                  className="hover:text-primary hidden lg:inline"
+                >
+                  国会議員マップ
+                </a>
+                <Link
+                  href="/support"
+                  className="inline-flex items-center gap-1 bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 hover:border-rose-300 rounded-full px-2.5 py-1 text-xs font-bold transition-colors"
+                >
+                  <span aria-hidden>♥</span>
+                  <span>応援</span>
+                </Link>
+              </div>
+              {/* モバイル用ハンバーガーメニュー（md未満で表示） */}
+              <MobileNav />
             </nav>
           </div>
         </header>
@@ -129,7 +140,7 @@ export default function RootLayout({
             </nav>
 
             <div className="bg-amber-50 border border-amber-200 rounded p-3 leading-relaxed text-amber-900">
-              <p className="font-bold mb-1.5">⚠️ ご利用にあたって</p>
+              <p className="font-bold mb-1.5">ご利用にあたって</p>
               <p>
                 本サイトは、特定の政党・候補者・議員への投票または不投票を呼びかけるものではありません。掲載情報は各市議会の公開情報をもとに作成していますが、正確性・最新性・完全性を保証するものではありません。
                 政党・会派・ふりがな・期数等に暫定情報を含む議員がいます（議員ページの「データ品質」欄に明示）。判断の根拠とされる場合は、必ず各議員の「公式プロフィール」リンクから一次情報をご確認ください。

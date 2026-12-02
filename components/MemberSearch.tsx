@@ -28,6 +28,47 @@ interface MemberView {
   hasOfficialLink: boolean;
   hasSnsLink: boolean;
   hasCareerMilestones?: boolean;
+  hasSpeech?: boolean;
+  hasSource?: boolean;
+}
+
+// クレヨンUI用スタイル（この部品を単体でクレヨン化。city ページ内で使用）
+const MS_CSS = `
+.ms-card{background:#FFFDF7; border:2px solid #EFE3CB; border-radius:22px; padding:20px;}
+.ms-label{display:block; margin-bottom:5px; font-size:12px; font-weight:900; color:#8A7E68;}
+.ms-input, .ms-select{width:100%; min-height:44px; padding:8px 14px; border-radius:14px; border:2px solid #D9CCAE; background:#FBF6EC; font-family:inherit; font-size:14px; font-weight:700; color:#3A342B; outline:none;}
+.ms-input:focus, .ms-select:focus{border-color:#2B5EA7;}
+.ms-check{display:flex; align-items:center; gap:6px; font-size:13px; font-weight:700; color:#4a4437; cursor:pointer;}
+.ms-reset{margin-left:auto; border-radius:999px; border:2px solid #D9CCAE; background:#FFFDF7; padding:6px 14px; font-family:inherit; font-size:13px; font-weight:900; color:#6B6050; cursor:pointer;}
+.ms-count{margin:14px 0 0; font-size:13px; font-weight:700; color:#8A7E68;}
+.ms-empty{border-radius:18px; border:2px dashed #D9CCAE; background:#FBF6EC; padding:32px; text-align:center; font-size:14px; font-weight:700; color:#8A7E68;}
+.ms-grid{display:grid; gap:12px; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); list-style:none; margin:0; padding:0;}
+.ms-mcard{display:flex; align-items:center; gap:12px; border-radius:18px; border:2px solid #EFE3CB; background:#FFFDF7; padding:14px; text-decoration:none; color:#3A342B; transition:border-color .2s ease, transform .2s ease, box-shadow .2s ease;}
+.ms-mname{font-size:15px; font-weight:900;}
+.ms-mmeta{font-size:12.5px; font-weight:700; color:#8A7E68;}
+.ms-mkaiha{font-size:11px; font-weight:700; color:#A79A82;}
+.ms-tag{flex:none; border-radius:999px; padding:2px 8px; font-size:10px; font-weight:900;}
+@media (hover:hover){ .ms-mcard:hover{border-color:#3E8E5C; transform:translateY(-2px); box-shadow:0 5px 0 rgba(58,52,43,0.08);} .ms-reset:hover{border-color:#3A342B;} }
+`;
+
+// 「何が整備済みか」をひと目で示す小バッジ
+function StatusTags({ m }: { m: MemberView }) {
+  return (
+    <>
+      {m.hasSpeech && (
+        <span className="ms-tag" style={{ background: "#E1EAF6", color: "#2B5EA7" }} title="議会での本人発言・質疑を出典付きで掲載済み">発言あり</span>
+      )}
+      {m.hasCareerMilestones && (
+        <span className="ms-tag" style={{ background: "#E3F0E8", color: "#3E8E5C" }} title="経歴・役職を一次情報で整備済み">経歴あり</span>
+      )}
+      {m.hasSnsLink && (
+        <span className="ms-tag" style={{ background: "#F0E8F6", color: "#7b4fa0" }} title="公式SNS（X / Facebook / Instagram / YouTube）あり">SNSあり</span>
+      )}
+      {m.hasSource && (
+        <span className="ms-tag" style={{ background: "#FAEFD2", color: "#a5751a" }} title="議会公式・政党公式・本人公式などの一次情報リンクあり">公式出典あり</span>
+      )}
+    </>
+  );
 }
 
 interface Props {
@@ -105,161 +146,92 @@ export function MemberSearch({ members, parties, kaihaList, districts }: Props) 
 
   return (
     <div>
-      <div className="mb-6 rounded-xl border border-slate-200 bg-white p-4 sm:p-5">
-        <div className="mb-3">
-          <label className="block">
-            <span className="mb-1 block text-xs font-medium text-slate-500">
-              氏名・ふりがな
-            </span>
+      <style dangerouslySetInnerHTML={{ __html: MS_CSS }} />
+      <div className="ms-card" style={{ marginBottom: 24 }}>
+        <div style={{ marginBottom: 12 }}>
+          <label>
+            <span className="ms-label">氏名・ふりがな</span>
             <input
               type="search"
               value={q}
               onChange={(e) => setQ(e.target.value)}
               placeholder="例: 山田 / やまだ"
-              className="w-full rounded border border-slate-300 px-3 py-2 text-sm focus:border-slate-500 focus:outline-none"
+              className="ms-input"
             />
           </label>
         </div>
 
-        <div className="grid gap-3 sm:grid-cols-3">
-          <label className="block">
-            <span className="mb-1 block text-xs font-medium text-slate-500">
-              政党
-            </span>
-            <select
-              value={partyId}
-              onChange={(e) => setPartyId(e.target.value)}
-              className="w-full rounded border border-slate-300 px-2 py-2 text-sm focus:border-slate-500 focus:outline-none"
-            >
+        <div style={{ display: "grid", gap: 12, gridTemplateColumns: "repeat(auto-fit, minmax(160px, 1fr))" }}>
+          <label>
+            <span className="ms-label">政党</span>
+            <select value={partyId} onChange={(e) => setPartyId(e.target.value)} className="ms-select">
               <option value="">すべて</option>
               {parties.map((p) => (
-                <option key={p.id} value={p.id}>
-                  {p.name}
-                </option>
+                <option key={p.id} value={p.id}>{p.name}</option>
               ))}
             </select>
           </label>
 
-          <label className="block">
-            <span className="mb-1 block text-xs font-medium text-slate-500">
-              会派
-            </span>
-            <select
-              value={kaihaId}
-              onChange={(e) => setKaihaId(e.target.value)}
-              className="w-full rounded border border-slate-300 px-2 py-2 text-sm focus:border-slate-500 focus:outline-none"
-            >
+          <label>
+            <span className="ms-label">会派</span>
+            <select value={kaihaId} onChange={(e) => setKaihaId(e.target.value)} className="ms-select">
               <option value="">すべて</option>
               {kaihaList.map((k) => (
-                <option key={k.id} value={k.id}>
-                  {k.shortName}
-                </option>
+                <option key={k.id} value={k.id}>{k.shortName}</option>
               ))}
             </select>
           </label>
 
-          <label className="block">
-            <span className="mb-1 block text-xs font-medium text-slate-500">
-              選挙区
-            </span>
-            <select
-              value={district}
-              onChange={(e) => setDistrict(e.target.value)}
-              className="w-full rounded border border-slate-300 px-2 py-2 text-sm focus:border-slate-500 focus:outline-none"
-            >
+          <label>
+            <span className="ms-label">選挙区</span>
+            <select value={district} onChange={(e) => setDistrict(e.target.value)} className="ms-select">
               <option value="">すべて</option>
               {districts.map((d) => (
-                <option key={d} value={d}>
-                  {d}
-                </option>
+                <option key={d} value={d}>{d}</option>
               ))}
             </select>
           </label>
         </div>
 
-        <div className="mt-3 flex flex-wrap items-center gap-3 text-xs">
-          <label className="flex items-center gap-1.5">
-            <input
-              type="checkbox"
-              checked={profileOnly}
-              onChange={(e) => setProfileOnly(e.target.checked)}
-              className="rounded border-slate-300"
-            />
+        <div style={{ marginTop: 14, display: "flex", flexWrap: "wrap", alignItems: "center", gap: 14 }}>
+          <label className="ms-check">
+            <input type="checkbox" checked={profileOnly} onChange={(e) => setProfileOnly(e.target.checked)} />
             <span>公式プロフィールあり</span>
           </label>
-          <label className="flex items-center gap-1.5">
-            <input
-              type="checkbox"
-              checked={snsOnly}
-              onChange={(e) => setSnsOnly(e.target.checked)}
-              className="rounded border-slate-300"
-            />
+          <label className="ms-check">
+            <input type="checkbox" checked={snsOnly} onChange={(e) => setSnsOnly(e.target.checked)} />
             <span>SNSあり</span>
           </label>
-          <label className="flex items-center gap-1.5">
-            <input
-              type="checkbox"
-              checked={careerOnly}
-              onChange={(e) => setCareerOnly(e.target.checked)}
-              className="rounded border-slate-300"
-            />
+          <label className="ms-check">
+            <input type="checkbox" checked={careerOnly} onChange={(e) => setCareerOnly(e.target.checked)} />
             <span>経歴・役職 整備済み</span>
           </label>
           {hasAnyFilter && (
-            <button
-              type="button"
-              onClick={reset}
-              className="ml-auto rounded border border-slate-300 px-2 py-1 text-slate-600 hover:bg-slate-50"
-            >
-              条件をリセット
-            </button>
+            <button type="button" onClick={reset} className="ms-reset">条件をリセット</button>
           )}
         </div>
 
-        <p className="mt-3 text-xs text-slate-500">
-          {filtered.length}名 該当 / 全{members.length}名
-        </p>
+        <p className="ms-count">{filtered.length}名 該当 / 全{members.length}名</p>
       </div>
 
       {filtered.length === 0 ? (
-        <div className="rounded-lg border border-dashed border-slate-300 bg-slate-50 p-8 text-center text-sm text-slate-500">
-          該当する議員が見つかりませんでした。
-        </div>
+        <div className="ms-empty">該当する議員が見つかりませんでした。</div>
       ) : (
-        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="ms-grid">
           {filtered.map((m) => {
             const party = partyMap.get(m.partyId);
             const kaiha = kaihaMap.get(m.parliamentaryGroupId);
             return (
               <li key={m.id}>
-                <Link
-                  href={`/giin/${m.id}`}
-                  className="flex items-center gap-3 rounded-lg border border-slate-200 bg-white p-3 transition hover:border-slate-300"
-                >
-                  <div
-                    className="h-1 w-12 shrink-0 rounded"
-                    style={{ backgroundColor: party?.color ?? "#94a3b8" }}
-                  />
-                  <div className="min-w-0 flex-1">
-                    <div className="flex items-center gap-1.5">
-                      <p className="truncate font-medium text-slate-900">
-                        {m.name}
-                      </p>
-                      {m.hasCareerMilestones && (
-                        <span
-                          className="shrink-0 rounded bg-emerald-100 px-1.5 py-0.5 text-[10px] font-medium text-emerald-800"
-                          title="経歴・役職を一次情報で整備済み"
-                        >
-                          整備済
-                        </span>
-                      )}
+                <Link href={`/giin/${m.id}`} className="ms-mcard">
+                  <div style={{ height: 8, width: 30, flex: "none", borderRadius: 999, backgroundColor: party?.color ?? "#94a3b8" }} />
+                  <div style={{ minWidth: 0, flex: 1 }}>
+                    <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 5 }}>
+                      <span className="ms-mname">{m.name}</span>
+                      <StatusTags m={m} />
                     </div>
-                    <p className="truncate text-xs text-slate-500">
-                      {party?.shortName ?? "不明"} ／ {m.electoralDistrict}
-                    </p>
-                    <p className="truncate text-[10px] text-slate-400">
-                      {kaiha?.shortName ?? ""}
-                    </p>
+                    <p className="ms-mmeta" style={{ margin: "3px 0 0" }}>{party?.shortName ?? "不明"} ／ {m.electoralDistrict}</p>
+                    <p className="ms-mkaiha" style={{ margin: "2px 0 0" }}>{kaiha?.shortName ?? ""}</p>
                   </div>
                 </Link>
               </li>

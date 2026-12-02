@@ -5,9 +5,13 @@ import {
   findReviewByStripeSession,
   promoteReviewAfterPayment,
   addToQueue,
+  recordReviewPaymentProcessed,
+  claimInitialReviewNotification,
+  releaseInitialReviewNotification,
 } from "@/lib/server-store";
-import { sendOperatorMail } from "@/lib/mailer";
-import { SITE_URL } from "@/lib/config";
+import { sendReviewMail } from "@/lib/review-notify";
+import { CrayonPage } from "@/app/preview/machi-home/crayon";
+import { COLORS } from "@/app/preview/machi-home/machi-data";
 
 export const dynamic = "force-dynamic";
 
@@ -36,14 +40,12 @@ export default async function ReviewSentPage({
 
   let isPaid = false;
   let isTestMode = false;
-  let memberName = "";
   let errorMsg: string | null = null;
 
   try {
     const session = await stripe.checkout.sessions.retrieve(sessionId);
     isPaid = session.payment_status === "paid";
     isTestMode = session.livemode === false;
-    memberName = (session.metadata?.member_name as string) ?? "";
   } catch (e) {
     errorMsg = e instanceof Error ? e.message : "決済情報の取得に失敗しました";
   }
@@ -76,10 +78,12 @@ export default async function ReviewSentPage({
     });
   }
 
+  // 監査用タイムスタンプを記録（冪等）。
+  await recordReviewPaymentProcessed(review.id);
+
   let isQueued = review.status === "under_review";
   if (review.status === "pending_payment") {
     // β版の方針: 機微キーワードの有無にかかわらず全件を運営者事前審査キューへ。
-    const hasFlags = review.flags && review.flags.length > 0;
     isQueued = true;
     await promoteReviewAfterPayment(review.id, "under_review");
     await addToQueue({
@@ -91,94 +95,64 @@ export default async function ReviewSentPage({
       caseType: review.caseType,
       autoFlags: review.flags || [],
     });
+  }
 
-    try {
-      const memberPageUrl = `${SITE_URL}/giin/${review.memberId}#review-${review.id}`;
-      const contentExcerpt =
-        review.content.length > 500
-          ? review.content.slice(0, 500) + "…"
-          : review.content;
-
-      // β版: 全件審査キューに入るため、メールは常に「要審査」通知
-      const flagsLabel = hasFlags
-        ? review.flags.map((f) => `${f.category}:${f.matched}`).join(", ")
-        : "（自動検出フラグなし）";
-      await sendOperatorMail({
-        subject: `【地方議員マップ】要審査の口コミ投稿（${review.id}）`,
-        text: `モデレーションキューに新しい投稿が入りました。72時間以内のご対応をお願いします。
-β版の方針により全件事前審査となっています。
-
-議員名: ${memberName || "(不明)"}
-議員ID: ${review.memberId}
-評価: ${review.rating}★
-カテゴリ: ${review.caseType}
-投稿ID: ${review.id}
-自動検出フラグ: ${flagsLabel}
-
-本文:
-${contentExcerpt}
-
-議員ページ:
-${memberPageUrl}
-`,
-      });
-    } catch (e) {
-      console.error("[review-sent] operator mail send failed:", e);
+  // 運営者への初回通知（webhook と競合しても claim を取れた側だけが送る＝二重送信なし）。
+  const finalStatus =
+    review.status === "pending_payment" ? "under_review" : review.status;
+  if (finalStatus === "under_review" || finalStatus === "published") {
+    const claimed = await claimInitialReviewNotification(review.id);
+    if (claimed) {
+      try {
+        await sendReviewMail(
+          { ...review, status: finalStatus },
+          { livemode: !isTestMode, variant: "new" },
+        );
+      } catch (e) {
+        console.error("[review-sent] operator mail send failed:", e);
+        await releaseInitialReviewNotification(review.id).catch(() => {});
+      }
     }
   }
 
   return (
-    <div className="max-w-xl mx-auto px-4 py-16 text-center">
-      <div
-        className={`w-16 h-16 mx-auto mb-4 rounded-full flex items-center justify-center text-3xl text-white ${
-          isQueued ? "bg-amber-500" : "bg-emerald-500"
-        }`}
-      >
-        ✓
-      </div>
-      <h1 className="text-xl font-bold text-primary mb-3">
-        投稿を受け付けました（事前審査中）
-      </h1>
-      <p className="text-sm text-muted-foreground leading-relaxed mb-4">
-        β版の方針により、投稿は原則として全件、運営者による確認後に公開します。確認には最大72時間程度かかる場合があります。
-        ご投稿ありがとうございました。
-      </p>
-      {isTestMode && (
-        <p className="text-xs text-amber-700 bg-amber-50 border border-amber-200 rounded p-2 max-w-sm mx-auto mb-6">
-          ⚠️ テストモードでの決済です。実際のカードへの請求は発生していません。
+    <CrayonPage color={COLORS.green} backHref={`/giin/${memberId}`} backLabel="← 議員ページに戻る">
+      <section className="sp-hero">
+        <span className="sp-hero-glyph" aria-hidden="true" style={{ background: isQueued ? "#d9a441" : "#3E8E5C" }}>✓</span>
+        <h1 className="sp-h1">投稿を受け付けました（事前審査中）</h1>
+        <p className="sp-lead">
+          β版の方針により、投稿は原則として全件、運営者による確認後に公開します。確認には最大72時間程度かかる場合があります。
+          ご投稿ありがとうございました。
         </p>
-      )}
-      <div className="flex justify-center gap-3 mb-10">
-        <Link
-          href={`/giin/${memberId}`}
-          className="bg-accent text-white px-5 py-2.5 rounded hover:bg-accent/90 text-sm"
-        >
-          議員ページに戻る
-        </Link>
-        <Link
-          href="/"
-          className="text-sm text-muted-foreground self-center hover:text-primary"
-        >
-          トップへ
-        </Link>
-      </div>
+      </section>
 
-      <div className="bg-rose-50 border border-rose-200 rounded-md p-5 text-left max-w-md mx-auto space-y-3">
-        <p className="text-base font-bold text-rose-900">
-          ❤️ サイトを応援してくれませんか？
-        </p>
-        <p className="text-xs text-rose-900 leading-relaxed">
-          このサイトは個人で1人で運営しています。サーバー費用などをまかなうため、
-          無理のない範囲でご応援いただけると、運営を続けられます。
-        </p>
-        <Link
-          href="/support"
-          className="inline-block bg-rose-600 text-white text-sm px-4 py-2 rounded hover:bg-rose-700"
-        >
-          ♥ 応援ページへ
-        </Link>
-      </div>
-    </div>
+      <main className="sp-main">
+        {isTestMode && (
+          <div style={{ maxWidth: 420, margin: "0 auto", borderRadius: 14, padding: "12px 16px", background: "#FDF5E1", border: "2px solid #E9D8AE", textAlign: "center", fontSize: 13, fontWeight: 700, color: "#8a6d2f", lineHeight: 1.8 }}>
+            テストモードでの決済です。実際のカードへの請求は発生していません。
+          </div>
+        )}
+
+        <div style={{ display: "flex", justifyContent: "center", gap: 12, flexWrap: "wrap" }}>
+          <Link className="sp-cta sp-cta-primary" href={`/giin/${memberId}`}>議員ページに戻る</Link>
+          <Link className="sp-cta sp-cta-secondary" href="/">トップへ</Link>
+        </div>
+
+        <div style={{ maxWidth: 460, margin: "0 auto", width: "100%", borderRadius: 22, padding: 24, textAlign: "left", background: "#FBEDE9", border: "2px solid #E7C4BC", display: "flex", flexDirection: "column", gap: 12 }}>
+          <p style={{ margin: 0, fontSize: 16, fontWeight: 900, color: "#9a4436" }}>サイトを応援してくれませんか？</p>
+          <p style={{ margin: 0, fontSize: 12.5, fontWeight: 500, color: "#7d4034", lineHeight: 1.85 }}>
+            このサイトは個人で1人で運営しています。サーバー費用などをまかなうため、
+            無理のない範囲でご応援いただけると、運営を続けられます。
+          </p>
+          <Link
+            href="/support"
+            style={{ display: "inline-flex", alignSelf: "flex-start", alignItems: "center", minHeight: 44, padding: "8px 20px", borderRadius: 999, background: "#c0392b", color: "#FFFDF7", fontSize: 14, fontWeight: 900, border: "2px solid #3A342B" }}
+          >
+            ♥ 応援ページへ
+          </Link>
+        </div>
+      </main>
+    </CrayonPage>
   );
 }
 
@@ -193,27 +167,28 @@ function ErrorView({
   message: string;
   tone?: "muted" | "rose" | "amber";
 }) {
-  const styles =
+  const toneStyle: React.CSSProperties =
     tone === "rose"
-      ? "text-rose-700 bg-rose-50 border-rose-200"
+      ? { color: "#9a4436", background: "#FBEDE9", border: "2px solid #E7C4BC", borderRadius: 14, padding: "12px 16px" }
       : tone === "amber"
-        ? "text-amber-900 bg-amber-50 border-amber-200"
-        : "text-muted-foreground";
+        ? { color: "#8a6d2f", background: "#FDF5E1", border: "2px solid #E9D8AE", borderRadius: 14, padding: "12px 16px" }
+        : { color: "#6B6050" };
 
   return (
-    <div className="max-w-xl mx-auto px-4 py-16 text-center space-y-5">
-      <h1 className={`text-xl font-bold ${tone === "rose" ? "text-rose-700" : "text-primary"}`}>
-        {title}
-      </h1>
-      <p className={`text-sm leading-relaxed ${tone === "muted" ? "text-muted-foreground" : `${styles} border rounded p-3`}`}>
-        {message}
-      </p>
-      <Link
-        href={`/giin/${memberId}`}
-        className="inline-block bg-accent text-white px-5 py-2.5 rounded hover:bg-accent/90 text-sm"
-      >
-        議員ページに戻る
-      </Link>
-    </div>
+    <CrayonPage color={COLORS.green} backHref={`/giin/${memberId}`} backLabel="← 議員ページに戻る">
+      <section className="sp-hero">
+        <span className="sp-hero-glyph" aria-hidden="true" style={{ background: tone === "rose" ? "#c0392b" : "#3E8E5C" }}>!</span>
+        <h1 className="sp-h1">{title}</h1>
+      </section>
+
+      <main className="sp-main">
+        <p style={{ maxWidth: 520, margin: "0 auto", textAlign: "center", fontSize: 14, fontWeight: 500, lineHeight: 1.9, ...toneStyle }}>
+          {message}
+        </p>
+        <div style={{ textAlign: "center" }}>
+          <Link className="sp-cta sp-cta-primary" href={`/giin/${memberId}`}>議員ページに戻る</Link>
+        </div>
+      </main>
+    </CrayonPage>
   );
 }

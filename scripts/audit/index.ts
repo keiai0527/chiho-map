@@ -484,6 +484,69 @@ async function main() {
     }
   }
 
+  // ── 8. kaiha_reference: 会派IDの参照整合（逆参照チェック）
+  //  8-A. 各議員の parliamentaryGroupId が、その市の kaiha/{city}.json に実在するか（孤立議員 → error）
+  //  8-B. kaiha に定義された各会派に、最低1名の議員がいるか（孤立会派 → warning）
+  interface KaihaGroup {
+    id: string;
+    cityId: string;
+    name: string;
+  }
+  for (const cityId of cityIds) {
+    let groups: KaihaGroup[] = [];
+    try {
+      const parsed = await readJson<{ groups: KaihaGroup[] }>(
+        `kaiha/${cityId}.json`,
+      );
+      groups = parsed.groups ?? [];
+    } catch {
+      // kaiha ファイルが無い市：所属会派を持つ議員がいれば error
+      const cityMembers = members.filter((m) => m.cityId === cityId);
+      if (cityMembers.some((m) => m.parliamentaryGroupId)) {
+        add(
+          "error",
+          "kaiha_reference",
+          `${cityId}: kaiha/${cityId}.json が無いのに議員が parliamentaryGroupId を持つ`,
+        );
+      }
+      continue;
+    }
+    const groupIds = new Set(groups.map((g) => g.id));
+    const usedGroupIds = new Set<string>();
+    const cityMembers = members.filter((m) => m.cityId === cityId);
+    // 8-A: 孤立議員（存在しない会派IDを指す）
+    for (const m of cityMembers) {
+      if (!groupIds.has(m.parliamentaryGroupId)) {
+        add(
+          "error",
+          "kaiha_reference",
+          `${m.id}: parliamentaryGroupId "${m.parliamentaryGroupId}" が kaiha/${cityId}.json に存在しない（孤立議員）`,
+        );
+      } else {
+        usedGroupIds.add(m.parliamentaryGroupId);
+      }
+      // cityId 整合：会派の cityId と議員の cityId が一致するか
+      const g = groups.find((x) => x.id === m.parliamentaryGroupId);
+      if (g && g.cityId !== m.cityId) {
+        add(
+          "error",
+          "kaiha_reference",
+          `${m.id}: 議員 cityId "${m.cityId}" と会派 cityId "${g.cityId}" が不一致`,
+        );
+      }
+    }
+    // 8-B: 孤立会派（1名も所属議員がいない）
+    for (const g of groups) {
+      if (!usedGroupIds.has(g.id)) {
+        add(
+          "warning",
+          "kaiha_reference",
+          `${cityId}: 会派 "${g.id}"(${g.name}) に所属議員が0名（孤立会派）`,
+        );
+      }
+    }
+  }
+
   // ── レポート出力
   const errors = findings.filter((f) => f.level === "error");
   const warnings = findings.filter((f) => f.level === "warning");

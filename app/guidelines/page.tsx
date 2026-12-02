@@ -1,22 +1,38 @@
+import { CrayonPage } from "../preview/machi-home/crayon";
+import { COLORS } from "../preview/machi-home/machi-data";
+
 export const metadata = {
   title: "投稿ガイドライン | 地方議員マップ",
 };
 
 export const revalidate = false;
 
+const gh2 = "gl-h2";
+const glStyle = `
+.gl-body .gl-h2{margin:0 0 12px; padding-left:12px; border-left:4px solid #3E8E5C; font-size:16px; font-weight:900; color:#3A342B;}
+.gl-body p{margin:0 0 8px; font-size:14px; font-weight:500; color:#4a4437; line-height:1.95;}
+.gl-body ul{margin:8px 0 0; padding-left:20px; list-style:disc; display:flex; flex-direction:column; gap:5px;}
+.gl-body li{font-size:14px; font-weight:500; color:#4a4437; line-height:1.9;}
+.gl-body a{color:#2B5EA7; font-weight:700; text-decoration:underline;}
+.gl-body .gl-muted{font-size:12.5px; color:#8A7E68;}
+`;
+
 export default function GuidelinesPage() {
   return (
-    <div className="max-w-3xl mx-auto px-4 py-10 prose-sm">
-      <h1 className="text-2xl font-bold text-primary mb-2">
-        地方議員マップ 投稿ガイドライン
-      </h1>
-      <p className="text-sm text-muted-foreground mb-8 leading-relaxed">
-        本サイトは、市民の代表である市議会議員の公務に関する情報を市民が共有し、地域民主主義の議論を深めることを目的としています。投稿にあたっては以下のガイドラインを遵守してください。
-      </p>
+    <CrayonPage color={COLORS.green}>
+      <section className="sp-hero">
+        <span className="sp-hero-glyph" aria-hidden="true">則</span>
+        <h1 className="sp-h1">投稿ガイドライン</h1>
+        <p className="sp-lead">
+          本サイトは、市民の代表である市議会議員の公務に関する情報を市民が共有し、地域民主主義の議論を深めることを目的としています。投稿にあたっては以下のガイドラインを遵守してください。
+        </p>
+      </section>
 
-      <div className="space-y-8 text-sm leading-relaxed">
+      <main className="sp-main">
+        <style dangerouslySetInnerHTML={{ __html: glStyle }} />
+        <section className="sp-card gl-body" style={{ display: "flex", flexDirection: "column", gap: 28 }}>
         <section>
-          <h2 className="text-base font-bold text-primary border-l-4 border-accent pl-3 mb-3">
+          <h2 className={gh2}>
             1. 投稿してよい内容
           </h2>
           <p>
@@ -37,7 +53,7 @@ export default function GuidelinesPage() {
         </section>
 
         <section>
-          <h2 className="text-base font-bold text-primary border-l-4 border-accent pl-3 mb-3">
+          <h2 className={gh2}>
             2. 投稿してはならない内容
           </h2>
           <p>以下に該当する投稿は削除対象とします。</p>
@@ -56,7 +72,7 @@ export default function GuidelinesPage() {
         </section>
 
         <section>
-          <h2 className="text-base font-bold text-primary border-l-4 border-accent pl-3 mb-3">
+          <h2 className={gh2}>
             2-2. 選挙運動の禁止（公職選挙法 第142条の3・第142条の4対応）
           </h2>
           <p>
@@ -76,13 +92,13 @@ export default function GuidelinesPage() {
               選挙運動用ウェブサイト・電子メール等への誘導を目的とした投稿
             </li>
           </ul>
-          <p className="mt-2 text-xs text-muted-foreground">
+          <p className="gl-muted">
             ※ 本サイトに掲載される議員情報・口コミの掲載順位・表示位置は、有料機能の購入により変動するものではなく、有料表示・バナー広告等の選挙運動（第142条の4）には該当しないよう中立的に運営しています。
           </p>
         </section>
 
         <section>
-          <h2 className="text-base font-bold text-primary border-l-4 border-accent pl-3 mb-3">
+          <h2 className={gh2}>
             3. 投稿の最低要件
           </h2>
           <ul className="list-disc pl-5 space-y-1">
@@ -97,7 +113,7 @@ export default function GuidelinesPage() {
         </section>
 
         <section>
-          <h2 className="text-base font-bold text-primary border-l-4 border-accent pl-3 mb-3">
+          <h2 className={gh2}>
             4. 投稿の事前審査
           </h2>
           <p>
@@ -105,7 +121,7 @@ export default function GuidelinesPage() {
             確認には最大72時間程度かかる場合があります。地方議員に関する口コミは法的・中立性のリスクが高いため、
             β版運営期間中は自動公開を行わず、全件を運営者が確認します。
           </p>
-          <p className="mt-2 text-sm text-muted-foreground">
+          <p className="gl-muted">
             機微なキーワード（犯罪・違法・贈収賄・家族・健康・不倫など、運営者が事前に定めたリスト）が含まれる場合は、
             特に慎重に内容を確認します。確認時の自動検出フラグは運営者の判断材料として参考的に利用しますが、
             公開判断は常に運営者の人的確認を経て行います。
@@ -113,7 +129,7 @@ export default function GuidelinesPage() {
         </section>
 
         <section id="fee" className="scroll-mt-20">
-          <h2 className="text-base font-bold text-primary border-l-4 border-accent pl-3 mb-3">
+          <h2 className={gh2}>
             5. 投稿手数料について
           </h2>
           <p>
@@ -122,9 +138,9 @@ export default function GuidelinesPage() {
           <p className="mt-2">
             そのため、本サイトでは、投稿内容を公開前に確認し、ガイドライン違反の投稿を防ぐため、<strong>1投稿につき100円（税込）の審査・管理手数料</strong>をいただいています。
           </p>
-          <div className="bg-blue-50 border border-blue-200 rounded p-4 my-3">
-            <p className="font-bold text-blue-900 mb-1">投稿手数料：100円（税込）</p>
-            <p className="text-blue-900 text-xs">
+          <div style={{ margin: "12px 0", borderRadius: 14, padding: 16, background: "#E9F3EC", border: "2px solid #C7E1D1" }}>
+            <p style={{ margin: "0 0 4px", fontWeight: 900, color: "#2f6d47", fontSize: 14 }}>投稿手数料：100円（税込）</p>
+            <p style={{ margin: 0, color: "#2f6d47", fontSize: 12.5, fontWeight: 500 }}>
               用途：投稿内容の事前審査、不正投稿防止、運営管理のため
             </p>
           </div>
@@ -137,7 +153,7 @@ export default function GuidelinesPage() {
         </section>
 
         <section>
-          <h2 className="text-base font-bold text-primary border-l-4 border-accent pl-3 mb-3">
+          <h2 className={gh2}>
             6. 削除と通報
           </h2>
           <ul className="list-disc pl-5 space-y-1">
@@ -156,7 +172,7 @@ export default function GuidelinesPage() {
         </section>
 
         <section>
-          <h2 className="text-base font-bold text-primary border-l-4 border-accent pl-3 mb-3">
+          <h2 className={gh2}>
             7. 公人としての受忍限度
           </h2>
           <p>
@@ -165,7 +181,7 @@ export default function GuidelinesPage() {
         </section>
 
         <section>
-          <h2 className="text-base font-bold text-primary border-l-4 border-accent pl-3 mb-3">
+          <h2 className={gh2}>
             8. 発信者情報の取扱い
           </h2>
           <ul className="list-disc pl-5 space-y-1">
@@ -177,7 +193,7 @@ export default function GuidelinesPage() {
         </section>
 
         <section>
-          <h2 className="text-base font-bold text-primary border-l-4 border-accent pl-3 mb-3">
+          <h2 className={gh2}>
             9. ガイドラインの改訂
           </h2>
           <p>
@@ -185,10 +201,11 @@ export default function GuidelinesPage() {
           </p>
         </section>
 
-        <p className="text-xs text-muted-foreground border-t border-border pt-4">
+        <p className="gl-muted" style={{ paddingTop: 16, borderTop: "1px solid #EFE3CB" }}>
           最終改訂日：2026-05-31
         </p>
-      </div>
-    </div>
+        </section>
+      </main>
+    </CrayonPage>
   );
 }

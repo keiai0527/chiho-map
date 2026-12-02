@@ -1,5 +1,5 @@
 {
-  "$schema": "5市の議員公式名簿URL一覧。データ取得時の出典として参照する。",
+  "$schema": "10市の議員公式名簿URL一覧。データ取得時の出典として参照する。",
   "cities": [
     {
       "id": "osaka",
@@ -11,7 +11,7 @@
         "byDistrict": "https://www.city.osaka.lg.jp/shikai/page/0000310422.html",
         "index": "https://www.city.osaka.lg.jp/shikai/category/3560-0-0-0-0-0-0-0-0-0.html"
       },
-      "kaigirokuSearchUrl": "https://ssp.kaigiroku.net/tenant/osakacity/SpMinuteView.html",
+      "kaigirokuSearchUrl": "https://ssp.kaigiroku.net/tenant/cityosaka/SpMinuteSearch.html",
       "kaigirokuLandingUrl": "https://www.city.osaka.lg.jp/shikai/category/3559-7-0-0-0-0-0-0-0-0.html",
       "voteRecordUrl": "https://www.city.osaka.lg.jp/shikai/category/3559-3-0-0-0-0-0-0-0-0.html",
       "majorKaihaSeen": [
@@ -120,6 +120,158 @@
         "大地さっぽろ",
         "市民ネットワーク北海道",
         "日本維新の会"
+      ]
+    },
+    {
+      "id": "kobe",
+      "name": "神戸市",
+      "councilName": "神戸市会",
+      "approxMemberCount": 64,
+      "$verifiedAt": "2026-07-10: 会派別名簿(最終更新2026-05-22)の会派人数合計で現員64名を確認。議員定数65・欠員1。会議録はdbsr.jp(横浜と同一ベンダー)",
+      "sources": {
+        "byKaiha": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/kaiha.html",
+        "byAlphabet": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/50onmeibo.html",
+        "byDistrict": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/sennkyoku/giin.html",
+        "index": "https://www.city.kobe.lg.jp/a71064/shise/municipal/giinnmeibo/index.html"
+      },
+      "kaigirokuSearchUrl": "https://www.city.kobe.hyogo.dbsr.jp/",
+      "kaigirokuLandingUrl": "https://www.city.kobe.lg.jp/a71064/shise/municipal/boutyou_eturann/boutyou.html",
+      "voteRecordUrl": "https://www.city.kobe.lg.jp/z/shikaijimukyoku/giann_etc/kekka.html",
+      "majorKaihaSeen": [
+        "自由民主党",
+        "公明党",
+        "日本維新の会",
+        "日本共産党",
+        "こうべ未来",
+        "躍動の会",
+        "つなぐ",
+        "新しい自民党",
+        "無所属"
+      ]
+    },
+    {
+      "id": "kawasaki",
+      "name": "川崎市",
+      "councilName": "川崎市議会",
+      "approxMemberCount": 59,
+      "$verifiedAt": "2026-07-10: 会派別名簿(令和8年1月20日現在)の会派人数合計で現員59名を確認。議員定数60・欠員1推定。会議録はgijiroku.com(名古屋・札幌と同一ベンダー)",
+      "sources": {
+        "byKaiha": "https://www.city.kawasaki.jp/shisei/category/40-3-4-0-0-0-0-0-0-0.html",
+        "byAlphabet": "https://www.city.kawasaki.jp/shisei/category/40-3-1-0-0-0-0-0-0-0.html",
+        "index": "https://www.city.kawasaki.jp/shisei/category/40-3-0-0-0-0-0-0-0-0.html"
+      },
+      "kaigirokuSearchUrl": "https://www13.gijiroku.com/kawasaki_council/g07v_search.asp?Sflg=2",
+      "kaigirokuLandingUrl": "https://www.city.kawasaki.jp/980/page/0000033370.html",
+      "voteRecordUrl": "https://www.city.kawasaki.jp/shisei/category/40-7-25-0-0-0-0-0-0-0.html",
+      "majorKaihaSeen": [
+        "自由民主党川崎市議会議員団",
+        "みらい川崎市議会議員団",
+        "公明党川崎市議会議員団",
+        "日本共産党川崎市議会議員団",
+        "あしたの川崎・日本維新の会川崎市議会議員団",
+        "無所属"
+      ]
+    },
+    {
+      "id": "saitama",
+      "name": "さいたま市",
+      "councilName": "さいたま市議会",
+      "approxMemberCount": 59,
+      "$verifiedAt": "2026-07-10: 会派別合計と選出区別合計が独立に59名で一致。議員定数60・欠員1。会議録はkaigiroku.net(大阪と同一ベンダー・tenant/saitama)",
+      "sources": {
+        "byKaiha": "https://www.city.saitama.lg.jp/gikai/001/002/004/index.html",
+        "byAlphabet": "https://www.city.saitama.lg.jp/gikai/001/002/001/index.html",
+        "byDistrict": "https://www.city.saitama.lg.jp/gikai/001/002/002/index.html",
+        "index": "https://www.city.saitama.lg.jp/gikai/001/002/index.html"
+      },
+      "kaigirokuSearchUrl": "https://ssp.kaigiroku.net/tenant/saitama/SpTop.html",
+      "kaigirokuLandingUrl": "https://www.city.saitama.lg.jp/gikai/003/003/001/p005374.html",
+      "voteRecordUrl": "https://www.city.saitama.lg.jp/gikai/003/002/001/index.html",
+      "majorKaihaSeen": [
+        "自由民主党さいたま市議会議員団",
+        "立憲・国民・無所属の会さいたま市議団",
+        "公明党さいたま市議会議員団",
+        "日本共産党さいたま市議会議員団",
+        "日本維新の会さいたま市議団",
+        "無所属みらい",
+        "無所属"
+      ]
+    },
+    {
+      "id": "hiroshima",
+      "name": "広島市",
+      "councilName": "広島市議会",
+      "approxMemberCount": 51,
+      "$verifiedAt": "2026-07-10: 会派別合計と選挙区別合計が独立に51名で一致。議員定数54・欠員3(中区・安佐南区・安佐北区に各1)。会議録はgijiroku.com(名古屋・札幌と同一ベンダー)",
+      "sources": {
+        "byKaiha": "https://www.city.hiroshima.lg.jp/gikai/giin-shoukai/1010248.html",
+        "byAlphabet": "https://www.city.hiroshima.lg.jp/gikai/giin-shoukai/1014892/index.html",
+        "byDistrict": "https://www.city.hiroshima.lg.jp/gikai/giin-shoukai/1010261.html",
+        "index": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html"
+      },
+      "kaigirokuSearchUrl": "https://hiroshima.gijiroku.com/voices/g07v_search.asp",
+      "kaigirokuLandingUrl": "https://www.city.hiroshima.lg.jp/gikai/kaigiroku/index.html",
+      "majorKaihaSeen": [
+        "自由民主党・市民クラブ",
+        "公明党",
+        "市民連合・市民の声",
+        "日本共産党",
+        "ひろしま清風会",
+        "広島維新の会",
+        "新政クラブ",
+        "無党派クラブ",
+        "無所属"
+      ]
+    },
+    {
+      "id": "sendai",
+      "name": "仙台市",
+      "councilName": "仙台市議会",
+      "approxMemberCount": 55,
+      "$verifiedAt": "2026-07-10: 各区名簿(基準日 令和8年4月1日現在)の氏名を実カウントし現員55名を確認(青葉15/宮城野10/若林7/太白12/泉11)。議員定数55・欠員なし。会議録はdbsr.jp(横浜と同一ベンダー)",
+      "sources": {
+        "byKaiha": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+        "byDistrict": "https://www.gikai.city.sendai.jp/list/district/index.html",
+        "index": "https://www.gikai.city.sendai.jp/list/index.html"
+      },
+      "kaigirokuSearchUrl": "https://www.city.sendai.miyagi.dbsr.jp/",
+      "kaigirokuLandingUrl": "https://www.gikai.city.sendai.jp/council_guide/6.html",
+      "voteRecordUrl": "https://www.gikai.city.sendai.jp/result/result/index.html",
+      "majorKaihaSeen": [
+        "自由民主党",
+        "公明党仙台市議団",
+        "市民フォーラム仙台",
+        "せんだい自民・参政の会",
+        "日本共産党仙台市議団",
+        "立憲民主党仙台",
+        "仙台維新",
+        "維新の会仙台市議団",
+        "心豊かな社会をつくる会",
+        "市民の会",
+        "自由民主党フォーラム",
+        "持続可能な地域をつくる会"
+      ]
+    },
+    {
+      "id": "kyoto",
+      "name": "京都市",
+      "councilName": "京都市会",
+      "approxMemberCount": 67,
+      "$verifiedAt": "2026-07-17: 公式五十音名簿(gojuon.html 最終更新 令和8年2月18日)の氏名を実カウントし現員67名を確認(定数67)。会派内訳=自民19/維新・京都・国民16/共産14/公明11/無所属7。会議録はssp.kaigiroku.net/tenant/kyoto(kaigiroku.net系・tenant_id未実測)。名簿にふりがな・当選回数・委員会は非掲載。",
+      "sources": {
+        "byKaiha": "https://www2.city.kyoto.lg.jp/shikai/meibo/kaiha/index.html",
+        "byDistrict": "https://www2.city.kyoto.lg.jp/shikai/meibo/senkyoku/index.html",
+        "index": "https://www2.city.kyoto.lg.jp/shikai/meibo/index.html"
+      },
+      "kaigirokuSearchUrl": "https://ssp.kaigiroku.net/tenant/kyoto/MinuteSearch.html",
+      "kaigirokuLandingUrl": "https://www2.city.kyoto.lg.jp/shikai/kaigiroku/index.html",
+      "voteRecordUrl": "https://www2.city.kyoto.lg.jp/shikai/honkaigi/index.html",
+      "majorKaihaSeen": [
+        "自由民主党京都市会議員団",
+        "維新・京都・国民市会議員団",
+        "日本共産党京都市会議員団",
+        "公明党京都市会議員団",
+        "無所属"
       ]
     }
   ]

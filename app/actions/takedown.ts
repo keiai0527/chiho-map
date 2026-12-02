@@ -23,12 +23,22 @@ const VIOLATION_LABELS: Record<string, string> = {
   other: "その他",
 };
 
+// フォーム（app/takedown/page.tsx の VIOLATION_TYPES）が送る「権利侵害の類型」ラジオの値→表示名
+const VIOLATION_TYPE_LABELS: Record<string, string> = {
+  defamation: "名誉毀損・侮辱",
+  privacy: "プライバシー侵害（私生活・家族・住所等）",
+  copyright: "著作権侵害",
+  false_fact: "虚偽事実の摘示",
+  other: "その他",
+};
+
 type TakedownResult = { ok: false; error: string };
 
 export async function submitTakedownRequest(input: {
   name: string;
   email: string;
   requesterType: "self" | "lawyer" | "secretary" | "other";
+  violationType?: string;
   reviewUrl: string;
   presetMemberId?: string;
   presetReviewId?: string;
@@ -80,6 +90,15 @@ export async function submitTakedownRequest(input: {
   const targetMemberId = memberMatch?.[1] ?? input.presetMemberId;
   const targetReviewId = reviewMatch?.[1] ?? input.presetReviewId;
 
+  // 権利侵害の類型（必須ラジオ）を表示名に解決。DB スキーマを変えずに残すため
+  // violation_categories(jsonb) の先頭にラベル付きで保存し、運営者メールにも明記する。
+  const violationTypeLabel = input.violationType
+    ? (VIOLATION_TYPE_LABELS[input.violationType] ?? input.violationType)
+    : "(未選択)";
+  const storedCategories = input.violationType
+    ? [`権利侵害の類型: ${violationTypeLabel}`, ...input.violations]
+    : input.violations;
+
   await addTakedown({
     id,
     receiptNumber,
@@ -89,7 +108,7 @@ export async function submitTakedownRequest(input: {
     ipHash,
     targetReviewId,
     targetMemberId,
-    violationCategories: input.violations,
+    violationCategories: storedCategories,
     reason: input.reason.slice(0, 4000),
     evidence: (input.evidence ?? "").slice(0, 4000),
   });
@@ -106,6 +125,7 @@ export async function submitTakedownRequest(input: {
 依頼者氏名: ${input.name}
 依頼者区分: ${input.requesterType}
 依頼者メール: ${input.email}
+権利侵害の類型: ${violationTypeLabel}
 対象投稿URL: ${input.reviewUrl}
 対象議員ID: ${targetMemberId ?? "(未特定)"}
 対象投稿ID: ${targetReviewId ?? "(未特定)"}

@@ -480,7 +480,6 @@ export default async function ChihoEasyTop() {
                 <span className="km-fund-bar-now">{yen(combinedRaised)}・{pct}%達成</span>
                 <span>合計目標 {yen(MONTHLY.combinedGoal)}</span>
               </div>
-              <p className="km-fund-note">内訳：国会向け単発 {yen(MONTHLY.nationalOneTime)}／地方向け単発 {yen(MONTHLY.localOneTime)}／両マップ共通（継続サポーター等） {yen(MONTHLY.commonRaised)}</p>
               <div className="km-fund-prev">
                 <b>{MONTHLY.prevMonth.label}</b>
                 <span>集まった支援金 {yen(MONTHLY.prevMonth.raised)}／達成率 {MONTHLY.prevMonth.pct}%／不足額 {yen(MONTHLY.prevMonth.shortfall)}</span>

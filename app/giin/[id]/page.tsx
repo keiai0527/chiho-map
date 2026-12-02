@@ -1,5 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { GiinViewModeToggle } from "@/components/GiinViewModeToggle";
+import { CrayonPage } from "../../preview/machi-home/crayon";
+import { COLORS } from "../../preview/machi-home/machi-data";
 import { CORRECTION_EMAIL, CORRECTION_FORM_URL, TWITTER_URL } from "@/lib/config";
 import {
   getAllMembers,
@@ -31,7 +34,7 @@ export async function generateMetadata({ params }: { params: Params }) {
   if (!m) return {};
   const c = await getCity(m.cityId);
   return {
-    title: `${m.name}（${c?.name ?? ""}市議）`,
+    title: `${m.name}（${c ? `${c.name}議` : "市議"}）`,
     description: `${c?.councilName ?? ""}議員 ${m.name}（${m.electoralDistrict}）のプロフィール`,
     alternates: { canonical: `/giin/${m.id}` },
   };
@@ -64,7 +67,45 @@ export default async function MemberPage({ params }: { params: Params }) {
       (m.education && m.education.length > 0) ||
       (m.career && m.career.length > 0),
   );
-  const hasKeyPolicies = Boolean(m.keyPolicies && m.keyPolicies.length > 0);
+  // keyPolicies を「本人公式情報ベース」と「会議録(議会質疑)ベース」に分離する。
+  // 会議録ベースは本人の公式政策スタンスではなく、議会で取り上げた質疑テーマなので別セクションで中立に表示する。
+  // 会議録ソース判定。"kaigiroku" 文字列だけだと横浜の会議録（giji.city.yokohama.lg.jp）等を
+  // 取りこぼし、本人公式テーマに混ざってしまうため、URL種別判定で会議録を確実に拾う。
+  const isCouncilSourced = (p: { sourceUrl?: string; outcomeSourceUrl?: string }) =>
+    Boolean(
+      (p.sourceUrl && classifyOfficialUrl(p.sourceUrl) === "council_minutes") ||
+        (p.outcomeSourceUrl &&
+          classifyOfficialUrl(p.outcomeSourceUrl) === "council_minutes"),
+    );
+  const officialPolicies = (m.keyPolicies ?? []).filter((p) => !isCouncilSourced(p));
+  const councilThemes = (m.keyPolicies ?? []).filter((p) => isCouncilSourced(p));
+  const policyStatusLabel: Record<string, string> = {
+    questioned: "質疑",
+    requested: "要望",
+    raised: "意見表明",
+    proposed: "提案",
+    under_review: "審議中",
+    passed: "可決",
+    implemented: "実行",
+    rejected: "否決",
+    not_implemented: "未実行",
+    unknown: "未確認",
+  };
+  // 初心者向けに「何をしたか」をやさしい一文で表す（議事録の事実の範囲内）
+  const policyStatusPhrase: Record<string, string> = {
+    questioned: "議会で質問しました",
+    requested: "議会で要望しました",
+    raised: "議会で問題を取り上げました",
+    proposed: "議会に提案しました",
+    under_review: "議会で審議されています",
+    passed: "議会で可決されました",
+    implemented: "実現しました",
+    rejected: "議会で否決されました",
+    not_implemented: "まだ実現していません",
+    unknown: "議会で取り上げました",
+  };
+  const hasKeyPolicies = officialPolicies.length > 0;
+  const hasCouncilThemes = councilThemes.length > 0;
   const hasNotableQuotes = Boolean(m.notableQuotes && m.notableQuotes.length > 0);
   const hasCareerMilestones = Boolean(
     m.careerMilestones && m.careerMilestones.length > 0,
@@ -102,36 +143,99 @@ export default async function MemberPage({ params }: { params: Params }) {
 
   const confidence = m.dataConfidence ?? (isProvisional ? "partial" : "estimated");
 
+  // ===== 「30秒で見る」要約カード用のやさしい表示データ =====
+  // 最近取り上げたテーマ：会議録ベースのテーマを優先し、なければ本人公式テーマ。最大4件・重複除去。
+  const summaryThemes = [
+    ...councilThemes.map((p) => p.title),
+    ...officialPolicies.map((p) => p.title),
+  ]
+    .filter((t, i, arr) => t && arr.indexOf(t) === i)
+    .slice(0, 4);
+  const confidenceText: Record<string, string> = {
+    verified: "公式情報で確認済み",
+    partial: "公式情報で確認済み（一部に暫定あり）",
+    estimated: "整備中（公式名簿をもとに作成）",
+  };
+
   return (
-    <main className="mx-auto max-w-2xl px-4 py-10">
-      <nav className="mb-6 text-sm">
-        <Link
-          href={`/${m.cityId}`}
-          className="text-slate-500 underline-offset-2 hover:underline"
-        >
-          ← {c?.name ?? ""}の議員一覧
-        </Link>
-      </nav>
-
-      <div
-        className="mb-6 h-2 rounded"
-        style={{ backgroundColor: party?.color ?? "#94a3b8" }}
+    <CrayonPage color={COLORS.green} backHref={`/${m.cityId}`} backLabel={`← ${c?.name ?? ""}の議員一覧`}>
+      {/* 描画前に表示モードを反映してチラつきを防ぐ（既定=やさしく見る） */}
+      <script
+        dangerouslySetInnerHTML={{
+          __html:
+            "try{if(localStorage.getItem('giinViewMode')==='detail')document.documentElement.setAttribute('data-giin-mode','detail')}catch(e){}",
+        }}
       />
-
-      <header className="mb-6">
-        <div className="mb-2 flex items-center gap-2 text-xs">
-          <span className="rounded bg-amber-100 px-2 py-0.5 font-semibold text-amber-900">
-            β版
-          </span>
-          <span className="text-slate-500">
-            データ整備中 ／ 多くの項目を順次追加予定
-          </span>
+      <section className="sp-hero">
+        <div style={{ height: 8, width: 84, margin: "0 auto 14px", borderRadius: 999, backgroundColor: party?.color ?? "#94a3b8" }} />
+        <div style={{ display: "flex", justifyContent: "center", alignItems: "center", gap: 8, marginBottom: 8, fontSize: 12 }}>
+          <span style={{ borderRadius: 6, background: "#E2A93B", color: "#FFFDF7", padding: "1px 8px", fontWeight: 900 }}>β版</span>
+          <span style={{ color: "#8A7E68", fontWeight: 700 }}>データ整備中 ／ 多くの項目を順次追加予定</span>
         </div>
-        <h1 className="text-3xl font-bold text-slate-900">{m.name}</h1>
-        {m.nameKana && (
-          <p className="mt-1 text-sm text-slate-500">{m.nameKana}</p>
-        )}
-      </header>
+        <h1 className="sp-h1">{m.name}</h1>
+        {m.nameKana && <p style={{ margin: "6px 0 0", fontSize: 14, fontWeight: 700, color: "#8A7E68" }}>{m.nameKana}</p>}
+      </section>
+
+      <main className="sp-main" style={{ maxWidth: 720 }}>
+        {/* ── この議員を30秒で見る（初心者向け要約カード）── */}
+        <section className="sp-card" style={{ marginBottom: 12 }}>
+          <h2 className="mb-3 text-base font-bold" style={{ color: "#3E8E5C" }}>
+            この議員を30秒で見る
+          </h2>
+        <dl className="space-y-2.5 text-sm">
+          <SummaryRow label="どこの議員？">
+            {c?.councilName ?? ""}
+            {m.electoralDistrict ? `・${m.electoralDistrict}` : ""}
+          </SummaryRow>
+          <SummaryRow label="所属">
+            {party?.name ?? "政党不明"}
+            {kaiha?.name ? `／${kaiha.name}` : ""}
+          </SummaryRow>
+          <SummaryRow label={<>何期目？<HelpLink anchor="ki" /></>}>
+            {m.termsServed != null ? `${m.termsServed}期` : "収集中"}
+          </SummaryRow>
+          {m.committees && m.committees.length > 0 && (
+            <SummaryRow label="おもな所属">
+              {m.committees.join("、")}
+            </SummaryRow>
+          )}
+          <SummaryRow label="議会で取り上げたこと">
+            {summaryThemes.length > 0 ? (
+              <span className="flex flex-wrap gap-1">
+                {summaryThemes.map((t) => (
+                  <span
+                    key={t}
+                    className="rounded-full bg-white px-2 py-0.5 text-[12px] text-sky-700 ring-1 ring-sky-200"
+                  >
+                    {t}
+                  </span>
+                ))}
+              </span>
+            ) : (
+              <span className="text-slate-500">整備中（会議録から順次追加）</span>
+            )}
+          </SummaryRow>
+          <SummaryRow label="情報の確かさ">
+            <span
+              className={
+                confidence === "verified"
+                  ? "rounded bg-emerald-100 px-2 py-0.5 text-xs font-medium text-emerald-800"
+                  : "rounded bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-600"
+              }
+            >
+              {confidenceText[confidence] ?? "整備中"}
+            </span>
+          </SummaryRow>
+        </dl>
+        <p className="mt-3 text-[11px] leading-relaxed text-sky-800/70">
+          ※ かんたんな早わかり版です。くわしい中身と出典は、このページの下に続きます。
+          地方議員は、保育・学校・ゴミ・道路・防災など
+          <strong>あなたの生活に近いこと</strong>を市議会で決めています。
+        </p>
+      </section>
+
+      {/* ── 表示モード切り替え（やさしく見る／くわしく見る）── */}
+      <GiinViewModeToggle />
 
       {/* ── 掲載中の情報 ── */}
       <section className="mb-8">
@@ -141,19 +245,29 @@ export default async function MemberPage({ params }: { params: Params }) {
         <dl className="divide-y divide-slate-200 border-y border-slate-200">
           <Row label="議会" value={c?.councilName ?? ""} />
           <Row label="政党" value={party?.name ?? "不明"} />
-          <Row label="会派" value={kaiha?.name ?? m.parliamentaryGroupId} />
+          <Row
+            label={<>会派<HelpLink anchor="kaiha" /></>}
+            value={kaiha?.name ?? m.parliamentaryGroupId}
+          />
           <Row label="選挙区" value={m.electoralDistrict} />
           {m.termsServed != null ? (
-            <Row label="当選回数" value={`${m.termsServed}期`} />
+            <Row
+              label={<>当選回数<HelpLink anchor="ki" /></>}
+              value={`${m.termsServed}期`}
+            />
           ) : (
-            <Row label="当選回数" value="未取得（収集中）" muted />
+            <Row
+              label={<>当選回数<HelpLink anchor="ki" /></>}
+              value="未取得（収集中）"
+              muted
+            />
           )}
         </dl>
       </section>
 
       {/* ── プロフィール・経歴 ── */}
       {hasProfile && (
-        <section className="mb-8">
+        <section className="mb-8 giin-detail-only">
           <h2 className="mb-2 text-xs font-semibold uppercase tracking-widest text-slate-500">
             プロフィール・経歴
           </h2>
@@ -203,7 +317,7 @@ export default async function MemberPage({ params }: { params: Params }) {
             {m.officialProfileUrl && (
               <LinkRow
                 href={m.officialProfileUrl}
-                label={`${c?.councilName ?? ""} 公式プロフィール`}
+                label={officialLinkLabel(m.officialProfileUrl, c?.councilName)}
               />
             )}
             {m.websiteUrl && <LinkRow href={m.websiteUrl} label="個人サイト" />}
@@ -226,7 +340,7 @@ export default async function MemberPage({ params }: { params: Params }) {
 
       {/* ── 経歴・役職（careerMilestones）── */}
       {hasCareerMilestones && (
-        <section className="mb-8">
+        <section className="mb-8 giin-detail-only">
           <h2 className="mb-2 text-xs font-semibold uppercase tracking-widest text-slate-500">
             経歴・役職
           </h2>
@@ -266,9 +380,10 @@ export default async function MemberPage({ params }: { params: Params }) {
       )}
 
       {/* ── 委員会・所属 ── */}
-      <section className="mb-8">
+      <section className="mb-8 giin-detail-only">
         <h2 className="mb-2 text-xs font-semibold uppercase tracking-widest text-slate-500">
           所属委員会
+          <HelpLink anchor="iinkai" />
         </h2>
         {m.committees && m.committees.length > 0 ? (
           <ul className="flex flex-wrap gap-1.5">
@@ -289,17 +404,17 @@ export default async function MemberPage({ params }: { params: Params }) {
       </section>
 
 
-      {/* ── 本人公式情報に基づく主な掲載テーマ（深掘り） ── */}
+      {/* ── 公式情報・会議録に基づく主な掲載テーマ（深掘り） ── */}
       {hasKeyPolicies && (
-        <section className="mb-8">
+        <section className="mb-8 giin-detail-only">
           <h2 className="mb-2 text-xs font-semibold uppercase tracking-widest text-slate-500">
-            本人公式情報に基づく主な掲載テーマ
+            公式情報・会議録に基づく主な掲載テーマ
           </h2>
           <p className="mb-2 text-[11px] text-slate-500">
             以下は本人公式サイト・本人公式SNS・党公式での記載内容を運営者が要約したものです。本人公式での主張・記載であり、運営者による実績認定ではありません。
           </p>
           <ul className="space-y-3 text-sm">
-            {m.keyPolicies!.map((p, i) => (
+            {officialPolicies.map((p, i) => (
               <li
                 key={`${p.category}-${p.title}-${i}`}
                 className="rounded-lg border-l-2 border-slate-300 bg-slate-50 p-3"
@@ -321,7 +436,7 @@ export default async function MemberPage({ params }: { params: Params }) {
                     rel="noopener"
                     className="mt-2 inline-block text-xs text-slate-500 underline-offset-2 hover:underline"
                   >
-                    出典（本人公式） →
+                    出典（{officialSourceShortLabel(p.sourceUrl)}） →
                   </a>
                 )}
               </li>
@@ -330,8 +445,74 @@ export default async function MemberPage({ params }: { params: Params }) {
         </section>
       )}
 
+      {/* ── この議員が議会で取り上げたこと（会議録ソース）── */}
+      {hasCouncilThemes && (
+        <section className="mb-8">
+          <h2 className="mb-1 text-lg font-bold text-slate-900">
+            この議員が議会で取り上げたこと
+          </h2>
+          <p className="mb-3 text-xs leading-relaxed text-slate-500">
+            市議会の公式記録（会議録）をもとに、この議員が委員会や本会議で
+            <strong>実際に取り上げた話題</strong>をまとめています。
+            議員ご本人の発言であり、市役所側の回答や、本人が公約として掲げていることとは別です。
+          </p>
+          <ul className="space-y-3 text-sm">
+            {councilThemes.map((p, i) => {
+              const phrase =
+                (p.status && policyStatusPhrase[p.status]) ||
+                "議会で取り上げました";
+              return (
+                <li
+                  key={`council-${p.category}-${p.title}-${i}`}
+                  className="rounded-lg border border-slate-200 bg-white p-3.5"
+                >
+                  <div className="mb-1.5 flex flex-wrap items-center gap-2">
+                    <span className="font-bold text-slate-900">{p.title}</span>
+                    <span className="rounded-full bg-sky-50 px-2 py-0.5 text-[11px] font-medium text-sky-700">
+                      {phrase}
+                    </span>
+                    <span className="rounded bg-slate-100 px-2 py-0.5 text-[10px] text-slate-500">
+                      {p.category}
+                    </span>
+                  </div>
+                  <p className="leading-relaxed text-slate-700">{p.description}</p>
+                  {p.plainSummary && (
+                    <p className="mt-2 rounded bg-sky-50 p-2 text-[12.5px] leading-relaxed text-sky-900">
+                      <span className="font-bold">この発言をざっくり言うと：</span>
+                      {p.plainSummary}
+                    </p>
+                  )}
+                  {p.lifeRelevance && (
+                    <p className="mt-1.5 rounded bg-emerald-50 p-2 text-[12.5px] leading-relaxed text-emerald-900">
+                      <span className="font-bold">このテーマが生活に関係する理由：</span>
+                      {p.lifeRelevance}
+                    </p>
+                  )}
+                  {p.outcome && (
+                    <p className="mt-1.5 text-[12px] text-slate-600">
+                      <span className="text-slate-400">その後（会議録で確認できた事実）:</span>{" "}
+                      {p.outcome}
+                    </p>
+                  )}
+                  {(p.outcomeSourceUrl || p.sourceUrl) && (
+                    <a
+                      href={p.outcomeSourceUrl || p.sourceUrl}
+                      target="_blank"
+                      rel="noopener"
+                      className="mt-2 inline-block text-xs text-slate-500 underline-offset-2 hover:underline"
+                    >
+                      出典：{c?.councilName ?? "市議会"} 会議録 →
+                    </a>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      )}
+
       {/* ── 本人発言・議会質問（旧 注目発言・実績）── */}
-      <section className="mb-8">
+      <section className="mb-8 giin-detail-only">
         <h2 className="mb-2 text-xs font-semibold uppercase tracking-widest text-slate-500">
           本人発言・議会質問
         </h2>
@@ -415,10 +596,10 @@ export default async function MemberPage({ params }: { params: Params }) {
         </div>
       </section>
 
-      {/* ── 政策タグ ── */}
-      <section className="mb-8">
+      {/* ── 生活テーマ分類 ── */}
+      <section className="mb-8 giin-detail-only">
         <h2 className="mb-2 text-xs font-semibold uppercase tracking-widest text-slate-500">
-          政策タグ
+          生活テーマ分類
         </h2>
         {hasAnyPolicyTag ? (
           <div>
@@ -439,7 +620,7 @@ export default async function MemberPage({ params }: { params: Params }) {
           </div>
         ) : (
           <PendingBlock
-            title="政策タグは未実装です（運用ポリシー策定中）"
+            title="生活テーマ分類は整備中です（出典が確認できたテーマから順次追加しています）"
             items={[
               "本人の公式ページ・発言・公約に出典がある内容のみをタグ化",
               "出典URLを各タグに併記",
@@ -458,7 +639,7 @@ export default async function MemberPage({ params }: { params: Params }) {
             {reviews.length > 0 && (
               <span className="ml-2 text-[11px] font-normal text-slate-400">
                 {reviews.length}件 ／ 平均{" "}
-                <span className="text-accent font-bold">
+                <span className="font-bold" style={{ color: "#3E8E5C" }}>
                   {avgRating.toFixed(1)}
                 </span>
                 ★
@@ -467,7 +648,8 @@ export default async function MemberPage({ params }: { params: Params }) {
           </h2>
           <Link
             href={`/giin/${m.id}/review/new`}
-            className="inline-flex items-center gap-1 rounded bg-accent px-2.5 py-1 text-xs font-bold text-white hover:bg-accent/90"
+            className="inline-flex items-center gap-1 rounded px-2.5 py-1 text-xs font-bold"
+            style={{ backgroundColor: "#3E8E5C", color: "#FFFDF7" }}
           >
             + 口コミを書く
           </Link>
@@ -475,7 +657,11 @@ export default async function MemberPage({ params }: { params: Params }) {
 
         <p className="mb-3 text-[11px] leading-relaxed text-slate-500">
           市議会議員の<strong>公務・政策・議会活動</strong>に関する評価を投稿できます。
-          投稿には事前審査・運営手数料 ¥100 が必要です。誹謗中傷・人格攻撃・私生活への言及は
+          投稿には事前審査・運営手数料 ¥100 が必要です。
+          <strong>
+            これは投稿内容の確認・荒らし防止のための少額の手数料で、投稿内容の掲載を保証するものではありません。
+          </strong>
+          誹謗中傷・人格攻撃・私生活への言及は
           <Link href="/guidelines" className="underline mx-1">
             ガイドライン
           </Link>
@@ -491,7 +677,7 @@ export default async function MemberPage({ params }: { params: Params }) {
                 className="rounded-lg border border-slate-200 bg-white p-3"
               >
                 <div className="mb-1 flex items-center gap-2 text-xs">
-                  <span className="font-bold text-accent">
+                  <span className="font-bold" style={{ color: "#3E8E5C" }}>
                     {"★".repeat(r.rating)}
                     <span className="text-slate-300">
                       {"★".repeat(5 - r.rating)}
@@ -523,7 +709,7 @@ export default async function MemberPage({ params }: { params: Params }) {
       </section>
 
       {/* ── データ品質 ── */}
-      <section className="mb-8">
+      <section className="mb-8 giin-detail-only">
         <h2 className="mb-2 text-xs font-semibold uppercase tracking-widest text-slate-500">
           データ品質
         </h2>
@@ -559,7 +745,7 @@ export default async function MemberPage({ params }: { params: Params }) {
       </section>
 
       {/* ── 出典・確認情報 ── */}
-      <section className="mb-8">
+      <section className="mb-8 giin-detail-only">
         <h2 className="mb-2 text-xs font-semibold uppercase tracking-widest text-slate-500">
           出典・確認情報
         </h2>
@@ -607,6 +793,14 @@ export default async function MemberPage({ params }: { params: Params }) {
         )}
       </section>
 
+      {/* ── やさしく見るモードのヒント ── */}
+      <div className="giin-easy-hint mb-8 rounded-lg border border-dashed border-sky-300 bg-sky-50 p-4 text-center text-xs text-sky-800">
+        会議録の詳細・委員会・役職・採決・出典・データの確かさなど、
+        <strong>もっとくわしい情報</strong>もあります。
+        <br />
+        ページ上部の <strong>「くわしく見る」</strong> を押すと表示されます。
+      </div>
+
       {/* ── 訂正窓口 ── */}
       <aside className="rounded-lg border border-amber-200 bg-amber-50 p-4 text-xs text-amber-900">
         <p className="font-medium">この議員の情報に誤り・追加情報があれば</p>
@@ -653,18 +847,32 @@ export default async function MemberPage({ params }: { params: Params }) {
           一次情報源（公式ページのURL等）を併せてお送りいただけると確認がスムーズです。
         </p>
       </aside>
-    </main>
+      </main>
+    </CrayonPage>
   );
 }
 
 // ──── 内部ヘルパー ────
+
+// 初心者向け：用語の横に置く「○○とは？」ミニ説明リンク（はじめてページの該当箇所へ）
+function HelpLink({ anchor, text = "とは？" }: { anchor: string; text?: string }) {
+  return (
+    <Link
+      href={`/hajimete#${anchor}`}
+      className="ml-1 align-middle text-[10px] font-normal text-sky-600 underline-offset-2 hover:underline"
+      title="「はじめての地方議会」で説明を見る"
+    >
+      {text}
+    </Link>
+  );
+}
 
 function Row({
   label,
   value,
   muted = false,
 }: {
-  label: string;
+  label: React.ReactNode;
   value: React.ReactNode;
   muted?: boolean;
 }) {
@@ -674,6 +882,21 @@ function Row({
       <dd className={muted ? "col-span-2 text-slate-400" : "col-span-2 text-slate-900"}>
         {value}
       </dd>
+    </div>
+  );
+}
+
+function SummaryRow({
+  label,
+  children,
+}: {
+  label: React.ReactNode;
+  children: React.ReactNode;
+}) {
+  return (
+    <div className="grid grid-cols-[7.5rem_1fr] gap-2">
+      <dt className="text-xs font-semibold text-sky-900/70">{label}</dt>
+      <dd className="text-slate-800">{children}</dd>
     </div>
   );
 }
@@ -692,6 +915,93 @@ function sourceKindLabel(kind: string): string {
       return "自治体公式";
     default:
       return "公式";
+  }
+}
+
+// 出典URLのドメイン・パスから、リンクの種別を判定する。
+// 固定ラベルで「公式プロフィール」等と表示すると、実際の遷移先が政党ページや
+// 会議録システムだった場合に誤表示になるため、URLに応じてラベルを出し分ける。
+function classifyOfficialUrl(
+  url: string,
+): "council_minutes" | "council_profile" | "party" | "personal" {
+  let host = "";
+  try {
+    host = new URL(url).hostname.toLowerCase();
+  } catch {
+    host = (url || "").toLowerCase();
+  }
+  const u = (url || "").toLowerCase();
+  // 議会会議録システム（例: giji.city.yokohama.lg.jp, *.kaigiroku.net, 札幌VOICES *.gijiroku.com,
+  //                        福岡 大和速記DB-Search *.dbsr.jp）
+  if (
+    host.startsWith("giji.") ||
+    host.includes(".giji.") ||
+    host.includes("kaigiroku") ||
+    host.includes("gijiroku") ||
+    host.includes("dbsr") ||
+    u.includes("/giji") ||
+    u.includes("kaigiroku")
+  ) {
+    return "council_minutes";
+  }
+  // 議会・自治体公式（lg.jp / 政令市の city.*.jp / 議会サイト）
+  if (
+    host.endsWith(".lg.jp") ||
+    host.includes("gikai") ||
+    /(^|\.)city\.[a-z-]+\.jp$/.test(host)
+  ) {
+    return "council_profile";
+  }
+  // 政党・会派・党支部（.gr.jp 会派や主要政党ドメイン）
+  const partyHosts = [
+    "komei",
+    "jcp",
+    "cdp-japan",
+    "jimin",
+    "ishin",
+    "oneosaka",
+    "o-ishin",
+    "kokumin",
+    "genzei",
+    "reiwa",
+    "shinsei",
+    "new-kokumin",
+    "sansei",
+    "snet21",
+  ];
+  if (host.endsWith(".gr.jp") || partyHosts.some((p) => host.includes(p))) {
+    return "party";
+  }
+  // それ以外は本人個人サイト・事務所サイト
+  return "personal";
+}
+
+// 「公式リンク・SNS」欄のリンクラベル（遷移先の実態に合わせる）
+function officialLinkLabel(url: string, councilName?: string): string {
+  const council = councilName ?? "議会";
+  switch (classifyOfficialUrl(url)) {
+    case "council_minutes":
+      return "議会公式会議録";
+    case "council_profile":
+      return `${council} 公式プロフィール`;
+    case "party":
+      return "政党公式";
+    case "personal":
+      return "本人公式サイト";
+  }
+}
+
+// 「出典（…）」の短縮ラベル。会議録URLに「本人公式」と付けないようにする。
+function officialSourceShortLabel(url: string): string {
+  switch (classifyOfficialUrl(url)) {
+    case "council_minutes":
+      return "公式会議録";
+    case "council_profile":
+      return "議会公式";
+    case "party":
+      return "政党公式";
+    case "personal":
+      return "本人公式";
   }
 }
 

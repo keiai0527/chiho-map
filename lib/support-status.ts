@@ -6,13 +6,7 @@ import { SUPPORT_POLICY } from "@/lib/support-policy";
 //
 // 【計上基準（2026-08-01 社長指示・同じ応援金の二重計上禁止）】
 //   応援金は両マップ共通の運営資金として一括実測する。
-//   決済は metadata.kind で3区分に識別できる（2026-08-01 コード調査で確認）：
-//     ・nationalOneTime … kind="donation"（国会議員マップページからの単発応援）
-//     ・localOneTime   … kind="donation_chiho"（地方議員マップページからの単発応援）
-//     ・commonRaised   … kind="membership"（継続サポーター。商品名が
-//                        「国会議員マップ・地方議員マップ」で設計上両マップ共通）
-//                        ＋銀行振込などマップに帰属できない共通分
-//   達成率・不足額・達成判定は必ず combinedRaised（3区分の合計）を
+//   達成率・不足額・達成判定は必ず raised（両マップ合計の実測額）を
 //   合計目標 combinedGoal（80万円）と比較して算出する。
 //   【禁止】単一マップの40万円目標と共通資金を比較する表示（同じ金額で
 //   両マップが「40万円達成」になる二重達成表示が起きるため）。
@@ -21,22 +15,24 @@ import { SUPPORT_POLICY } from "@/lib/support-policy";
 //
 // 2026-08-03：社長提供の Stripe CSV で実測更新（diet-map と同値に同期）。
 //   継続サポーター：アクティブ116件・月額合計¥105,000（全件 kind=membership）
-//   8月入金（8/2 UTCまで）：¥5,500・4件すべてサブスク請求 → commonRaised に計上。
+//   8月入金（8/2 UTCまで）：¥5,500・4件すべてサブスク請求 → 両マップ共通の実績として計上。
 //   単発（donation / donation_chiho）は8月まだ0件。
 //   7月実績は両マップ共通の一括値であり、地方版単独実績ではない
 //   （prevMonth.label にもその旨を明記）。7月の月末確定値は引き続き未確認。
+//
+// 2026-08-21：社長申告により、両マップ合計の応援金を¥555,266、
+//   継続サポーターを204名へ更新。国会向け／地方向けの内訳表示は廃止し、
+//   両マップ共通の raised 1項目で管理する。継続支援の月額合計は今回未提供のため、
+//   過去の確認値¥105,000を変更していない。
 export const SUPPORT_STATUS = {
   month: "2026年8月",
   monthShort: "8月",      // 見出し「8月の運営状況」用
-  asOf: "2026年8月3日集計（8月1日以降の実データ）",
+  asOf: "2026年8月21日集計（応援総額・継続サポーター数）",
   // 合計目標（達成率・不足額の分母は必ずこれ。単一マップの40万円は使わない）
   combinedGoal: SUPPORT_POLICY.combinedMonthlyGoal, // 80万円
-  // ── 3区分集計（Stripe metadata.kind 別実測・diet-map と同値に保つ）──
-  nationalOneTime: 0,    // 国会向け単発（kind=donation）8月まだ0件（2026-08-03 CSV実測）
-  localOneTime: 0,       // 地方向け単発（kind=donation_chiho）8月まだ0件（2026-08-03 CSV実測）
-  commonRaised: 5500,    // 両マップ共通（サブスク請求4件・8/2まで・返金0・2026-08-03 CSV実測）
+  raised: 555266,        // 両マップ合計の応援金（2026-08-21 社長申告値）
   refunds: 0,
-  subscribers: 116,      // 継続サポーター（アクティブ実数・2026-08-03 CSV実測）
+  subscribers: 204,      // 継続サポーター（2026-08-21 社長申告値）
   oneTimeDonors: 0,      // 8/1以降の単発応援 件数（国会・地方合計・2026-08-03 CSV実測）
   monthlySubscriptionTotal: 105000, // 継続サポーター全員の月額合計（＝MRR実額・2026-08-03 CSV実測）
   perPerson: 300, // 「あと何人」を計算する1人あたり月額の目安
@@ -54,11 +50,8 @@ export const SUPPORT_STATUS = {
   cumulativeShortfall: 530000,
 } as const;
 
-// 今月の応援合計（3区分の合計。達成率・不足額はすべてこれが基準）
-export const combinedRaised =
-  SUPPORT_STATUS.nationalOneTime +
-  SUPPORT_STATUS.localOneTime +
-  SUPPORT_STATUS.commonRaised;
+// 今月の応援合計（達成率・不足額はすべてこれが基準）
+export const combinedRaised = SUPPORT_STATUS.raised;
 
 export const shortfall = Math.max(0, SUPPORT_STATUS.combinedGoal - combinedRaised);
 export const goalReached = combinedRaised >= SUPPORT_STATUS.combinedGoal;

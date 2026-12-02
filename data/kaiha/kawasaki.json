@@ -1,0 +1,61 @@
+{
+  "groups": [
+    {
+      "id": "kawasaki-ldp",
+      "cityId": "kawasaki",
+      "name": "自由民主党川崎市議会議員団",
+      "shortName": "自民",
+      "partyIds": [
+        "ldp"
+      ]
+    },
+    {
+      "id": "kawasaki-mirai",
+      "cityId": "kawasaki",
+      "name": "みらい川崎市議会議員団",
+      "shortName": "みらい",
+      "partyIds": [
+        "cdp",
+        "dpp",
+        "independent"
+      ]
+    },
+    {
+      "id": "kawasaki-komei",
+      "cityId": "kawasaki",
+      "name": "公明党川崎市議会議員団",
+      "shortName": "公明",
+      "partyIds": [
+        "komei"
+      ]
+    },
+    {
+      "id": "kawasaki-jcp",
+      "cityId": "kawasaki",
+      "name": "日本共産党川崎市議会議員団",
+      "shortName": "共産",
+      "partyIds": [
+        "jcp"
+      ]
+    },
+    {
+      "id": "kawasaki-ishin",
+      "cityId": "kawasaki",
+      "name": "あしたの川崎・日本維新の会川崎市議会議員団",
+      "shortName": "維新・あした",
+      "partyIds": [
+        "ishin",
+        "regional"
+      ]
+    },
+    {
+      "id": "kawasaki-independent",
+      "cityId": "kawasaki",
+      "name": "無所属",
+      "shortName": "無所属",
+      "partyIds": [
+        "independent"
+      ]
+    }
+  ]
+}

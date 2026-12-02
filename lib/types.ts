@@ -7,10 +7,16 @@
 
 export type CityId =
   | "osaka"
+  | "kyoto"
   | "nagoya"
   | "yokohama"
   | "fukuoka"
-  | "sapporo";
+  | "sapporo"
+  | "kobe"
+  | "kawasaki"
+  | "saitama"
+  | "hiroshima"
+  | "sendai";
 
 export type PartyId =
   | "ldp" // 自由民主党
@@ -25,6 +31,8 @@ export type PartyId =
   | "nhk" // NHKから国民を守る党系
   | "genzei" // 減税日本（名古屋ローカル）
   | "regional" // その他地域政党
+  | "coalition" // 複数政党の合同会派（特定政党に寄せず「合同会派」と表示）
+  | "unknown" // 政党未確認（会派名からは各議員の所属政党を断定できない場合。推測で政党を割り当てない）
   | "independent"; // 無所属
 
 export interface Party {
@@ -56,6 +64,25 @@ export interface ParliamentaryGroup {
 export type DataConfidence = "verified" | "partial" | "estimated";
 
 /**
+ * 政策・提案の「その後」を表すステータス。
+ * 議会での提案・質問が、実際にどうなったかを横並びで可視化するための区分。
+ * 運営者の主観評価ではなく、議事録・採決結果・市公式発表など一次ソースで確認できる事実のみで付与する。
+ */
+export type PolicyStatus =
+  // ── 議員の行為（質問しただけ等。過剰主張を避けるための弱い区分）──
+  | "questioned"    // 質疑・質問・確認した（市の対応を確認した等。提案とは断定しない）
+  | "requested"     // 要望した
+  | "raised"        // 議題化・意見表明・問題提起した
+  // ── 議案・陳情の結果（一次ソース＝議事録/採決結果/公式資料で確認できる場合のみ）──
+  | "proposed"      // 提案した（条例案・予算案等を正式に提出した場合）
+  | "under_review"  // 審議中・継続審査（採決で確認できる場合のみ）
+  | "passed"        // 可決・採択された（議会の議決で確認できる場合のみ）
+  | "implemented"   // 実行された（予算化・施策として実施を一次ソースで確認できる場合のみ）
+  | "rejected"      // 否決・不採択された（議決で確認できる場合のみ）
+  | "not_implemented" // 提案されたが実行に至っていない（一次ソースで確認できる場合のみ）
+  | "unknown";      // その後が未確認（要調査）
+
+/**
  * 議員の主張・政策の一項目（本人発信ベース）
  * 偏向回避のため、出典URL必須・本人の公式発信から引用または要約のみ
  */
@@ -68,6 +95,22 @@ export interface PolicyItem {
   description: string;
   /** 出典URL（本人公式・市議会議事録・党公式等） */
   sourceUrl?: string;
+
+  // ── 「実行されたのか／されてないのか」を追える深掘り枠 ──
+  /** 提案・発言の時期（ISO date or 「2024-03-15」）。議事録の年月日 */
+  proposedAt?: string;
+  /** その後の状況（提案/審議中/可決/実行済/否決/未実行/未確認） */
+  status?: PolicyStatus;
+  /** その後の経過の事実説明（一次ソースで確認できた事実のみ。解釈・評価は入れない） */
+  outcome?: string;
+  /** その後（status/outcome）の根拠となる一次ソースURL */
+  outcomeSourceUrl?: string;
+
+  // ── 初心者向け：「だから何？」を消すための補助説明（任意・運営者が中立にかみ砕く） ──
+  /** この発言をざっくり言うと（専門用語を避けた一文。事実の範囲内で言い換える） */
+  plainSummary?: string;
+  /** このテーマが生活にどう関係するか（一般論として暮らしとの接点を示す。特定の評価はしない） */
+  lifeRelevance?: string;
 }
 
 /**

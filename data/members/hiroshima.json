@@ -1,0 +1,735 @@
+[
+  {
+    "id": "hiroshima-nagata-masanori",
+    "cityId": "hiroshima",
+    "name": "永田 雅紀",
+    "nameKana": "ながた まさのり",
+    "partyId": "regional",
+    "parliamentaryGroupId": "hiroshima-seifukai",
+    "electoralDistrict": "中区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-hiraoka-yuuichi",
+    "cityId": "hiroshima",
+    "name": "平岡 優一",
+    "nameKana": "ひらおか ゆういち",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "hiroshima-ldp-shimin",
+    "electoralDistrict": "中区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-namikawa-yuuichi",
+    "cityId": "hiroshima",
+    "name": "並川 雄一",
+    "nameKana": "なみかわ ゆういち",
+    "partyId": "komei",
+    "parliamentaryGroupId": "hiroshima-komei",
+    "electoralDistrict": "中区",
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-oonishi-osamu",
+    "cityId": "hiroshima",
+    "name": "大西 理",
+    "nameKana": "おおにし おさむ",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "hiroshima-jcp",
+    "electoralDistrict": "中区",
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-kadota-yoshiko",
+    "cityId": "hiroshima",
+    "name": "門田 佳子",
+    "nameKana": "かどた よしこ",
+    "partyId": "independent",
+    "parliamentaryGroupId": "hiroshima-mutohaha",
+    "electoralDistrict": "中区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-usui-noriaki",
+    "cityId": "hiroshima",
+    "name": "碓井 法明",
+    "nameKana": "うすい のりあき",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "hiroshima-ldp-shimin",
+    "electoralDistrict": "東区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-moribatake-shuuji",
+    "cityId": "hiroshima",
+    "name": "森畠 秀治",
+    "nameKana": "もりばたけ しゅうじ",
+    "partyId": "regional",
+    "parliamentaryGroupId": "hiroshima-seifukai",
+    "electoralDistrict": "東区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-yamaji-hideo",
+    "cityId": "hiroshima",
+    "name": "山路 英男",
+    "nameKana": "やまじ ひでお",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "hiroshima-ldp-shimin",
+    "electoralDistrict": "東区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-kawamura-shinji",
+    "cityId": "hiroshima",
+    "name": "川村 真治",
+    "nameKana": "かわむら しんじ",
+    "partyId": "komei",
+    "parliamentaryGroupId": "hiroshima-komei",
+    "electoralDistrict": "東区",
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-okimoto-takahiro",
+    "cityId": "hiroshima",
+    "name": "沖本 高博",
+    "nameKana": "おきもと たかひろ",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "hiroshima-ldp-shimin",
+    "electoralDistrict": "東区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-motoda-kenji",
+    "cityId": "hiroshima",
+    "name": "元田 賢治",
+    "nameKana": "もとだ けんじ",
+    "partyId": "regional",
+    "parliamentaryGroupId": "hiroshima-shinsei",
+    "electoralDistrict": "南区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-nakahara-hiromi",
+    "cityId": "hiroshima",
+    "name": "中原 洋美",
+    "nameKana": "なかはら ひろみ",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "hiroshima-jcp",
+    "electoralDistrict": "南区",
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-okamura-kazuaki",
+    "cityId": "hiroshima",
+    "name": "岡村 和明",
+    "nameKana": "おかむら かずあき",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "hiroshima-shimin-rengo",
+    "electoralDistrict": "南区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-oota-tomohiro",
+    "cityId": "hiroshima",
+    "name": "大田 智弘",
+    "nameKana": "おおた ともひろ",
+    "partyId": "ishin",
+    "parliamentaryGroupId": "hiroshima-ishin",
+    "electoralDistrict": "南区",
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-koushiro-reiko",
+    "cityId": "hiroshima",
+    "name": "幸城 麗子",
+    "nameKana": "こうしろ れいこ",
+    "partyId": "komei",
+    "parliamentaryGroupId": "hiroshima-komei",
+    "electoralDistrict": "南区",
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-arita-yuuko",
+    "cityId": "hiroshima",
+    "name": "有田 優子",
+    "nameKana": "ありた ゆうこ",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "hiroshima-shimin-rengo",
+    "electoralDistrict": "南区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-kimura-yui",
+    "cityId": "hiroshima",
+    "name": "木村 唯",
+    "nameKana": "きむら ゆい",
+    "partyId": "regional",
+    "parliamentaryGroupId": "hiroshima-shinpu",
+    "electoralDistrict": "南区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-yamada-haruo",
+    "cityId": "hiroshima",
+    "name": "山田 春男",
+    "nameKana": "やまだ はるお",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "hiroshima-ldp-shimin",
+    "electoralDistrict": "西区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-nakamori-tatsuichi",
+    "cityId": "hiroshima",
+    "name": "中森 辰一",
+    "nameKana": "なかもり たついち",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "hiroshima-jcp",
+    "electoralDistrict": "西区",
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-oono-kouhei",
+    "cityId": "hiroshima",
+    "name": "大野 耕平",
+    "nameKana": "おおの こうへい",
+    "partyId": "regional",
+    "parliamentaryGroupId": "hiroshima-seiryu",
+    "electoralDistrict": "西区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-yamamoto-masahiro",
+    "cityId": "hiroshima",
+    "name": "山本 昌宏",
+    "nameKana": "やまもと まさひろ",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "hiroshima-shimin-rengo",
+    "electoralDistrict": "西区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-hirano-daisuke",
+    "cityId": "hiroshima",
+    "name": "平野 太祐",
+    "nameKana": "ひらの だいすけ",
+    "partyId": "regional",
+    "parliamentaryGroupId": "hiroshima-shinsei",
+    "electoralDistrict": "西区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-sadano-kazuhiro",
+    "cityId": "hiroshima",
+    "name": "定野 和広",
+    "nameKana": "さだの かずひろ",
+    "partyId": "regional",
+    "parliamentaryGroupId": "hiroshima-seifukai",
+    "electoralDistrict": "西区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-tanaka-masaru",
+    "cityId": "hiroshima",
+    "name": "田中 勝",
+    "nameKana": "たなか まさる",
+    "partyId": "komei",
+    "parliamentaryGroupId": "hiroshima-komei",
+    "electoralDistrict": "西区",
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-fukuda-shinpei",
+    "cityId": "hiroshima",
+    "name": "福田 心平",
+    "nameKana": "ふくだ しんぺい",
+    "partyId": "ishin",
+    "parliamentaryGroupId": "hiroshima-ishin",
+    "electoralDistrict": "西区",
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-toyoshima-eiko",
+    "cityId": "hiroshima",
+    "name": "豊島 永子",
+    "nameKana": "とよしま えいこ",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "hiroshima-ldp-shimin",
+    "electoralDistrict": "西区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-hachijou-norihiko",
+    "cityId": "hiroshima",
+    "name": "八條 範彦",
+    "nameKana": "はちじょう のりひこ",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "hiroshima-ldp-shimin",
+    "electoralDistrict": "安佐南区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-usui-yoshio",
+    "cityId": "hiroshima",
+    "name": "碓氷 芳雄",
+    "nameKana": "うすい よしお",
+    "partyId": "komei",
+    "parliamentaryGroupId": "hiroshima-komei",
+    "electoralDistrict": "安佐南区",
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-kawamoto-kazuhiro",
+    "cityId": "hiroshima",
+    "name": "川本 和弘",
+    "nameKana": "かわもと かずひろ",
+    "partyId": "komei",
+    "parliamentaryGroupId": "hiroshima-komei",
+    "electoralDistrict": "安佐南区",
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-mukugi-taichi",
+    "cityId": "hiroshima",
+    "name": "椋木 太一",
+    "nameKana": "むくぎ たいち",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "hiroshima-ldp-shimin",
+    "electoralDistrict": "安佐南区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-mizuno-kou",
+    "cityId": "hiroshima",
+    "name": "水野 考",
+    "nameKana": "みずの こう",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "hiroshima-ldp-shimin",
+    "electoralDistrict": "安佐南区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-kamei-kazuo",
+    "cityId": "hiroshima",
+    "name": "亀井 一夫",
+    "nameKana": "かめい かずお",
+    "partyId": "regional",
+    "parliamentaryGroupId": "hiroshima-shiseikai",
+    "electoralDistrict": "安佐南区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-maruyama-kouichirou",
+    "cityId": "hiroshima",
+    "name": "丸山 幸一郎",
+    "nameKana": "まるやま こういちろう",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "hiroshima-shimin-rengo",
+    "electoralDistrict": "安佐南区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-ishikawa-saori",
+    "cityId": "hiroshima",
+    "name": "石川 さおり",
+    "nameKana": "いしかわ さおり",
+    "partyId": "regional",
+    "parliamentaryGroupId": "hiroshima-suzuran",
+    "electoralDistrict": "安佐南区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-nakamura-takae",
+    "cityId": "hiroshima",
+    "name": "中村 孝江",
+    "nameKana": "なかむら たかえ",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "hiroshima-jcp",
+    "electoralDistrict": "安佐南区",
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-nagai-tatsuya",
+    "cityId": "hiroshima",
+    "name": "長井 龍也",
+    "nameKana": "ながい たつや",
+    "partyId": "ishin",
+    "parliamentaryGroupId": "hiroshima-ishin",
+    "electoralDistrict": "安佐南区",
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-wakabayashi-shinsou",
+    "cityId": "hiroshima",
+    "name": "若林 新三",
+    "nameKana": "わかばやし しんそう",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "hiroshima-shimin-rengo",
+    "electoralDistrict": "安佐北区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-nishida-hiroshi",
+    "cityId": "hiroshima",
+    "name": "西田 浩",
+    "nameKana": "にしだ ひろし",
+    "partyId": "komei",
+    "parliamentaryGroupId": "hiroshima-komei",
+    "electoralDistrict": "安佐北区",
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-yamauchi-masaaki",
+    "cityId": "hiroshima",
+    "name": "山内 正晃",
+    "nameKana": "やまうち まさあき",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "hiroshima-shimin-rengo",
+    "electoralDistrict": "安佐北区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-miyake-akimitsu",
+    "cityId": "hiroshima",
+    "name": "三宅 朗充",
+    "nameKana": "みやけ あきみつ",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "hiroshima-ldp-shimin",
+    "electoralDistrict": "安佐北区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-yamashita-masahiro",
+    "cityId": "hiroshima",
+    "name": "山下 正寛",
+    "nameKana": "やました まさひろ",
+    "partyId": "regional",
+    "parliamentaryGroupId": "hiroshima-seicho-forum",
+    "electoralDistrict": "安佐北区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-kawaguchi-shigehiro",
+    "cityId": "hiroshima",
+    "name": "川口 茂博",
+    "nameKana": "かわぐち しげひろ",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "hiroshima-ldp-shimin",
+    "electoralDistrict": "安芸区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-nishisako-shinpei",
+    "cityId": "hiroshima",
+    "name": "西佐古 晋平",
+    "nameKana": "にしさこ しんぺい",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "hiroshima-ldp-shimin",
+    "electoralDistrict": "安芸区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-matsumoto-takuya",
+    "cityId": "hiroshima",
+    "name": "松本 拓也",
+    "nameKana": "まつもと たくや",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "hiroshima-shimin-rengo",
+    "electoralDistrict": "安芸区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-yoshida-itsuko",
+    "cityId": "hiroshima",
+    "name": "吉田 いつこ",
+    "nameKana": "よしだ いつこ",
+    "partyId": "independent",
+    "parliamentaryGroupId": "hiroshima-mutohaha",
+    "electoralDistrict": "安芸区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-motani-tatsunori",
+    "cityId": "hiroshima",
+    "name": "母谷 龍典",
+    "nameKana": "もたに たつのり",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "hiroshima-ldp-shimin",
+    "electoralDistrict": "佐伯区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-kuwata-kyouko",
+    "cityId": "hiroshima",
+    "name": "桑田 恭子",
+    "nameKana": "くわた きょうこ",
+    "partyId": "regional",
+    "parliamentaryGroupId": "hiroshima-seifukai",
+    "electoralDistrict": "佐伯区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-miyazaki-masakatsu",
+    "cityId": "hiroshima",
+    "name": "宮崎 誠克",
+    "nameKana": "みやざき まさかつ",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "hiroshima-ldp-shimin",
+    "electoralDistrict": "佐伯区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-morino-takamasa",
+    "cityId": "hiroshima",
+    "name": "森野 貴雅",
+    "nameKana": "もりの たかまさ",
+    "partyId": "regional",
+    "parliamentaryGroupId": "hiroshima-shinsei",
+    "electoralDistrict": "佐伯区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-ishida-shouko",
+    "cityId": "hiroshima",
+    "name": "石田 祥子",
+    "nameKana": "いしだ しょうこ",
+    "partyId": "komei",
+    "parliamentaryGroupId": "hiroshima-komei",
+    "electoralDistrict": "佐伯区",
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "hiroshima-fujimoto-satoshi",
+    "cityId": "hiroshima",
+    "name": "藤本 聡志",
+    "nameKana": "ふじもと さとし",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "hiroshima-jcp",
+    "electoralDistrict": "佐伯区",
+    "source": {
+      "url": "https://www.city.hiroshima.lg.jp/site/gikai/list995.html",
+      "fetchedAt": "2026-07-10"
+    }
+  }
+]

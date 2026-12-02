@@ -1,0 +1,124 @@
+{
+  "groups": [
+    {
+      "id": "hiroshima-ldp-shimin",
+      "cityId": "hiroshima",
+      "name": "自由民主党・市民クラブ",
+      "shortName": "自民市民",
+      "partyIds": [
+        "ldp",
+        "independent"
+      ]
+    },
+    {
+      "id": "hiroshima-komei",
+      "cityId": "hiroshima",
+      "name": "公明党",
+      "shortName": "公明",
+      "partyIds": [
+        "komei"
+      ]
+    },
+    {
+      "id": "hiroshima-shimin-rengo",
+      "cityId": "hiroshima",
+      "name": "市民連合・市民の声",
+      "shortName": "市民連合",
+      "partyIds": [
+        "cdp",
+        "dpp",
+        "independent"
+      ]
+    },
+    {
+      "id": "hiroshima-jcp",
+      "cityId": "hiroshima",
+      "name": "日本共産党",
+      "shortName": "共産",
+      "partyIds": [
+        "jcp"
+      ]
+    },
+    {
+      "id": "hiroshima-seifukai",
+      "cityId": "hiroshima",
+      "name": "ひろしま清風会",
+      "shortName": "清風会",
+      "partyIds": [
+        "regional"
+      ]
+    },
+    {
+      "id": "hiroshima-ishin",
+      "cityId": "hiroshima",
+      "name": "広島維新の会",
+      "shortName": "維新",
+      "partyIds": [
+        "ishin"
+      ]
+    },
+    {
+      "id": "hiroshima-shinsei",
+      "cityId": "hiroshima",
+      "name": "新政クラブ",
+      "shortName": "新政",
+      "partyIds": [
+        "regional"
+      ]
+    },
+    {
+      "id": "hiroshima-mutohaha",
+      "cityId": "hiroshima",
+      "name": "無党派クラブ",
+      "shortName": "無党派",
+      "partyIds": [
+        "independent"
+      ]
+    },
+    {
+      "id": "hiroshima-shiseikai",
+      "cityId": "hiroshima",
+      "name": "至誠会",
+      "shortName": "至誠会",
+      "partyIds": [
+        "regional"
+      ]
+    },
+    {
+      "id": "hiroshima-seiryu",
+      "cityId": "hiroshima",
+      "name": "清流クラブ",
+      "shortName": "清流",
+      "partyIds": [
+        "regional"
+      ]
+    },
+    {
+      "id": "hiroshima-suzuran",
+      "cityId": "hiroshima",
+      "name": "鈴蘭会",
+      "shortName": "鈴蘭会",
+      "partyIds": [
+        "regional"
+      ]
+    },
+    {
+      "id": "hiroshima-shinpu",
+      "cityId": "hiroshima",
+      "name": "新風クラブ",
+      "shortName": "新風",
+      "partyIds": [
+        "regional"
+      ]
+    },
+    {
+      "id": "hiroshima-seicho-forum",
+      "cityId": "hiroshima",
+      "name": "広島成長フォーラム",
+      "shortName": "成長F",
+      "partyIds": [
+        "regional"
+      ]
+    }
+  ]
+}

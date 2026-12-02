@@ -56,3 +56,12 @@ details summary::marker {
 .detail-toggle .when-open { display: none; }
 details[open] .detail-toggle .when-closed { display: none; }
 details[open] .detail-toggle .when-open { display: inline; }
+
+/* 議員ページ「初心者モード／詳しく見るモード」切り替え。
+   既定（属性なし）＝やさしく見る＝詳細セクションを隠す。
+   html[data-giin-mode="detail"] のときだけ詳細を表示する（描画前インラインスクリプトでチラつき防止）。 */
+.giin-detail-only { display: none; }
+html[data-giin-mode="detail"] .giin-detail-only { display: block; }
+/* やさしく見るモードのときだけ出すヒント（くわしく見るモードでは隠す） */
+.giin-easy-hint { display: block; }
+html[data-giin-mode="detail"] .giin-easy-hint { display: none; }

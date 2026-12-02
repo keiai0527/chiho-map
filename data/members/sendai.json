@@ -1,0 +1,755 @@
+[
+  {
+    "id": "sendai-atobe-kaoru",
+    "cityId": "sendai",
+    "name": "跡部 薫",
+    "nameKana": "あとべ かおる",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "sendai-jimin-sansei",
+    "electoralDistrict": "青葉区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-itou-yuuta",
+    "cityId": "sendai",
+    "name": "伊藤 ゆうた",
+    "nameKana": "いとう ゆうた",
+    "partyId": "independent",
+    "parliamentaryGroupId": "sendai-shimin-kai",
+    "electoralDistrict": "青葉区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-ookusa-yoshie",
+    "cityId": "sendai",
+    "name": "大草 よしえ",
+    "nameKana": "おおくさ よしえ",
+    "partyId": "regional",
+    "parliamentaryGroupId": "sendai-kokoro",
+    "electoralDistrict": "青葉区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-katou-kazuhiko",
+    "cityId": "sendai",
+    "name": "加藤 和彦",
+    "nameKana": "かとう かずひこ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "sendai-ldp",
+    "electoralDistrict": "青葉区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-katou-kenichi",
+    "cityId": "sendai",
+    "name": "加藤 けんいち",
+    "nameKana": "かとう けんいち",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "sendai-shimin-forum",
+    "electoralDistrict": "青葉区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-kamata-shiroyuki",
+    "cityId": "sendai",
+    "name": "鎌田 城行",
+    "nameKana": "かまた しろゆき",
+    "partyId": "komei",
+    "parliamentaryGroupId": "sendai-komei",
+    "electoralDistrict": "青葉区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-gouko-shoutarou",
+    "cityId": "sendai",
+    "name": "ごうこ 正太郎",
+    "nameKana": "ごうこ しょうたろう",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "sendai-shimin-forum",
+    "electoralDistrict": "青葉区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-shimanaka-takashi",
+    "cityId": "sendai",
+    "name": "嶋中 貴志",
+    "nameKana": "しまなか たかし",
+    "partyId": "komei",
+    "parliamentaryGroupId": "sendai-komei",
+    "electoralDistrict": "青葉区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-sugeno-naoko",
+    "cityId": "sendai",
+    "name": "すげの 直子",
+    "nameKana": "すげの なおこ",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "sendai-jcp",
+    "electoralDistrict": "青葉区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-takahashi-takumi",
+    "cityId": "sendai",
+    "name": "高橋 たくみ",
+    "nameKana": "たかはし たくみ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "sendai-ldp",
+    "electoralDistrict": "青葉区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-nishizawa-hirofumi",
+    "cityId": "sendai",
+    "name": "西澤 啓文",
+    "nameKana": "にしざわ ひろふみ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "sendai-ldp",
+    "electoralDistrict": "青葉区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-hanaki-noriaki",
+    "cityId": "sendai",
+    "name": "花木 則彰",
+    "nameKana": "はなき のりあき",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "sendai-jcp",
+    "electoralDistrict": "青葉区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-hayasaka-chiaki",
+    "cityId": "sendai",
+    "name": "早坂 千亜紀",
+    "nameKana": "はやさか ちあき",
+    "partyId": "ishin",
+    "parliamentaryGroupId": "sendai-ishin",
+    "electoralDistrict": "青葉区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-higuchi-noriko",
+    "cityId": "sendai",
+    "name": "ひぐち のりこ",
+    "nameKana": "ひぐち のりこ",
+    "partyId": "cdp",
+    "parliamentaryGroupId": "sendai-cdp",
+    "electoralDistrict": "青葉区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-murakami-kazuhiko",
+    "cityId": "sendai",
+    "name": "村上 かずひこ",
+    "nameKana": "むらかみ かずひこ",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "sendai-shimin-forum",
+    "electoralDistrict": "青葉区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-akama-tsugihiko",
+    "cityId": "sendai",
+    "name": "赤間 次彦",
+    "nameKana": "あかま つぎひこ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "sendai-ldp",
+    "electoralDistrict": "宮城野区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-ookawara-fuyuko",
+    "cityId": "sendai",
+    "name": "大河原 ふゆこ",
+    "nameKana": "おおかわら ふゆこ",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "sendai-jimin-sansei",
+    "electoralDistrict": "宮城野区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-onodera-toshihiro",
+    "cityId": "sendai",
+    "name": "小野寺 利裕",
+    "nameKana": "おのでら としひろ",
+    "partyId": "komei",
+    "parliamentaryGroupId": "sendai-komei",
+    "electoralDistrict": "宮城野区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-sasaki-mayumi",
+    "cityId": "sendai",
+    "name": "佐々木 真由美",
+    "nameKana": "ささき まゆみ",
+    "partyId": "komei",
+    "parliamentaryGroupId": "sendai-komei",
+    "electoralDistrict": "宮城野区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-sekido-tsutomu",
+    "cityId": "sendai",
+    "name": "関戸 努",
+    "nameKana": "せきど つとむ",
+    "partyId": "ishin",
+    "parliamentaryGroupId": "sendai-ishin2",
+    "electoralDistrict": "宮城野区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-takami-noriko",
+    "cityId": "sendai",
+    "name": "高見 のり子",
+    "nameKana": "たかみ のりこ",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "sendai-jcp",
+    "electoralDistrict": "宮城野区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-tamura-masaru",
+    "cityId": "sendai",
+    "name": "田村 勝",
+    "nameKana": "たむら まさる",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "sendai-jimin-sansei",
+    "electoralDistrict": "宮城野区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-tsuji-ryuuichi",
+    "cityId": "sendai",
+    "name": "辻 隆一",
+    "nameKana": "つじ りゅういち",
+    "partyId": "cdp",
+    "parliamentaryGroupId": "sendai-cdp",
+    "electoralDistrict": "宮城野区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-yamashita-jun",
+    "cityId": "sendai",
+    "name": "山下 純",
+    "nameKana": "やました じゅん",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "sendai-shimin-forum",
+    "electoralDistrict": "宮城野区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-watanabe-hiroshi",
+    "cityId": "sendai",
+    "name": "渡辺 博",
+    "nameKana": "わたなべ ひろし",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "sendai-ldp-forum",
+    "electoralDistrict": "宮城野区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-inomata-takahiro",
+    "cityId": "sendai",
+    "name": "猪又 隆広",
+    "nameKana": "いのまた たかひろ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "sendai-ldp",
+    "electoralDistrict": "若林区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-kikuchi-takayoshi",
+    "cityId": "sendai",
+    "name": "菊地 崇良",
+    "nameKana": "きくち たかよし",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "sendai-jimin-sansei",
+    "electoralDistrict": "若林区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-satou-masaaki",
+    "cityId": "sendai",
+    "name": "佐藤 正昭",
+    "nameKana": "さとう まさあき",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "sendai-jimin-sansei",
+    "electoralDistrict": "若林区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-suzuki-sumie",
+    "cityId": "sendai",
+    "name": "鈴木 すみえ",
+    "nameKana": "すずき すみえ",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "sendai-shimin-forum",
+    "electoralDistrict": "若林区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-takenaka-hideo",
+    "cityId": "sendai",
+    "name": "竹中 栄雄",
+    "nameKana": "たけなか ひでお",
+    "partyId": "komei",
+    "parliamentaryGroupId": "sendai-komei",
+    "electoralDistrict": "若林区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-nihei-satoko",
+    "cityId": "sendai",
+    "name": "仁平 覚子",
+    "nameKana": "にへい さとこ",
+    "partyId": "ishin",
+    "parliamentaryGroupId": "sendai-ishin",
+    "electoralDistrict": "若林区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-yoshida-gou",
+    "cityId": "sendai",
+    "name": "吉田 ごう",
+    "nameKana": "よしだ ごう",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "sendai-jcp",
+    "electoralDistrict": "若林区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-inomata-yumi",
+    "cityId": "sendai",
+    "name": "いのまた 由美",
+    "nameKana": "いのまた ゆみ",
+    "partyId": "cdp",
+    "parliamentaryGroupId": "sendai-cdp",
+    "electoralDistrict": "太白区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-sasaki-shin",
+    "cityId": "sendai",
+    "name": "佐々木 心",
+    "nameKana": "ささき しん",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "sendai-ldp",
+    "electoralDistrict": "太白区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-sadamune-kenji",
+    "cityId": "sendai",
+    "name": "貞宗 けんじ",
+    "nameKana": "さだむね けんじ",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "sendai-shimin-forum",
+    "electoralDistrict": "太白区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-satou-kazuko",
+    "cityId": "sendai",
+    "name": "佐藤 和子",
+    "nameKana": "さとう かずこ",
+    "partyId": "komei",
+    "parliamentaryGroupId": "sendai-komei",
+    "electoralDistrict": "太白区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-suzuki-hiroyasu",
+    "cityId": "sendai",
+    "name": "鈴木 広康",
+    "nameKana": "すずき ひろやす",
+    "partyId": "komei",
+    "parliamentaryGroupId": "sendai-komei",
+    "electoralDistrict": "太白区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-suzuki-yuuji",
+    "cityId": "sendai",
+    "name": "鈴木 勇治",
+    "nameKana": "すずき ゆうじ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "sendai-ldp",
+    "electoralDistrict": "太白区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-takamura-naoya",
+    "cityId": "sendai",
+    "name": "高村 直也",
+    "nameKana": "たかむら なおや",
+    "partyId": "regional",
+    "parliamentaryGroupId": "sendai-jizoku",
+    "electoralDistrict": "太白区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-chiba-shuuhei",
+    "cityId": "sendai",
+    "name": "千葉 修平",
+    "nameKana": "ちば しゅうへい",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "sendai-ldp",
+    "electoralDistrict": "太白区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-chiba-yousuke",
+    "cityId": "sendai",
+    "name": "千葉 ようすけ",
+    "nameKana": "ちば ようすけ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "sendai-ldp",
+    "electoralDistrict": "太白区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-toujou-hiromi",
+    "cityId": "sendai",
+    "name": "東城 ひろみ",
+    "nameKana": "とうじょう ひろみ",
+    "partyId": "ishin",
+    "parliamentaryGroupId": "sendai-ishin",
+    "electoralDistrict": "太白区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-naitou-ryousuke",
+    "cityId": "sendai",
+    "name": "内藤 良介",
+    "nameKana": "ないとう りょうすけ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "sendai-ldp",
+    "electoralDistrict": "太白区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-numazawa-shinya",
+    "cityId": "sendai",
+    "name": "沼沢 しんや",
+    "nameKana": "ぬまざわ しんや",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "sendai-shimin-forum",
+    "electoralDistrict": "太白区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-abiko-masahiro",
+    "cityId": "sendai",
+    "name": "安孫子 雅浩",
+    "nameKana": "あびこ まさひろ",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "sendai-shimin-forum",
+    "electoralDistrict": "泉区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-ishikawa-kenji",
+    "cityId": "sendai",
+    "name": "石川 建治",
+    "nameKana": "いしかわ けんじ",
+    "partyId": "cdp",
+    "parliamentaryGroupId": "sendai-cdp",
+    "electoralDistrict": "泉区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-odashima-kumiko",
+    "cityId": "sendai",
+    "name": "小田島 久美子",
+    "nameKana": "おだしま くみこ",
+    "partyId": "komei",
+    "parliamentaryGroupId": "sendai-komei",
+    "electoralDistrict": "泉区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-gotou-sakiko",
+    "cityId": "sendai",
+    "name": "ごとう 咲子",
+    "nameKana": "ごとう さきこ",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "sendai-shimin-forum",
+    "electoralDistrict": "泉区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-saitou-norio",
+    "cityId": "sendai",
+    "name": "斎藤 範夫",
+    "nameKana": "さいとう のりお",
+    "partyId": "coalition",
+    "parliamentaryGroupId": "sendai-jimin-sansei",
+    "electoralDistrict": "泉区",
+    "dataConfidence": "partial",
+    "hasProvisionalData": true,
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-satou-yukio",
+    "cityId": "sendai",
+    "name": "佐藤 幸雄",
+    "nameKana": "さとう ゆきお",
+    "partyId": "komei",
+    "parliamentaryGroupId": "sendai-komei",
+    "electoralDistrict": "泉区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-shouji-toshimitsu",
+    "cityId": "sendai",
+    "name": "庄司 俊充",
+    "nameKana": "しょうじ としみつ",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "sendai-ldp",
+    "electoralDistrict": "泉区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-noda-yuzuru",
+    "cityId": "sendai",
+    "name": "野田 譲",
+    "nameKana": "のだ ゆずる",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "sendai-ldp",
+    "electoralDistrict": "泉区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-hashimoto-keiichi",
+    "cityId": "sendai",
+    "name": "橋本 啓一",
+    "nameKana": "はしもと けいいち",
+    "partyId": "ldp",
+    "parliamentaryGroupId": "sendai-ldp",
+    "electoralDistrict": "泉区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-fukuda-yousuke",
+    "cityId": "sendai",
+    "name": "福田 ようすけ",
+    "nameKana": "ふくだ ようすけ",
+    "partyId": "ishin",
+    "parliamentaryGroupId": "sendai-ishin2",
+    "electoralDistrict": "泉区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  },
+  {
+    "id": "sendai-furukubo-kazuko",
+    "cityId": "sendai",
+    "name": "ふるくぼ 和子",
+    "nameKana": "ふるくぼ かずこ",
+    "partyId": "jcp",
+    "parliamentaryGroupId": "sendai-jcp",
+    "electoralDistrict": "泉区",
+    "source": {
+      "url": "https://www.gikai.city.sendai.jp/list/parties/index.html",
+      "fetchedAt": "2026-07-10"
+    }
+  }
+]

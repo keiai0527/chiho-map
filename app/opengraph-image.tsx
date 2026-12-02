@@ -55,7 +55,7 @@ export default async function Image() {
             color: "#94a3b8",
           }}
         >
-          <div>大阪・名古屋・横浜・福岡・札幌 — 362名 掲載中</div>
+          <div>政令指定都市11市 — 717名 掲載中</div>
           <div
             style={{
               background: "#f59e0b",

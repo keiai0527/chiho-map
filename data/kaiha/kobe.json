@@ -1,0 +1,85 @@
+{
+  "groups": [
+    {
+      "id": "kobe-ldp",
+      "cityId": "kobe",
+      "name": "自由民主党",
+      "shortName": "自民",
+      "partyIds": [
+        "ldp"
+      ]
+    },
+    {
+      "id": "kobe-komei",
+      "cityId": "kobe",
+      "name": "公明党",
+      "shortName": "公明",
+      "partyIds": [
+        "komei"
+      ]
+    },
+    {
+      "id": "kobe-ishin",
+      "cityId": "kobe",
+      "name": "日本維新の会",
+      "shortName": "維新",
+      "partyIds": [
+        "ishin"
+      ]
+    },
+    {
+      "id": "kobe-jcp",
+      "cityId": "kobe",
+      "name": "日本共産党",
+      "shortName": "共産",
+      "partyIds": [
+        "jcp"
+      ]
+    },
+    {
+      "id": "kobe-kobe-mirai",
+      "cityId": "kobe",
+      "name": "こうべ未来",
+      "shortName": "こうべ未来",
+      "partyIds": [
+        "regional"
+      ]
+    },
+    {
+      "id": "kobe-yakudo",
+      "cityId": "kobe",
+      "name": "躍動の会",
+      "shortName": "躍動",
+      "partyIds": [
+        "regional"
+      ]
+    },
+    {
+      "id": "kobe-tsunagu",
+      "cityId": "kobe",
+      "name": "つなぐ",
+      "shortName": "つなぐ",
+      "partyIds": [
+        "regional"
+      ]
+    },
+    {
+      "id": "kobe-atarashii-jimin",
+      "cityId": "kobe",
+      "name": "新しい自民党",
+      "shortName": "新自民",
+      "partyIds": [
+        "regional"
+      ]
+    },
+    {
+      "id": "kobe-independent",
+      "cityId": "kobe",
+      "name": "無所属",
+      "shortName": "無所属",
+      "partyIds": [
+        "independent"
+      ]
+    }
+  ]
+}
